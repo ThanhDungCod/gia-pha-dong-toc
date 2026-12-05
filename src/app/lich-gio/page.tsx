@@ -112,7 +112,7 @@ export default function LichGioPage() {
                 <th className="px-4 py-3">Ngày giỗ Âm lịch</th>
                 <th className="px-4 py-3">Dương lịch ({selectedYear})</th>
                 <th className="px-4 py-3">Cụ / Ông / Bà</th>
-                <th className="px-4 py-3">Đời / Chi</th>
+                <th className="px-4 py-3">Đời / Phái / Chi</th>
                 <th className="px-4 py-3">Trạng thái</th>
               </tr>
             </thead>
@@ -133,8 +133,13 @@ export default function LichGioPage() {
                     {item.person.fullName}
                   </td>
                   <td className="px-4 py-3 text-xs text-[#6b5b4b]">
-                    Đời {item.person.generation}
-                    {item.person.branch ? ` • ${item.person.branch}` : ""}
+                    {[
+                      `Đời ${item.person.generation}`,
+                      item.person.sect,
+                      item.person.branch,
+                    ]
+                      .filter(Boolean)
+                      .join(" • ")}
                   </td>
                   <td className="px-4 py-3 text-xs">
                     {selectedYear === currentYear ? (

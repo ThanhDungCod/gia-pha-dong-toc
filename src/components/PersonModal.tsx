@@ -95,8 +95,13 @@ export default function PersonModal({
                 <span className="rounded-full bg-[#c59b27] px-2.5 py-0.5 text-xs font-bold text-[#2b2118]">
                   Đời thứ {person.generation}
                 </span>
+                {person.sect && (
+                  <span className="rounded-full bg-white/25 px-2.5 py-0.5 text-xs font-semibold text-white">
+                    {person.sect}
+                  </span>
+                )}
                 {person.branch && (
-                  <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-medium text-white">
+                  <span className="rounded-full bg-white/15 px-2.5 py-0.5 text-xs font-medium text-white">
                     {person.branch}
                   </span>
                 )}

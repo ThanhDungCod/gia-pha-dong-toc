@@ -6,7 +6,8 @@ export interface Person {
   otherName?: string; // Tên húy, tự, hiệu
   gender: Gender;
   generation: number; // Đời thứ 1..14+
-  branch?: string; // Chi / Phái (VD: "Chi Giáp (Chi 1)")
+  sect?: string; // Phái (cấp lớn hơn Chi, VD: "Phái Nhất")
+  branch?: string; // Chi (cấp nhỏ hơn Phái, VD: "Chi 1")
   roleTitle?: string; // Thủy Tổ, Trưởng Chi, Đích Tôn...
   birthDate?: string; // DD/MM/YYYY hoặc YYYY (Dương lịch)
   deathDate?: string; // DD/MM/YYYY hoặc YYYY (Dương lịch)
@@ -55,7 +56,7 @@ export interface FamilyConfig {
   mottoRight: string;
   horizontalPlaque: string; // Hoành phi (VD: "Đức Lưu Quang")
   introduction: string;
-  branches: string[];
+  branches?: string[];
   events: ClanEvent[];
   gallery: GalleryItem[];
 }

@@ -42,12 +42,15 @@ function PersonSelector({
         onChange={(e) => onSelect(e.target.value)}
         className="w-full rounded-lg border border-[#d8c4a0] bg-white px-3 py-2 text-sm font-medium text-[#2b2118] focus:border-[#8b1e1e] focus:outline-none"
       >
-        {filtered.map((p) => (
-          <option key={p.id} value={p.id}>
-            [Đời {p.generation}] {p.fullName}
-            {p.branch ? ` — ${p.branch}` : ""}
-          </option>
-        ))}
+        {filtered.map((p) => {
+          const line = [p.sect, p.branch].filter(Boolean).join(" - ");
+          return (
+            <option key={p.id} value={p.id}>
+              [Đời {p.generation}] {p.fullName}
+              {line ? ` — ${line}` : ""}
+            </option>
+          );
+        })}
       </select>
     </div>
   );

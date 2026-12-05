@@ -47,7 +47,9 @@ export default function PersonNode({
       >
         <span>Đời {person.generation}</span>
         <span className="max-w-[145px] truncate opacity-90">
-          {person.roleTitle || person.branch || (person.isAlive ? "Còn sống" : "Đã khuất")}
+          {person.roleTitle ||
+            [person.sect, person.branch].filter(Boolean).join(" - ") ||
+            (person.isAlive ? "Còn sống" : "Đã khuất")}
         </span>
       </div>
 

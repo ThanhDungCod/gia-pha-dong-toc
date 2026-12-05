@@ -47,6 +47,7 @@ export async function POST(req: NextRequest) {
       otherName: incoming.otherName?.trim() || undefined,
       gender: incoming.gender === "female" ? "female" : "male",
       generation: Math.max(1, Number(incoming.generation) || 1),
+      sect: incoming.sect?.trim() || undefined,
       branch: incoming.branch?.trim() || undefined,
       roleTitle: incoming.roleTitle?.trim() || undefined,
       birthDate: incoming.birthDate?.trim() || undefined,
@@ -111,6 +112,8 @@ export async function PUT(req: NextRequest) {
       ...incoming,
       fullName: incoming.fullName.trim(),
       generation: Math.max(1, Number(incoming.generation) || 1),
+      sect: incoming.sect?.trim() || undefined,
+      branch: incoming.branch?.trim() || undefined,
       spouseIds: Array.isArray(incoming.spouseIds) ? incoming.spouseIds : [],
     };
 

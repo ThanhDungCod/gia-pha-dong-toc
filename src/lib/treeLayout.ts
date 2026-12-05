@@ -14,7 +14,8 @@ export interface PersonNodeData extends Record<string, unknown> {
 export interface TreeFilterOptions {
   minGen: number;
   maxGen: number;
-  branch: string; // "ALL" hoặc tên chi
+  sect: string; // "ALL" hoặc tên Phái
+  branch: string; // "ALL" hoặc tên Chi
   rootPersonId?: string;
   collapsedIds: Set<string>;
   highlightedId?: string;
@@ -94,6 +95,13 @@ export function buildFamilyTreeGraph(
     if (hiddenByCollapse.has(p.id)) return false;
     if (p.generation < options.minGen || p.generation > options.maxGen) {
       return false;
+    }
+    if (options.sect !== "ALL") {
+      // Giữ lại các đời gốc (Đời 1-2) để cây không bị đứt gốc khi lọc theo Phái
+      const isRootGen = p.generation <= 2;
+      if (!isRootGen && p.sect !== options.sect) {
+        return false;
+      }
     }
     if (options.branch !== "ALL") {
       // Giữ lại các đời gốc (Đời 1-2) để cây không bị đứt gốc khi lọc theo Chi

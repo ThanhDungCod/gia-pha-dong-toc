@@ -40,6 +40,7 @@ export default function FamilyTreePage() {
 
   const [viewMode, setViewMode] = useState<ViewMode>("graph");
   const [searchQuery, setSearchQuery] = useState("");
+  const [sectFilter, setSectFilter] = useState("ALL");
   const [branchFilter, setBranchFilter] = useState("ALL");
   const [genRange, setGenRange] = useState<"ALL" | "1-5" | "6-10" | "11-14">(
     "ALL"
@@ -99,10 +100,32 @@ export default function FamilyTreePage() {
       .slice(0, 8);
   }, [people, searchQuery]);
 
+  const sectOptions = useMemo(
+    () =>
+      Array.from(
+        new Set(people.map((p) => p.sect?.trim()).filter(Boolean) as string[])
+      ),
+    [people]
+  );
+
+  const branchOptions = useMemo(
+    () =>
+      Array.from(
+        new Set(
+          people
+            .filter((p) => sectFilter === "ALL" || p.sect === sectFilter)
+            .map((p) => p.branch?.trim())
+            .filter(Boolean) as string[]
+        )
+      ),
+    [people, sectFilter]
+  );
+
   const graph = useMemo(() => {
     return buildFamilyTreeGraph(people, {
       minGen,
       maxGen: maxGenRange,
+      sect: sectFilter,
       branch: branchFilter,
       rootPersonId,
       collapsedIds,
@@ -112,6 +135,7 @@ export default function FamilyTreePage() {
     people,
     minGen,
     maxGenRange,
+    sectFilter,
     branchFilter,
     rootPersonId,
     collapsedIds,
@@ -155,16 +179,18 @@ export default function FamilyTreePage() {
     frameTopGenerations(rfInstance, graph.nodes);
     // Re-frame when filters or focused root change
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [rfInstance, branchFilter, genRange, rootPersonId]);
+  }, [rfInstance, sectFilter, branchFilter, genRange, rootPersonId]);
 
   const outlinePeople = useMemo(() => {
     return people.filter((p) => {
       if (p.generation < minGen || p.generation > maxGenRange) return false;
+      if (sectFilter !== "ALL" && p.generation > 2 && p.sect !== sectFilter)
+        return false;
       if (branchFilter !== "ALL" && p.generation > 2 && p.branch !== branchFilter)
         return false;
       return true;
     });
-  }, [people, minGen, maxGenRange, branchFilter]);
+  }, [people, minGen, maxGenRange, sectFilter, branchFilter]);
 
   const rootPerson = useMemo(
     () => people.find((p) => p.id === rootPersonId),
@@ -178,6 +204,9 @@ export default function FamilyTreePage() {
     // Nếu node đang ẩn do lọc đời hoặc chi thì reset bộ lọc về ALL để nhìn thấy
     if (person.generation < minGen || person.generation > maxGenRange) {
       setGenRange("ALL");
+    }
+    if (sectFilter !== "ALL" && person.sect !== sectFilter) {
+      setSectFilter("ALL");
     }
     if (branchFilter !== "ALL" && person.branch !== branchFilter) {
       setBranchFilter("ALL");
@@ -295,7 +324,7 @@ export default function FamilyTreePage() {
         </div>
 
         {/* Hàng tìm kiếm & lọc */}
-        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {/* Tìm kiếm không dấu */}
           <div className="relative">
             <Search className="absolute top-2.5 left-3 h-4 w-4 text-[#6b5b4b]" />
@@ -326,14 +355,31 @@ export default function FamilyTreePage() {
             )}
           </div>
 
+          {/* Lọc theo Phái */}
+          <select
+            value={sectFilter}
+            onChange={(e) => {
+              setSectFilter(e.target.value);
+              setBranchFilter("ALL");
+            }}
+            className="rounded-xl border border-[#d8c4a0] bg-white px-3 py-2 text-xs text-[#2b2118] focus:border-[#8b1e1e] focus:outline-none"
+          >
+            <option value="ALL">Tất cả các Phái</option>
+            {sectOptions.map((s) => (
+              <option key={s} value={s}>
+                {s}
+              </option>
+            ))}
+          </select>
+
           {/* Lọc theo Chi */}
           <select
             value={branchFilter}
             onChange={(e) => setBranchFilter(e.target.value)}
             className="rounded-xl border border-[#d8c4a0] bg-white px-3 py-2 text-xs text-[#2b2118] focus:border-[#8b1e1e] focus:outline-none"
           >
-            <option value="ALL">Tất cả các Chi / Phái</option>
-            {(config?.branches || []).map((b) => (
+            <option value="ALL">Tất cả các Chi</option>
+            {branchOptions.map((b) => (
               <option key={b} value={b}>
                 {b}
               </option>
@@ -357,6 +403,7 @@ export default function FamilyTreePage() {
           {/* Reset bộ lọc */}
           <button
             onClick={() => {
+              setSectFilter("ALL");
               setBranchFilter("ALL");
               setGenRange("ALL");
               setRootPersonId(undefined);

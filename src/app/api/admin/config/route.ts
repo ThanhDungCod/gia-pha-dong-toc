@@ -19,7 +19,7 @@ export async function PUT(req: NextRequest) {
       clanName: incoming.clanName?.trim() || current.clanName,
       branches: Array.isArray(incoming.branches)
         ? incoming.branches.map((b) => b.trim()).filter(Boolean)
-        : current.branches,
+        : current.branches || [],
       events: Array.isArray(incoming.events) ? incoming.events : current.events,
       gallery: Array.isArray(incoming.gallery)
         ? incoming.gallery

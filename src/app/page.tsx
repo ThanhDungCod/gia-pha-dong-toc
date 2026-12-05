@@ -27,14 +27,18 @@ export default function HomePage() {
   const stats = useMemo(() => {
     const maxGen = people.reduce((m, p) => Math.max(m, p.generation), 0);
     const livingCount = people.filter((p) => p.isAlive).length;
-    const branchSet = new Set(people.map((p) => p.branch).filter(Boolean));
+    const sectSet = new Set(people.map((p) => p.sect?.trim()).filter(Boolean));
+    const branchSet = new Set(
+      people.map((p) => p.branch?.trim()).filter(Boolean)
+    );
     return {
       maxGen,
       total: people.length,
       livingCount,
-      branchCount: config?.branches.length || branchSet.size,
+      sectCount: sectSet.size,
+      branchCount: branchSet.size,
     };
-  }, [people, config]);
+  }, [people]);
 
   const upcomingAnniversaries = useMemo(
     () => getUpcomingAnniversaries(people, new Date(), 5),
@@ -136,15 +140,15 @@ export default function HomePage() {
         <div className="rounded-2xl border border-[#e2d5be] bg-[#fffdf8] p-5 shadow-xs">
           <div className="flex items-center justify-between text-[#8b1e1e]">
             <span className="text-xs font-semibold uppercase tracking-wider text-[#6b5b4b]">
-              Các Chi / Phái
+              Các Phái / Chi
             </span>
             <GitFork className="h-5 w-5" />
           </div>
-          <div className="mt-2 font-serif-vn text-3xl font-bold text-[#2b2118]">
-            {stats.branchCount}
+          <div className="mt-2 font-serif-vn text-2xl font-bold text-[#2b2118] sm:text-3xl">
+            {stats.sectCount} Phái • {stats.branchCount} Chi
           </div>
           <div className="mt-1 text-xs text-[#6b5b4b]">
-            Phân nhánh từ đời thứ 3
+            Tổng hợp tự động theo các đời
           </div>
         </div>
 

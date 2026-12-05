@@ -28,6 +28,7 @@ const EMPTY_PERSON: Partial<Person> = {
   otherName: "",
   gender: "male",
   generation: 1,
+  sect: "",
   branch: "",
   roleTitle: "",
   birthDate: "",
@@ -93,6 +94,22 @@ export default function AdminPage() {
 
   const maxGen = useMemo(
     () => Math.max(14, people.reduce((m, p) => Math.max(m, p.generation), 1)),
+    [people]
+  );
+
+  const existingSects = useMemo(
+    () =>
+      Array.from(
+        new Set(people.map((p) => p.sect?.trim()).filter(Boolean) as string[])
+      ),
+    [people]
+  );
+
+  const existingBranches = useMemo(
+    () =>
+      Array.from(
+        new Set(people.map((p) => p.branch?.trim()).filter(Boolean) as string[])
+      ),
     [people]
   );
 
@@ -445,7 +462,8 @@ export default function AdminPage() {
                   ...EMPTY_PERSON,
                   id: `p_${Date.now()}`,
                   generation: latestGen,
-                  branch: config?.branches[0] || "",
+                  sect: "",
+                  branch: "",
                 });
               }}
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#8b1e1e] px-4 py-2 text-xs font-bold text-white hover:bg-[#6b1313]"
@@ -461,7 +479,7 @@ export default function AdminPage() {
                 <tr className="border-b border-[#e2d5be] bg-[#faf6ee] text-xs uppercase text-[#6b5b4b]">
                   <th className="px-3 py-2.5">Đời</th>
                   <th className="px-3 py-2.5">Họ và Tên</th>
-                  <th className="px-3 py-2.5">Chi / Phái</th>
+                  <th className="px-3 py-2.5">Phái / Chi</th>
                   <th className="px-3 py-2.5">Sinh – Mất</th>
                   <th className="px-3 py-2.5">Ngày giỗ ÂL</th>
                   <th className="px-3 py-2.5 text-right">Thao tác</th>
@@ -484,7 +502,7 @@ export default function AdminPage() {
                       )}
                     </td>
                     <td className="px-3 py-2.5 text-xs text-[#6b5b4b]">
-                      {p.branch || "—"}
+                      {[p.sect, p.branch].filter(Boolean).join(" • ") || "—"}
                     </td>
                     <td className="px-3 py-2.5 text-xs">
                       {p.birthDate || "?"}
@@ -727,23 +745,6 @@ export default function AdminPage() {
 
           <div>
             <label className="mb-1 block text-xs font-bold text-[#6b5b4b]">
-              Danh sách các Chi / Phái (mỗi chi 1 dòng)
-            </label>
-            <textarea
-              rows={3}
-              value={activeConfig.branches.join("\n")}
-              onChange={(e) =>
-                setConfigDraft({
-                  ...activeConfig,
-                  branches: e.target.value.split("\n"),
-                })
-              }
-              className="w-full rounded-xl border border-[#d8c4a0] bg-white px-3 py-2 text-sm"
-            />
-          </div>
-
-          <div>
-            <label className="mb-1 block text-xs font-bold text-[#6b5b4b]">
               Bài Phả ký / Giới thiệu dòng họ
             </label>
             <textarea
@@ -855,8 +856,36 @@ export default function AdminPage() {
                 </div>
 
                 <div>
-                  <label className="mb-1 block font-bold">Chi / Phái</label>
-                  <select
+                  <label className="mb-1 block font-bold">
+                    Phái (Cấp lớn hơn Chi)
+                  </label>
+                  <input
+                    type="text"
+                    list="giapha-sect-list"
+                    placeholder="VD: Phái Nhất, Phái Nhì..."
+                    value={editingPerson.sect || ""}
+                    onChange={(e) =>
+                      setEditingPerson({
+                        ...editingPerson,
+                        sect: e.target.value,
+                      })
+                    }
+                    className="w-full rounded-lg border border-[#d8c4a0] bg-white px-3 py-2 text-sm"
+                  />
+                  <datalist id="giapha-sect-list">
+                    {existingSects.map((s) => (
+                      <option key={s} value={s} />
+                    ))}
+                  </datalist>
+                </div>
+                <div>
+                  <label className="mb-1 block font-bold">
+                    Chi (Thuộc Phái)
+                  </label>
+                  <input
+                    type="text"
+                    list="giapha-branch-list"
+                    placeholder="VD: Chi 1, Chi 2..."
                     value={editingPerson.branch || ""}
                     onChange={(e) =>
                       setEditingPerson({
@@ -865,18 +894,16 @@ export default function AdminPage() {
                       })
                     }
                     className="w-full rounded-lg border border-[#d8c4a0] bg-white px-3 py-2 text-sm"
-                  >
-                    <option value="">-- Chọn Chi --</option>
-                    {(config?.branches || []).map((b) => (
-                      <option key={b} value={b}>
-                        {b}
-                      </option>
+                  />
+                  <datalist id="giapha-branch-list">
+                    {existingBranches.map((b) => (
+                      <option key={b} value={b} />
                     ))}
-                  </select>
+                  </datalist>
                 </div>
-                <div>
+                <div className="sm:col-span-2">
                   <label className="mb-1 block font-bold">
-                    Vai trò (Thủy Tổ, Trưởng Chi...)
+                    Vai trò (Thủy Tổ, Trưởng Phái, Trưởng Chi...)
                   </label>
                   <input
                     type="text"
