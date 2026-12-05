@@ -330,13 +330,13 @@ export function BannerDragons() {
       <img
         src="/images/dragon-gold.png"
         alt=""
-        className="absolute top-5 left-5 h-auto w-20 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-6 sm:left-8 sm:w-28 sm:opacity-85 md:w-36 lg:top-7 lg:left-10 lg:w-44 lg:opacity-95 xl:w-52"
+        className="absolute top-4 left-3 h-auto w-20 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-5 sm:left-4 sm:w-28 sm:opacity-85 md:w-36 lg:left-5 lg:w-40 lg:opacity-95 xl:w-44"
       />
       {/* Rồng phải lật đối xứng hướng đầu vào giữa */}
       <img
         src="/images/dragon-gold.png"
         alt=""
-        className="absolute top-5 right-5 h-auto w-20 -scale-x-100 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-6 sm:right-8 sm:w-28 sm:opacity-85 md:w-36 lg:top-7 lg:right-10 lg:w-44 lg:opacity-95 xl:w-52"
+        className="absolute top-4 right-3 h-auto w-20 -scale-x-100 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-5 sm:right-4 sm:w-28 sm:opacity-85 md:w-36 lg:right-5 lg:w-40 lg:opacity-95 xl:w-44"
       />
     </div>
   );
