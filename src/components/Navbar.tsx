@@ -17,6 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { useFamilyData } from "./FamilyProvider";
+import { NavbarOrnateBackdrop } from "./TrongDongBackdrop";
 
 const NAV_ITEMS = [
   { href: "/", label: "Trang Chủ", icon: Home },
@@ -74,8 +75,10 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="no-print sticky top-0 z-40 border-b border-[#d8c4a0] bg-[#8b1e1e] text-[#faf6ee] shadow-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3">
+      <header className="no-print sticky top-0 z-40 bg-[linear-gradient(90deg,#5d1010_0%,#8b1e1e_25%,#8b1e1e_75%,#5d1010_100%)] text-[#faf6ee] shadow-lg">
+        <div className="relative">
+          <NavbarOrnateBackdrop />
+          <div className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5">
           <Link href="/" className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#c59b27] bg-[#6b1313] font-serif-vn text-lg font-bold text-[#f4d87c]">
               族
@@ -144,6 +147,7 @@ export default function Navbar() {
                 <Menu className="h-5 w-5" />
               )}
             </button>
+          </div>
           </div>
         </div>
 
