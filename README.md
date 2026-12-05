@@ -52,7 +52,7 @@ git push -u origin main
 1. Đăng nhập [Vercel](https://vercel.com), chọn **Add New Project** → Import repository GitHub vừa tạo.
 2. Trong mục **Environment Variables**, thêm các biến sau:
    - `ADMIN_PASSWORD`: mật khẩu quản trị của bạn (VD: `MatKhauAdmin@2026`)
-   - `FAMILY_ACCESS_CODE`: mã truy cập dòng họ (VD: `HoNguyenDuc2026`)
+   - `FAMILY_ACCESS_CODE`: mã truy cập dòng họ (VD: `HoNguyenTan2026`)
    - `AUTH_SECRET`: chuỗi ký tự ngẫu nhiên dài (VD: `chuoi-bi-mat-bat-ky-32-ky-tu`)
    - `GITHUB_TOKEN`: token vừa tạo ở Bước 2
    - `GITHUB_OWNER`: tên tài khoản GitHub của bạn
