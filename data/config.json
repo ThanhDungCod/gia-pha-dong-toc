@@ -1,16 +1,15 @@
 {
   "clanName": "Gia Phả Dòng Họ Nguyễn Tấn",
   "subTitle": "Gìn giữ cội nguồn — Kết nối các đời con cháu",
-  "origin": "Làng Bát Tràng / Đồng bằng Bắc Bộ (Khởi thủy thế kỷ XVII)",
+  "origin": "Xã Duy Nghĩa - Huyện Duy Xuyên - Tỉnh Quảng Nam (cũ), nay là xã Duy Nghĩa - Tp. Đã Nẵng",
   "horizontalPlaque": "Đức Lưu Quang",
   "mottoLeft": "Tổ đức lưu phương thiên cổ thịnh",
   "mottoRight": "Tôn hiền kế thế vạn niên hưng",
-  "introduction": "Dòng họ Nguyễn Tấn khởi thủy từ Cụ Thủy Tổ Nguyễn Tấn Minh (Đời thứ 1) lập nghiệp vào khoảng đầu thế kỷ XVII. Trải qua hơn 350 năm với 14 đời nối tiếp, con cháu trong họ luôn lấy chữ Đức làm đầu, chữ Hiếu làm trọng, đoàn kết tương trợ lẫn nhau.\n\nWebsite Gia Phả điện tử này được xây dựng nhằm lưu giữ trọn vẹn phả hệ từ Đời 1 đến Đời 14, giúp các thế hệ con cháu ở khắp mọi miền Tổ quốc và nước ngoài dễ dàng tra cứu cội nguồn, biết rõ tôn ti trật tự xưng hô, nhớ ngày giỗ chạp tổ tiên và kết nối tình thân dòng tộc.\n\n(Lưu ý: Đây là bộ dữ liệu mẫu 14 đời để minh họa cấu trúc hoàn chỉnh. Quản trị viên có thể vào mục Quản Trị để chỉnh sửa trực tiếp hoặc nhập hàng loạt từ file Excel/CSV của dòng họ mình.)",
+  "introduction": "",
   "branches": [
-    "Dòng Chính (Đời 1-3)",
-    "Chi Giáp (Chi 1)",
-    "Chi Ất (Chi 2)",
-    "Chi Bính (Chi 3)"
+    "Chi 1",
+    "Chi 2",
+    "Chi 3"
   ],
   "events": [
     {
