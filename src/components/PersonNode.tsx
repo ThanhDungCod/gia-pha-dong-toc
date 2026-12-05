@@ -105,7 +105,7 @@ export default function PersonNode({
             }
           }}
           title={isCollapsed ? "Mở rộng nhánh con cháu" : "Thu gọn nhánh con cháu"}
-          className="nodrag nopan absolute -bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-0.5 rounded-full border border-[#8b1e1e] bg-[#fffdf8] px-2 py-0.5 text-[10px] font-bold text-[#8b1e1e] shadow hover:bg-[#8b1e1e] hover:text-white"
+          className="nodrag nopan absolute -bottom-3 right-2.5 z-20 flex items-center gap-0.5 rounded-full border border-[#8b1e1e] bg-[#fffdf8] px-2 py-0.5 text-[10px] font-bold text-[#8b1e1e] shadow hover:bg-[#8b1e1e] hover:text-white"
         >
           {isCollapsed ? (
             <>

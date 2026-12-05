@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Controls,
   Edge,
@@ -121,10 +121,41 @@ export default function FamilyTreePage() {
   const [nodes, setNodes, onNodesChange] = useNodesState(graph.nodes);
   const [edges, setEdges, onEdgesChange] = useEdgesState(graph.edges);
 
+  const frameTopGenerations = useCallback(
+    (inst: ReactFlowInstance<Node<PersonNodeData>, Edge>, targetNodes: Node<PersonNodeData>[]) => {
+      if (targetNodes.length === 0) return;
+      const minVisibleGen = targetNodes.reduce(
+        (m, n) => Math.min(m, n.data.person.generation),
+        Infinity
+      );
+      const focusNodes =
+        targetNodes.length <= 6
+          ? targetNodes
+          : targetNodes.filter((n) => n.data.person.generation <= minVisibleGen + 2);
+
+      requestAnimationFrame(() => {
+        inst.fitView({
+          nodes: focusNodes.length > 0 ? focusNodes : targetNodes,
+          padding: 0.14,
+          maxZoom: 0.85,
+          duration: 300,
+        });
+      });
+    },
+    []
+  );
+
   useEffect(() => {
     setNodes(graph.nodes);
     setEdges(graph.edges);
   }, [graph.nodes, graph.edges, setNodes, setEdges]);
+
+  useEffect(() => {
+    if (!rfInstance) return;
+    frameTopGenerations(rfInstance, graph.nodes);
+    // Re-frame when filters or focused root change
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [rfInstance, branchFilter, genRange, rootPersonId]);
 
   const outlinePeople = useMemo(() => {
     return people.filter((p) => {
@@ -363,7 +394,7 @@ export default function FamilyTreePage() {
       {viewMode === "graph" ? (
         <div
           ref={flowWrapperRef}
-          className="relative h-[78vh] min-h-[620px] w-full overflow-hidden rounded-2xl border-2 border-[#c59b27] bg-[#fef7c0] shadow-lg"
+          className="relative h-[82vh] min-h-[680px] w-full overflow-hidden rounded-2xl border-2 border-[#c59b27] bg-[#fef7c0] shadow-lg"
         >
           {/* Phông nền Cuốn Thư & Câu Đối truyền thống */}
           <img
@@ -373,21 +404,33 @@ export default function FamilyTreePage() {
             className="pointer-events-none absolute inset-0 h-full w-full object-fill select-none"
           />
 
-          <div className="relative z-10 h-full w-full">
+          {/* Tên dòng họ đặt chính giữa Cuốn Thư đỏ trên nền */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute top-[10.5%] left-1/2 z-10 w-[24%] -translate-x-1/2 text-center select-none"
+          >
+            <div className="font-serif-vn text-[10px] font-bold tracking-wider text-[#ffe89e] uppercase drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)] sm:text-xs md:text-sm lg:text-base">
+              {config?.clanName || "Gia Phả Dòng Tộc"}
+            </div>
+          </div>
+
+          {/* Khung sơ đồ cây nằm gọn trong lòng giấy trống, không đè cuốn thư hay câu đối */}
+          <div className="absolute top-[25%] right-[10.5%] bottom-[6.5%] left-[10.5%] z-10 overflow-hidden rounded-lg">
             <ReactFlow
               nodes={nodes}
               edges={edges}
               onNodesChange={onNodesChange}
               onEdgesChange={onEdgesChange}
               nodeTypes={nodeTypes}
-              onInit={(inst) => setRfInstance(inst)}
+              onInit={(inst) => {
+                setRfInstance(inst);
+                frameTopGenerations(inst, graph.nodes);
+              }}
               onNodeClick={(_, node) => {
                 const p = (node.data as PersonNodeData)?.person;
                 if (p) setSelectedPerson(p);
               }}
               style={{ background: "transparent" }}
-              fitView
-              fitViewOptions={{ padding: 0.24 }}
               minZoom={0.15}
               maxZoom={1.8}
             >
@@ -399,7 +442,7 @@ export default function FamilyTreePage() {
                     : "#6b5b4b"
                 }
                 maskColor="rgba(250, 246, 238, 0.7)"
-                className="!border-[#d8c4a0] !bg-[#fffdf8]/95"
+                className="hidden !border-[#d8c4a0] !bg-[#fffdf8]/95 sm:block"
               />
             </ReactFlow>
           </div>
