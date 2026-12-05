@@ -27,7 +27,7 @@ const EMPTY_PERSON: Partial<Person> = {
   fullName: "",
   otherName: "",
   gender: "male",
-  generation: 14,
+  generation: 1,
   branch: "",
   roleTitle: "",
   birthDate: "",
@@ -437,9 +437,14 @@ export default function AdminPage() {
             <button
               onClick={() => {
                 setIsCreating(true);
+                const latestGen =
+                  people.length === 0
+                    ? 1
+                    : people.reduce((m, p) => Math.max(m, p.generation), 1);
                 setEditingPerson({
                   ...EMPTY_PERSON,
                   id: `p_${Date.now()}`,
+                  generation: latestGen,
                   branch: config?.branches[0] || "",
                 });
               }}
