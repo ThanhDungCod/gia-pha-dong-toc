@@ -14,6 +14,10 @@ import {
   Users,
 } from "lucide-react";
 import { useFamilyData } from "@/components/FamilyProvider";
+import {
+  BannerOrnateFrame,
+  TrongDongBackdrop,
+} from "@/components/TrongDongBackdrop";
 import { getTodayLunarString, getUpcomingAnniversaries } from "@/lib/lunar";
 
 export default function HomePage() {
@@ -49,8 +53,10 @@ export default function HomePage() {
   return (
     <div className="space-y-8">
       {/* Banner Hoành phi & Câu đối */}
-      <section className="border-traditional relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#8b1e1e] via-[#761717] to-[#570e0e] px-6 py-10 text-center text-[#faf6ee] shadow-xl sm:px-10">
-        <div className="mx-auto max-w-4xl">
+      <section className="border-traditional relative overflow-hidden rounded-2xl bg-[radial-gradient(ellipse_at_center,#982323_0%,#761717_55%,#4f0d0d_100%)] px-8 py-12 text-center text-[#faf6ee] shadow-xl sm:px-14 sm:py-14">
+        <TrongDongBackdrop />
+        <BannerOrnateFrame />
+        <div className="relative z-10 mx-auto max-w-4xl">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#c59b27]/60 bg-[#6b1313]/80 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#f4d87c]">
             <Sparkles className="h-3.5 w-3.5" />
             <span>Hoành phi: {config?.horizontalPlaque || "Đức Lưu Quang"}</span>
