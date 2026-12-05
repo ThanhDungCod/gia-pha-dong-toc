@@ -1,0 +1,75 @@
+{
+  "clanName": "Gia Phả Dòng Họ Nguyễn Đức",
+  "subTitle": "Gìn giữ cội nguồn — Kết nối 14 đời con cháu",
+  "origin": "Làng Bát Tràng / Đồng bằng Bắc Bộ (Khởi thủy thế kỷ XVII)",
+  "horizontalPlaque": "Đức Lưu Quang",
+  "mottoLeft": "Tổ đức lưu phương thiên cổ thịnh",
+  "mottoRight": "Tôn hiền kế thế vạn niên hưng",
+  "introduction": "Dòng họ Nguyễn Đức khởi thủy từ Cụ Thủy Tổ Nguyễn Đức Minh (Đời thứ 1) lập nghiệp vào khoảng đầu thế kỷ XVII. Trải qua hơn 350 năm với 14 đời nối tiếp, con cháu trong họ luôn lấy chữ Đức làm đầu, chữ Hiếu làm trọng, đoàn kết tương trợ lẫn nhau.\n\nWebsite Gia Phả điện tử này được xây dựng nhằm lưu giữ trọn vẹn phả hệ từ Đời 1 đến Đời 14, giúp các thế hệ con cháu ở khắp mọi miền Tổ quốc và nước ngoài dễ dàng tra cứu cội nguồn, biết rõ tôn ti trật tự xưng hô, nhớ ngày giỗ chạp tổ tiên và kết nối tình thân dòng tộc.\n\n(Lưu ý: Đây là bộ dữ liệu mẫu 14 đời để minh họa cấu trúc hoàn chỉnh. Quản trị viên có thể vào mục Quản Trị để chỉnh sửa trực tiếp hoặc nhập hàng loạt từ file Excel/CSV của dòng họ mình.)",
+  "branches": [
+    "Dòng Chính (Đời 1-3)",
+    "Chi Giáp (Chi 1)",
+    "Chi Ất (Chi 2)",
+    "Chi Bính (Chi 3)"
+  ],
+  "events": [
+    {
+      "id": "ev-1",
+      "title": "Lễ Giỗ Tổ Thủy Tổ (Đời 1)",
+      "lunarDate": "12/03",
+      "location": "Nhà thờ Họ Nguyễn Đức",
+      "description": "Đại lễ giỗ Cụ Thủy Tổ Nguyễn Đức Minh. Toàn thể con cháu các Chi tụ họp dâng hương, báo công và họp mặt đầu năm."
+    },
+    {
+      "id": "ev-2",
+      "title": "Tảo mộ Tiết Thanh Minh",
+      "lunarDate": "03/03",
+      "location": "Nghĩa trang Dòng họ",
+      "description": "Các Chi cử đại diện cùng con cháu đi thăm viếng, tu sửa phần mộ tổ tiên các đời."
+    },
+    {
+      "id": "ev-3",
+      "title": "Lễ Khuyến Học — Vinh danh con cháu",
+      "lunarDate": "15/07",
+      "location": "Nhà thờ Họ Nguyễn Đức",
+      "description": "Trao thưởng Quỹ Khuyến học dòng họ cho các cháu đạt thành tích cao trong học tập và đỗ đạt."
+    },
+    {
+      "id": "ev-4",
+      "title": "Lễ Chạp Họ cuối năm",
+      "lunarDate": "23/12",
+      "location": "Nhà thờ Họ Nguyễn Đức",
+      "description": "Cúng tất niên, tổng kết hoạt động dòng họ trong năm và chỉnh lý bổ sung gia phả mới."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Nhà thờ Tổ Dòng họ Nguyễn Đức",
+      "category": "nha-tho",
+      "year": "2020",
+      "description": "Từ đường dòng họ sau đợt trùng tu khang trang, giữ nguyên kiến trúc gỗ truyền thống Bắc Bộ."
+    },
+    {
+      "id": "gal-2",
+      "title": "Hoành phi 'Đức Lưu Quang' & Câu đối cổ",
+      "category": "tu-lieu",
+      "year": "Thế kỷ XIX",
+      "description": "Bức hoành phi sơn son thếp vàng do các cụ Đời 6 cung tiến, được lưu giữ trang trọng tại gian chính."
+    },
+    {
+      "id": "gal-3",
+      "title": "Bản Gia Phả chữ Hán-Nôm cổ",
+      "category": "tu-lieu",
+      "year": "1895",
+      "description": "Tư liệu gốc ghi chép phả hệ từ Đời 1 đến Đời 8, đã được dịch sang Quốc ngữ để số hóa lên website."
+    },
+    {
+      "id": "gal-4",
+      "title": "Họp mặt Đại gia đình 14 đời nhân dịp Giỗ Tổ",
+      "category": "hop-ho",
+      "year": "2025",
+      "description": "Hơn 200 con cháu từ Bắc vào Nam về dự lễ Giỗ Tổ và chụp ảnh lưu niệm trước sân nhà thờ."
+    }
+  ]
+}

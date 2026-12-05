@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --bg-parchment: #faf6ee;
+  --bg-paper: #fffdf8;
+  --bg-warm: #f3ead8;
+  --vermilion: #8b1e1e;
+  --vermilion-dark: #6b1313;
+  --bronze: #c59b27;
+  --bronze-soft: #e6d39c;
+  --ink: #2b2118;
+  --ink-muted: #6b5b4b;
+  --border-warm: #e2d5be;
+}
+
+html,
+body {
+  background-color: var(--bg-parchment);
+  color: var(--ink);
+  font-family: var(--font-sans), "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.font-serif-vn {
+  font-family: var(--font-serif), "Noto Serif", Georgia, serif;
+}
+
+/* Họa tiết nền nhẹ nhàng truyền thống */
+.bg-parchment-pattern {
+  background-color: #faf6ee;
+  background-image: radial-gradient(rgba(197, 155, 39, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Viền đôi kiểu truyền thống */
+.border-traditional {
+  border: 1px solid #d4b87a;
+  box-shadow: inset 0 0 0 3px #faf6ee, inset 0 0 0 4px rgba(197, 155, 39, 0.45);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3ead8;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8b493;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8906a;
+}
+
+/* React Flow custom overrides */
+.react-flow__node {
+  cursor: pointer;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
