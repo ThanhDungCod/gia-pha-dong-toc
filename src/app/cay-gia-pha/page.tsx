@@ -2,7 +2,6 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
-  Background,
   Controls,
   Edge,
   MiniMap,
@@ -364,36 +363,46 @@ export default function FamilyTreePage() {
       {viewMode === "graph" ? (
         <div
           ref={flowWrapperRef}
-          className="h-[72vh] min-h-[520px] w-full overflow-hidden rounded-2xl border border-[#d4b87a] bg-[#faf6ee] shadow-inner"
+          className="relative h-[78vh] min-h-[620px] w-full overflow-hidden rounded-2xl border-2 border-[#c59b27] bg-[#fef7c0] shadow-lg"
         >
-          <ReactFlow
-            nodes={nodes}
-            edges={edges}
-            onNodesChange={onNodesChange}
-            onEdgesChange={onEdgesChange}
-            nodeTypes={nodeTypes}
-            onInit={(inst) => setRfInstance(inst)}
-            onNodeClick={(_, node) => {
-              const p = (node.data as PersonNodeData)?.person;
-              if (p) setSelectedPerson(p);
-            }}
-            fitView
-            fitViewOptions={{ padding: 0.18 }}
-            minZoom={0.15}
-            maxZoom={1.8}
-          >
-            <Background color="#d8c4a0" gap={22} />
-            <Controls className="!border-[#d8c4a0] !bg-[#fffdf8]" />
-            <MiniMap
-              nodeColor={(n) =>
-                (n.data as PersonNodeData)?.person?.isAlive
-                  ? "#8b1e1e"
-                  : "#6b5b4b"
-              }
-              maskColor="rgba(250, 246, 238, 0.7)"
-              className="!border-[#d8c4a0] !bg-[#fffdf8]"
-            />
-          </ReactFlow>
+          {/* Phông nền Cuốn Thư & Câu Đối truyền thống */}
+          <img
+            src="/images/tree-bg.jpg"
+            alt=""
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full object-fill select-none"
+          />
+
+          <div className="relative z-10 h-full w-full">
+            <ReactFlow
+              nodes={nodes}
+              edges={edges}
+              onNodesChange={onNodesChange}
+              onEdgesChange={onEdgesChange}
+              nodeTypes={nodeTypes}
+              onInit={(inst) => setRfInstance(inst)}
+              onNodeClick={(_, node) => {
+                const p = (node.data as PersonNodeData)?.person;
+                if (p) setSelectedPerson(p);
+              }}
+              style={{ background: "transparent" }}
+              fitView
+              fitViewOptions={{ padding: 0.24 }}
+              minZoom={0.15}
+              maxZoom={1.8}
+            >
+              <Controls className="!border-[#d8c4a0] !bg-[#fffdf8]/95" />
+              <MiniMap
+                nodeColor={(n) =>
+                  (n.data as PersonNodeData)?.person?.isAlive
+                    ? "#8b1e1e"
+                    : "#6b5b4b"
+                }
+                maskColor="rgba(250, 246, 238, 0.7)"
+                className="!border-[#d8c4a0] !bg-[#fffdf8]/95"
+              />
+            </ReactFlow>
+          </div>
         </div>
       ) : (
         <OutlineTreeView
