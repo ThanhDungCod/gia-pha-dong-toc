@@ -12,7 +12,9 @@
     "deathLunar": "12/03",
     "isAlive": false,
     "isBloodline": true,
-    "spouseIds": ["p01w"],
+    "spouseIds": [
+      "p01w"
+    ],
     "birthOrder": 1,
     "hometown": "Làng Cổ, Đồng bằng Bắc Bộ",
     "burialPlace": "Gò Đông, Khu mộ Tổ",
@@ -31,7 +33,9 @@
     "deathLunar": "19/08",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p01"],
+    "spouseIds": [
+      "p01"
+    ],
     "hometown": "Phủ Kinh Môn",
     "burialPlace": "Gò Đông, cạnh mộ Thủy Tổ"
   },
@@ -50,7 +54,9 @@
     "isBloodline": true,
     "fatherId": "p01",
     "motherId": "p01w",
-    "spouseIds": ["p02w"],
+    "spouseIds": [
+      "p02w"
+    ],
     "birthOrder": 1,
     "hometown": "Làng Cổ",
     "burialPlace": "Khu mộ Tổ"
@@ -66,7 +72,9 @@
     "deathLunar": "22/10",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p02"]
+    "spouseIds": [
+      "p02"
+    ]
   },
   {
     "id": "p03_1",
@@ -83,7 +91,9 @@
     "isBloodline": true,
     "fatherId": "p02",
     "motherId": "p02w",
-    "spouseIds": ["p03_1w"],
+    "spouseIds": [
+      "p03_1w"
+    ],
     "birthOrder": 1,
     "burialPlace": "Đồi Tây, Khu mộ Tổ",
     "biography": "Người khởi lập Chi Giáp (Chi trưởng), xây dựng nền móng nhà thờ họ đầu tiên."
@@ -99,7 +109,9 @@
     "deathLunar": "07/09",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p03_1"]
+    "spouseIds": [
+      "p03_1"
+    ]
   },
   {
     "id": "p03_2",
@@ -115,7 +127,9 @@
     "isBloodline": true,
     "fatherId": "p02",
     "motherId": "p02w",
-    "spouseIds": ["p03_2w"],
+    "spouseIds": [
+      "p03_2w"
+    ],
     "birthOrder": 2,
     "burialPlace": "Cánh đồng Nam",
     "biography": "Người khai lập Chi Ất, nổi tiếng giỏi canh tác và mở mang ruộng đất."
@@ -131,7 +145,9 @@
     "deathLunar": "11/11",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p03_2"]
+    "spouseIds": [
+      "p03_2"
+    ]
   },
   {
     "id": "p03_3",
@@ -147,7 +163,9 @@
     "isBloodline": true,
     "fatherId": "p02",
     "motherId": "p02w",
-    "spouseIds": ["p03_3w"],
+    "spouseIds": [
+      "p03_3w"
+    ],
     "birthOrder": 3,
     "biography": "Người khởi lập Chi Bính, đỗ Tú tài và mở lớp dạy chữ Nho trong làng."
   },
@@ -162,7 +180,9 @@
     "deathLunar": "28/07",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p03_3"]
+    "spouseIds": [
+      "p03_3"
+    ]
   },
   {
     "id": "p04_1",
@@ -177,7 +197,9 @@
     "isBloodline": true,
     "fatherId": "p03_1",
     "motherId": "p03_1w",
-    "spouseIds": ["p04_1w"],
+    "spouseIds": [
+      "p04_1w"
+    ],
     "birthOrder": 1
   },
   {
@@ -191,7 +213,9 @@
     "deathLunar": "16/05",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p04_1"]
+    "spouseIds": [
+      "p04_1"
+    ]
   },
   {
     "id": "p04_2",
@@ -392,7 +416,9 @@
     "isAlive": false,
     "isBloodline": true,
     "fatherId": "p09_1",
-    "spouseIds": ["p10_1w"],
+    "spouseIds": [
+      "p10_1w"
+    ],
     "birthOrder": 1,
     "burialPlace": "Nghĩa trang Dòng họ"
   },
@@ -407,7 +433,9 @@
     "deathLunar": "15/08",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p10_1"]
+    "spouseIds": [
+      "p10_1"
+    ]
   },
   {
     "id": "p10_2",
@@ -438,7 +466,9 @@
     "isBloodline": true,
     "fatherId": "p10_1",
     "motherId": "p10_1w",
-    "spouseIds": ["p11_1w"],
+    "spouseIds": [
+      "p11_1w"
+    ],
     "birthOrder": 1,
     "burialPlace": "Nghĩa trang Dòng họ, Khu A",
     "burialMapUrl": "https://maps.google.com/?q=21.0285,105.8542",
@@ -455,7 +485,9 @@
     "deathLunar": "19/04",
     "isAlive": false,
     "isBloodline": false,
-    "spouseIds": ["p11_1"]
+    "spouseIds": [
+      "p11_1"
+    ]
   },
   {
     "id": "p11_2",
@@ -500,7 +532,9 @@
     "isBloodline": true,
     "fatherId": "p11_1",
     "motherId": "p11_1w",
-    "spouseIds": ["p12_1w"],
+    "spouseIds": [
+      "p12_1w"
+    ],
     "birthOrder": 1,
     "hometown": "Hà Nội",
     "occupation": "Cán bộ hưu trí",
@@ -518,7 +552,9 @@
     "birthDate": "04/11/1950",
     "isAlive": true,
     "isBloodline": false,
-    "spouseIds": ["p12_1"],
+    "spouseIds": [
+      "p12_1"
+    ],
     "hometown": "Nam Định",
     "phone": "0913 456 789",
     "address": "Số 18 Ngõ Đình, Làng Cổ, Hà Nội"
@@ -569,7 +605,9 @@
     "isBloodline": true,
     "fatherId": "p12_1",
     "motherId": "p12_1w",
-    "spouseIds": ["p13_1w"],
+    "spouseIds": [
+      "p13_1w"
+    ],
     "birthOrder": 1,
     "occupation": "Kỹ sư Công nghệ Thông tin",
     "biography": "Người khởi xướng số hóa Gia phả dòng họ 14 đời lên nền tảng web.",
@@ -586,7 +624,9 @@
     "birthDate": "22/09/1980",
     "isAlive": true,
     "isBloodline": false,
-    "spouseIds": ["p13_1"],
+    "spouseIds": [
+      "p13_1"
+    ],
     "occupation": "Kế toán trưởng",
     "phone": "0977 889 901",
     "address": "Quận Cầu Giấy, Hà Nội"
@@ -657,21 +697,5 @@
     "birthOrder": 2,
     "occupation": "Học sinh THCS",
     "address": "Quận Cầu Giấy, Hà Nội"
-  },
-  {
-    "id": "p14_3",
-    "fullName": "Nguyễn Tấn An Khang",
-    "gender": "male",
-    "generation": 14,
-    "branch": "Chi Ất (Chi 2)",
-    "roleTitle": "Đời thứ 14",
-    "birthDate": "16/04/2015",
-    "isAlive": true,
-    "isBloodline": true,
-    "fatherId": "p13_3",
-    "spouseIds": [],
-    "birthOrder": 1,
-    "occupation": "Học sinh Tiểu học",
-    "address": "Quận Hoàng Mai, Hà Nội"
   }
 ]
