@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { useFamilyData } from "@/components/FamilyProvider";
 import {
+  BannerDragons,
   BannerOrnateFrame,
   TrongDongBackdrop,
 } from "@/components/TrongDongBackdrop";
@@ -56,6 +57,7 @@ export default function HomePage() {
       <section className="border-traditional relative overflow-hidden rounded-2xl bg-[radial-gradient(ellipse_at_center,#982323_0%,#761717_55%,#4f0d0d_100%)] px-8 py-12 text-center text-[#faf6ee] shadow-xl sm:px-14 sm:py-14">
         <TrongDongBackdrop />
         <BannerOrnateFrame />
+        <BannerDragons />
         <div className="relative z-10 mx-auto max-w-4xl">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#c59b27]/60 bg-[#6b1313]/80 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-[#f4d87c]">
             <Sparkles className="h-3.5 w-3.5" />

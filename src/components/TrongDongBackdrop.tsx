@@ -316,3 +316,28 @@ export function NavbarOrnateBackdrop() {
     </div>
   );
 }
+
+/**
+ * Song Long chầu hai bên góc trên Banner Hoành Phi, kích thước cân đối theo màn hình.
+ */
+export function BannerDragons() {
+  return (
+    <div
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-0 z-[5] overflow-hidden select-none"
+    >
+      {/* Rồng trái hướng đầu vào giữa */}
+      <img
+        src="/images/dragon-gold.png"
+        alt=""
+        className="absolute top-5 left-5 h-auto w-20 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-6 sm:left-8 sm:w-28 sm:opacity-85 md:w-36 lg:top-7 lg:left-10 lg:w-44 lg:opacity-95 xl:w-52"
+      />
+      {/* Rồng phải lật đối xứng hướng đầu vào giữa */}
+      <img
+        src="/images/dragon-gold.png"
+        alt=""
+        className="absolute top-5 right-5 h-auto w-20 -scale-x-100 object-contain opacity-45 drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)] sm:top-6 sm:right-8 sm:w-28 sm:opacity-85 md:w-36 lg:top-7 lg:right-10 lg:w-44 lg:opacity-95 xl:w-52"
+      />
+    </div>
+  );
+}
