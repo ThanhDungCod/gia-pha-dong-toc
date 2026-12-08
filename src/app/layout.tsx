@@ -37,8 +37,7 @@ export default function RootLayout({
           </main>
           <footer className="no-print mt-12 border-t border-[#e2d5be] bg-[#f3ead8]/70 py-6 text-center text-xs text-[#6b5b4b]">
             <div className="mx-auto max-w-7xl px-4">
-              Gia Phả Điện Tử Dòng Tộc • Lưu trữ an toàn trên GitHub &amp; vận
-              hành trên Vercel
+              Gia Phả Điện Tử Dòng Tộc
             </div>
           </footer>
         </FamilyProvider>

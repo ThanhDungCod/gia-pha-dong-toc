@@ -286,8 +286,7 @@ export default function HomePage() {
             Quản Trị &amp; Nhập Excel
           </h3>
           <p className="mt-1 text-xs leading-relaxed text-[#6b5b4b]">
-            Thêm/sửa thành viên hoặc nhập hàng loạt 14 đời từ file CSV/JSON,
-            đồng bộ thẳng lên GitHub.
+            Thêm/sửa thành viên.
           </p>
         </Link>
       </section>
