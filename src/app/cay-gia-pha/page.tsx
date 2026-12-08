@@ -298,7 +298,7 @@ export default function FamilyTreePage() {
                 }`}
               >
                 <ListTree className="h-3.5 w-3.5" />
-                <span>Danh sách 14 đời</span>
+                <span>Danh sách các đời</span>
               </button>
             </div>
 

@@ -94,7 +94,7 @@ export default function XungHoPage() {
           </h1>
         </div>
         <p className="mt-1 text-xs text-[#6b5b4b]">
-          Chọn 2 thành viên bất kỳ trong 14 đời để hệ thống tự động tìm Tổ tiên
+          Chọn 2 thành viên bất kỳ trong dòng họ để hệ thống tự động tìm Tổ tiên
           chung gần nhất và xác định cách gọi vai vế chuẩn xác.
         </p>
 

@@ -547,11 +547,11 @@ export default function AdminPage() {
             <div className="flex items-center gap-2 text-[#8b1e1e]">
               <FileSpreadsheet className="h-5 w-5" />
               <h2 className="font-serif-vn text-lg font-bold">
-                Nhập hàng loạt 14 đời từ Excel (CSV) / JSON
+                Nhập hàng loạt từ Excel (CSV) / JSON
               </h2>
             </div>
             <p className="mt-2 text-xs leading-relaxed text-[#6b5b4b]">
-              Với dòng họ có 14 đời đông thành viên, bạn có thể tải file CSV mẫu
+              Với dòng họ nhiều đời đông thành viên, bạn có thể tải file CSV mẫu
               về mở bằng Excel, điền danh sách rồi tải lên lại chỉ trong 1 lần.
             </p>
 

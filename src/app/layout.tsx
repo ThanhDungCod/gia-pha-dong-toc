@@ -16,10 +16,24 @@ const notoSerif = Noto_Serif({
   variable: "--font-serif",
 });
 
+const SITE_TITLE = "Gia Phả Dòng Tộc | Lưu giữ cội nguồn";
+const SITE_DESCRIPTION =
+  "Website Gia phả điện tử: sơ đồ cây gia phả nhiều đời, lịch giỗ Âm - Dương lịch, tra cứu xưng hô và thư viện tư liệu dòng họ.";
+
 export const metadata: Metadata = {
-  title: "Gia Phả Dòng Tộc | Lưu giữ cội nguồn",
-  description:
-    "Website Gia phả điện tử: sơ đồ cây gia phả nhiều đời, lịch giỗ Âm - Dương lịch, tra cứu xưng hô và thư viện tư liệu dòng họ.",
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  openGraph: {
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    type: "website",
+    locale: "vi_VN",
+  },
+  twitter: {
+    card: "summary",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+  },
 };
 
 export default function RootLayout({
