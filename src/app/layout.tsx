@@ -17,7 +17,7 @@ const notoSerif = Noto_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Gia Phả Dòng Tộc | Lưu giữ cội nguồn 14 đời",
+  title: "Gia Phả Dòng Tộc | Lưu giữ cội nguồn",
   description:
     "Website Gia phả điện tử: sơ đồ cây gia phả nhiều đời, lịch giỗ Âm - Dương lịch, tra cứu xưng hô và thư viện tư liệu dòng họ.",
 };
