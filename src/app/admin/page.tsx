@@ -17,7 +17,11 @@ import {
   X,
 } from "lucide-react";
 import { useFamilyData } from "@/components/FamilyProvider";
-import { exportPeopleToCsv, parseCsvToPeople } from "@/lib/csv";
+import {
+  exportPeopleToCsv,
+  exportVietnameseTemplateCsv,
+  parseCsvToPeople,
+} from "@/lib/csv";
 import { matchesSearch } from "@/lib/vietnamese";
 import { FamilyConfig, Person } from "@/types/family";
 
@@ -222,7 +226,7 @@ export default function AdminPage() {
         const parsed = JSON.parse(text);
         importedPeople = Array.isArray(parsed) ? parsed : [];
       } else {
-        importedPeople = parseCsvToPeople(text);
+        importedPeople = parseCsvToPeople(text, people);
       }
 
       if (importedPeople.length === 0) {
@@ -597,27 +601,43 @@ export default function AdminPage() {
             <div className="flex items-center gap-2 text-[#8b1e1e]">
               <Download className="h-5 w-5" />
               <h2 className="font-serif-vn text-lg font-bold">
-                Sao lưu &amp; Tải file mẫu Excel
+                Bảng mẫu Google Sheets / Excel &amp; Sao lưu
               </h2>
             </div>
             <p className="mt-2 text-xs leading-relaxed text-[#6b5b4b]">
-              Tải toàn bộ dữ liệu gia phả hiện tại về máy tính để lưu trữ dự
-              phòng hoặc chỉnh sửa trên Excel (UTF-8 chuẩn tiếng Việt).
+              Toàn bộ tiêu đề cột đều là <strong>Tiếng Việt dễ hiểu</strong> (có
+              thể gõ <code>Nam/Nữ</code>, <code>Còn sống/Đã mất</code>, và gõ
+              tên Cha/Mẹ/Vợ/Chồng trực tiếp). Mở bằng Google Sheets rồi tải về{" "}
+              <code>.csv</code> để nhập lên đây.
             </p>
 
             <div className="mt-5 flex flex-col gap-3">
               <button
                 onClick={() =>
                   downloadFile(
+                    exportVietnameseTemplateCsv(),
+                    "Mau_Nhap_Gia_Pha_Google_Sheets.csv",
+                    "text/csv;charset=utf-8;"
+                  )
+                }
+                className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-[#c59b27] bg-amber-50 px-4 py-2.5 text-xs font-bold text-[#8b1e1e] hover:bg-amber-100"
+              >
+                <FileSpreadsheet className="h-4 w-4" />
+                <span>Tải bảng mẫu Tiếng Việt (Google Sheets / Excel)</span>
+              </button>
+
+              <button
+                onClick={() =>
+                  downloadFile(
                     exportPeopleToCsv(people),
-                    "gia-pha-excel.csv",
+                    "gia-pha-tieng-viet.csv",
                     "text/csv;charset=utf-8;"
                   )
                 }
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#8b1e1e] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#6b1313]"
               >
                 <FileSpreadsheet className="h-4 w-4" />
-                <span>Tải file CSV / Excel hiện tại</span>
+                <span>Tải dữ liệu gia phả hiện tại (.CSV Tiếng Việt)</span>
               </button>
 
               <button
