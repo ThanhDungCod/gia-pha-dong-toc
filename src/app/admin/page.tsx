@@ -682,7 +682,7 @@ export default function AdminPage() {
 
             <div>
               <label className="mb-1 block text-xs font-bold text-[#6b5b4b]">
-                Khẩu hiệu / Phụ đề
+                Địa chỉ
               </label>
               <input
                 type="text"
