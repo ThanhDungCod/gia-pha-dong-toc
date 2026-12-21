@@ -172,7 +172,7 @@
   },
   {
     "id": "14",
-    "fullName": "Nguyễn Thị Cẩm",
+    "fullName": "Nguyễn Thị Cầm",
     "gender": "female",
     "generation": 3,
     "isAlive": false,
@@ -263,7 +263,7 @@
   },
   {
     "id": "21",
-    "fullName": "Nguyễn Thị Lúy",
+    "fullName": "Nguyễn Thị Lũy",
     "gender": "female",
     "generation": 4,
     "isAlive": false,
@@ -361,7 +361,7 @@
   },
   {
     "id": "28",
-    "fullName": "Lê Thị Chẳn",
+    "fullName": "Lê Thị Chẵn",
     "gender": "female",
     "generation": 5,
     "isAlive": false,
@@ -441,7 +441,7 @@
   },
   {
     "id": "34",
-    "fullName": "Nguyễn Thị Hổ",
+    "fullName": "Nguyễn Thị Hồ",
     "gender": "female",
     "generation": 5,
     "isAlive": false,
@@ -543,7 +543,7 @@
   },
   {
     "id": "42",
-    "fullName": "Nguyễn Thị Quyển",
+    "fullName": "Nguyễn Thị Quyền",
     "gender": "female",
     "generation": 6,
     "isAlive": false,
@@ -690,7 +690,7 @@
   },
   {
     "id": "52",
-    "fullName": "Nguyễn Thị Bổng",
+    "fullName": "Nguyễn Thị Bỗng",
     "gender": "female",
     "generation": 6,
     "isAlive": false,
@@ -760,7 +760,7 @@
   },
   {
     "id": "57",
-    "fullName": "Nguyễn Thị Liễn",
+    "fullName": "Nguyễn Thị Liền",
     "gender": "female",
     "generation": 7,
     "isAlive": false,
@@ -2480,7 +2480,7 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
-    "deathLunar": "02",
+    "deathLunar": "2",
     "fatherId": "100",
     "motherId": "101",
     "biography": "Chết 02 ÂL (không ghi tháng). Vô tự"
@@ -2495,7 +2495,7 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
-    "deathLunar": "08",
+    "deathLunar": "8",
     "fatherId": "100",
     "motherId": "101",
     "biography": "Chết 08 ÂL (không ghi tháng). Vô tự"
