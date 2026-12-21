@@ -702,6 +702,37 @@
     "birthOrder": 2
   },
   {
+    "id": "56",
+    "fullName": "Nguyễn Tấn Trị",
+    "gender": "male",
+    "generation": 7,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "57"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "roleTitle": "Hiển Khảo Đồng Đường",
+    "fatherId": "46",
+    "motherId": "47",
+    "biography": "Phối hợp sinh hạ: 07 con",
+    "birthOrder": 2
+  },
+  {
+    "id": "57",
+    "fullName": "Võ Thị Hợi",
+    "gender": "female",
+    "generation": 7,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "56"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "roleTitle": "Hiển Tỷ",
+    "biography": "Hiển Tỷ"
+  },
+  {
     "id": "53",
     "fullName": "Nguyễn Thị Nhàn",
     "gender": "female",
@@ -739,37 +770,6 @@
     "fatherId": "46",
     "motherId": "47",
     "birthOrder": 5
-  },
-  {
-    "id": "56",
-    "fullName": "Nguyễn Tấn Trị",
-    "gender": "male",
-    "generation": 7,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "57"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "roleTitle": "Hiển Khảo Đồng Đường",
-    "fatherId": "46",
-    "motherId": "47",
-    "biography": "Phối hợp sinh hạ: 07 con",
-    "birthOrder": 2
-  },
-  {
-    "id": "57",
-    "fullName": "Võ Thị Hợi",
-    "gender": "female",
-    "generation": 7,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "56"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "roleTitle": "Hiển Tỷ",
-    "biography": "Hiển Tỷ"
   },
   {
     "id": "58",
