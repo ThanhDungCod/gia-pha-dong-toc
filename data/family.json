@@ -998,7 +998,7 @@
   },
   {
     "id": "73",
-    "fullName": "Nguyễn Tấn Đãi",
+    "fullName": "Nguyễn Tấn Phương",
     "gender": "male",
     "generation": 9,
     "isAlive": false,
@@ -1008,15 +1008,14 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "deathLunar": "16/09",
+    "deathDate": "1949",
     "fatherId": "62",
-    "motherId": "64",
-    "birthOrder": 5,
-    "biography": "Con vợ thứ"
+    "motherId": "63",
+    "birthOrder": 2
   },
   {
     "id": "74",
-    "fullName": "Phan Thị Nổi",
+    "fullName": "Nguyễn Thị Khanh",
     "gender": "female",
     "generation": 9,
     "isAlive": false,
@@ -1026,23 +1025,22 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "deathDate": "1987"
+    "deathDate": "1986"
   },
   {
     "id": "75",
-    "fullName": "Nguyễn Tấn Đằng",
-    "gender": "male",
+    "fullName": "Nguyễn Thị Ba",
+    "gender": "female",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "deathLunar": "13/04",
     "fatherId": "62",
-    "biography": "Con vợ thứ - Vô tự",
-    "motherId": "64",
-    "birthOrder": 6
+    "biography": "Chết nhỏ",
+    "motherId": "63",
+    "birthOrder": 3
   },
   {
     "id": "76",
@@ -1061,7 +1059,7 @@
   },
   {
     "id": "77",
-    "fullName": "Nguyễn Tấn Phương",
+    "fullName": "Nguyễn Tấn Đãi",
     "gender": "male",
     "generation": 9,
     "isAlive": false,
@@ -1071,14 +1069,15 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "deathDate": "1949",
+    "deathLunar": "16/09",
     "fatherId": "62",
-    "motherId": "63",
-    "birthOrder": 2
+    "motherId": "64",
+    "birthOrder": 5,
+    "biography": "Con vợ thứ"
   },
   {
     "id": "78",
-    "fullName": "Nguyễn Thị Khanh",
+    "fullName": "Phan Thị Nổi",
     "gender": "female",
     "generation": 9,
     "isAlive": false,
@@ -1088,22 +1087,23 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "deathDate": "1986"
+    "deathDate": "1987"
   },
   {
     "id": "79",
-    "fullName": "Nguyễn Thị Ba",
-    "gender": "female",
+    "fullName": "Nguyễn Tấn Đằng",
+    "gender": "male",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
+    "deathLunar": "13/04",
     "fatherId": "62",
-    "biography": "Chết nhỏ",
-    "motherId": "63",
-    "birthOrder": 3
+    "biography": "Con vợ thứ - Vô tự",
+    "motherId": "64",
+    "birthOrder": 6
   },
   {
     "id": "80",
@@ -1138,152 +1138,6 @@
   },
   {
     "id": "82",
-    "fullName": "Nguyễn Tấn Cẩm",
-    "gender": "male",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "83"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "deathLunar": "18/10",
-    "fatherId": "65",
-    "motherId": "66",
-    "hometown": "Thôn 6",
-    "biography": "Mất 18/10 âm lịch năm Ngọ. Sinh hạ: 07 con",
-    "birthOrder": 10
-  },
-  {
-    "id": "83",
-    "fullName": "Lê Thị Bẻo",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "82"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "deathLunar": "09/09",
-    "hometown": "Thôn 6",
-    "biography": "Mất 09/09 âm lịch năm Canh Ngọ"
-  },
-  {
-    "id": "84",
-    "fullName": "Nguyễn Tấn Điếu",
-    "gender": "male",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "85",
-      "86"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "deathDate": "1981",
-    "fatherId": "65",
-    "motherId": "66",
-    "biography": "Sinh hạ: 01 con (Phan Thị Lợi), 05 con (Ngô Thị Cưu)",
-    "birthOrder": 7
-  },
-  {
-    "id": "85",
-    "fullName": "Phan Thị Lợi",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "84"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "biography": "Sinh hạ 1 con"
-  },
-  {
-    "id": "86",
-    "fullName": "Ngô Thị Cưu",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "84"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "biography": "Sinh hạ: 05 con"
-  },
-  {
-    "id": "87",
-    "fullName": "Nguyễn Tấn Thú",
-    "gender": "male",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "88"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "deathDate": "1993",
-    "fatherId": "65",
-    "motherId": "66",
-    "hometown": "Thôn 1",
-    "biography": "Chết 1993; Sinh hạ: 06 con",
-    "birthOrder": 9
-  },
-  {
-    "id": "88",
-    "fullName": "Võ Thị Lựu",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "87"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "deathDate": "1992"
-  },
-  {
-    "id": "89",
-    "fullName": "Nguyễn Thị Liễu",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "65",
-    "motherId": "66",
-    "hometown": "Thôn 6",
-    "biography": "Chết, giá tộc Lê, thôn 6",
-    "birthOrder": 6
-  },
-  {
-    "id": "90",
-    "fullName": "Nguyễn Thị Qua",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "65",
-    "motherId": "66",
-    "biography": "Giá tộc Lê",
-    "birthOrder": 11
-  },
-  {
-    "id": "91",
     "fullName": "Nguyễn Thị Quể",
     "gender": "female",
     "generation": 9,
@@ -1299,7 +1153,7 @@
     "birthOrder": 2
   },
   {
-    "id": "92",
+    "id": "83",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 9,
@@ -1313,7 +1167,7 @@
     "birthOrder": 3
   },
   {
-    "id": "93",
+    "id": "84",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 9,
@@ -1327,7 +1181,7 @@
     "birthOrder": 4
   },
   {
-    "id": "94",
+    "id": "85",
     "fullName": "Nguyễn Thị Chiếu",
     "gender": "female",
     "generation": 9,
@@ -1343,14 +1197,77 @@
     "birthOrder": 5
   },
   {
-    "id": "95",
+    "id": "86",
+    "fullName": "Nguyễn Thị Liễu",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "65",
+    "motherId": "66",
+    "hometown": "Thôn 6",
+    "biography": "Chết, giá tộc Lê, thôn 6",
+    "birthOrder": 6
+  },
+  {
+    "id": "87",
+    "fullName": "Nguyễn Tấn Điếu",
+    "gender": "male",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "88",
+      "89"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "deathDate": "1981",
+    "fatherId": "65",
+    "motherId": "66",
+    "biography": "Sinh hạ: 01 con (Phan Thị Lợi), 05 con (Ngô Thị Cưu)",
+    "birthOrder": 7
+  },
+  {
+    "id": "88",
+    "fullName": "Phan Thị Lợi",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "87"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "biography": "Sinh hạ 1 con"
+  },
+  {
+    "id": "89",
+    "fullName": "Ngô Thị Cưu",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "87"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "biography": "Sinh hạ: 05 con"
+  },
+  {
+    "id": "90",
     "fullName": "Nguyễn Tấn Điểu",
     "gender": "male",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "96"
+      "91"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -1361,14 +1278,14 @@
     "birthOrder": 8
   },
   {
-    "id": "96",
+    "id": "91",
     "fullName": "Phan Thị Chiêm",
     "gender": "female",
     "generation": 9,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "95"
+      "90"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -1376,9 +1293,128 @@
     "biography": "Sinh hạ: 02 con"
   },
   {
-    "id": "97",
-    "fullName": "Nguyễn Vô Danh",
+    "id": "92",
+    "fullName": "Nguyễn Tấn Thú",
     "gender": "male",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "93"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "deathDate": "1993",
+    "fatherId": "65",
+    "motherId": "66",
+    "hometown": "Thôn 1",
+    "biography": "Chết 1993; Sinh hạ: 06 con",
+    "birthOrder": 9
+  },
+  {
+    "id": "93",
+    "fullName": "Võ Thị Lựu",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "92"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "deathDate": "1992"
+  },
+  {
+    "id": "94",
+    "fullName": "Nguyễn Tấn Cẩm",
+    "gender": "male",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "95"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "deathLunar": "18/10",
+    "fatherId": "65",
+    "motherId": "66",
+    "hometown": "Thôn 6",
+    "biography": "Mất 18/10 âm lịch năm Ngọ. Sinh hạ: 07 con",
+    "birthOrder": 10
+  },
+  {
+    "id": "95",
+    "fullName": "Lê Thị Bẻo",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "94"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "deathLunar": "09/09",
+    "hometown": "Thôn 6",
+    "biography": "Mất 09/09 âm lịch năm Canh Ngọ"
+  },
+  {
+    "id": "96",
+    "fullName": "Nguyễn Thị Qua",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "65",
+    "motherId": "66",
+    "biography": "Giá tộc Lê",
+    "birthOrder": 11
+  },
+  {
+    "id": "97",
+    "fullName": "Nguyễn Tấn Tập",
+    "gender": "male",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "98"
+    ],
+    "otherName": "Thoảng",
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Ba",
+    "deathDate": "1990",
+    "deathLunar": "19/09",
+    "fatherId": "67",
+    "motherId": "68",
+    "hometown": "Thôn 3",
+    "biography": "Sinh hạ: 08 con.",
+    "birthOrder": 2
+  },
+  {
+    "id": "98",
+    "fullName": "Phan Thị Như",
+    "gender": "female",
+    "generation": 9,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "97"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Ba",
+    "deathLunar": "22/07",
+    "hometown": "Thôn 3"
+  },
+  {
+    "id": "99",
+    "fullName": "Nguyễn Thị Du",
+    "gender": "female",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
@@ -1387,13 +1423,14 @@
     "branch": "Chi Ba",
     "fatherId": "67",
     "motherId": "68",
-    "biography": "Vô danh, thứ tám",
-    "birthOrder": 8
+    "hometown": "Thôn 2",
+    "biography": "Giá tộc Phan Phước, Thôn 2",
+    "birthOrder": 3
   },
   {
-    "id": "98",
-    "fullName": "Nguyễn Tấn Hậu",
-    "gender": "male",
+    "id": "100",
+    "fullName": "Nguyễn Thị Chiểu",
+    "gender": "female",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
@@ -1401,12 +1438,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "fatherId": "67",
-    "motherId": "69",
-    "biography": "Vô tự. Con vợ thứ (Dương Thị Thứ)",
-    "birthOrder": 9
+    "motherId": "68",
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Phan, thôn 3",
+    "birthOrder": 4
   },
   {
-    "id": "99",
+    "id": "101",
     "fullName": "Nguyễn Tấn Năm",
     "gender": "male",
     "generation": 9,
@@ -1422,44 +1460,8 @@
     "birthOrder": 5
   },
   {
-    "id": "100",
-    "fullName": "Nguyễn Tấn Tập",
-    "gender": "male",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "101"
-    ],
-    "otherName": "Thoảng",
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Ba",
-    "deathDate": "1990",
-    "deathLunar": "19/09",
-    "fatherId": "67",
-    "motherId": "68",
-    "hometown": "Thôn 3",
-    "biography": "Sinh hạ: 08 con.",
-    "birthOrder": 2
-  },
-  {
-    "id": "101",
-    "fullName": "Phan Thị Như",
-    "gender": "female",
-    "generation": 9,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "100"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Ba",
-    "deathLunar": "22/07",
-    "hometown": "Thôn 3"
-  },
-  {
     "id": "102",
-    "fullName": "Nguyễn Thị Du",
+    "fullName": "Nguyễn Thị Trung",
     "gender": "female",
     "generation": 9,
     "isAlive": false,
@@ -1469,9 +1471,9 @@
     "branch": "Chi Ba",
     "fatherId": "67",
     "motherId": "68",
-    "hometown": "Thôn 2",
-    "biography": "Giá tộc Phan Phước, Thôn 2",
-    "birthOrder": 3
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Dương, Thôn 3",
+    "birthOrder": 6
   },
   {
     "id": "103",
@@ -1492,8 +1494,8 @@
   },
   {
     "id": "104",
-    "fullName": "Nguyễn Thị Trung",
-    "gender": "female",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
@@ -1502,14 +1504,13 @@
     "branch": "Chi Ba",
     "fatherId": "67",
     "motherId": "68",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Dương, Thôn 3",
-    "birthOrder": 6
+    "biography": "Vô danh, thứ tám",
+    "birthOrder": 8
   },
   {
     "id": "105",
-    "fullName": "Nguyễn Thị Chiểu",
-    "gender": "female",
+    "fullName": "Nguyễn Tấn Hậu",
+    "gender": "male",
     "generation": 9,
     "isAlive": false,
     "isBloodline": true,
@@ -1517,304 +1518,37 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "fatherId": "67",
-    "motherId": "68",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Phan, thôn 3",
-    "birthOrder": 4
+    "motherId": "69",
+    "biography": "Vô tự. Con vợ thứ (Dương Thị Thứ)",
+    "birthOrder": 9
   },
   {
     "id": "106",
-    "fullName": "Nguyễn Tấn Long",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "107",
-      "108"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1939",
-    "deathDate": "2014",
-    "fatherId": "73",
-    "motherId": "74"
-  },
-  {
-    "id": "107",
-    "fullName": "Vũ Thị Hường",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "106"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1948",
-    "deathDate": "1989"
-  },
-  {
-    "id": "108",
-    "fullName": "Trần Thị Hà",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "106"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1954",
-    "deathDate": "2014"
-  },
-  {
-    "id": "109",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74"
-  },
-  {
-    "id": "110",
-    "fullName": "Nguyễn Tấn Á",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "111",
-      "112"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "1998",
-    "fatherId": "73",
-    "motherId": "74"
-  },
-  {
-    "id": "111",
-    "fullName": "Phan Thị Được",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "110"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "2008"
-  },
-  {
-    "id": "112",
-    "fullName": "Hoàng Thị Lan",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "110"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1949"
-  },
-  {
-    "id": "113",
-    "fullName": "Nguyễn Tấn Ca",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ; Vô tự"
-  },
-  {
-    "id": "114",
-    "fullName": "Nguyễn Tấn Còn",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ; Vô tự"
-  },
-  {
-    "id": "115",
-    "fullName": "Nguyễn Tấn Hoàng",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "2003",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Vô tự"
-  },
-  {
-    "id": "116",
-    "fullName": "Nguyễn Tấn Ích",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "117"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "2020",
-    "fatherId": "73",
-    "motherId": "74"
-  },
-  {
-    "id": "117",
-    "fullName": "Phan Thị Xâng",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "116"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1940"
-  },
-  {
-    "id": "118",
-    "fullName": "Nguyễn Tấn Lai",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ"
-  },
-  {
-    "id": "119",
-    "fullName": "Nguyễn Tấn Nho",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ"
-  },
-  {
-    "id": "120",
-    "fullName": "Nguyễn Thị Bổn",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "1950",
-    "fatherId": "73",
-    "motherId": "74",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Phan, thôn 3"
-  },
-  {
-    "id": "121",
-    "fullName": "Nguyễn Thị Đá",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "1954",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ"
-  },
-  {
-    "id": "122",
-    "fullName": "Nguyễn Thị Đốn",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ"
-  },
-  {
-    "id": "123",
-    "fullName": "Nguyễn Thị Sót",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "73",
-    "motherId": "74",
-    "biography": "Chết nhỏ"
-  },
-  {
-    "id": "124",
     "fullName": "Nguyễn Tấn Ất",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "125"
+      "107"
     ],
     "otherName": "Ngọc Anh",
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1927",
     "deathDate": "1969",
-    "fatherId": "77",
-    "motherId": "78"
+    "fatherId": "73",
+    "motherId": "74"
   },
   {
-    "id": "125",
+    "id": "107",
     "fullName": "Nguyễn Thị Lưu",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "124"
+      "106"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
@@ -1823,30 +1557,30 @@
     "biography": "Họ 'NGUYỄN' dán nhãn đè lên trên sơ đồ"
   },
   {
-    "id": "126",
+    "id": "108",
     "fullName": "Nguyễn Tấn Bàng",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "127"
+      "109"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1958",
-    "fatherId": "77",
-    "motherId": "78"
+    "fatherId": "73",
+    "motherId": "74"
   },
   {
-    "id": "127",
+    "id": "109",
     "fullName": "Phan Thị Cựu",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "126"
+      "108"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
@@ -1854,7 +1588,7 @@
     "deathDate": "1998"
   },
   {
-    "id": "128",
+    "id": "110",
     "fullName": "Nguyễn Tấn Danh",
     "gender": "male",
     "generation": 10,
@@ -1863,36 +1597,36 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "77",
-    "motherId": "78",
+    "fatherId": "73",
+    "motherId": "74",
     "biography": "Chết; Vô tự"
   },
   {
-    "id": "129",
+    "id": "111",
     "fullName": "Nguyễn Tấn Hoành",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "130"
+      "112"
     ],
     "otherName": "Chức",
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1969",
-    "fatherId": "77",
-    "motherId": "78"
+    "fatherId": "73",
+    "motherId": "74"
   },
   {
-    "id": "130",
+    "id": "112",
     "fullName": "Phan Thị Phụ",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "129"
+      "111"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
@@ -1900,37 +1634,37 @@
     "deathDate": "1998"
   },
   {
-    "id": "131",
+    "id": "113",
     "fullName": "Nguyễn Tấn Tranh",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "132"
+      "114"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "2008",
-    "fatherId": "77",
-    "motherId": "78"
+    "fatherId": "73",
+    "motherId": "74"
   },
   {
-    "id": "132",
+    "id": "114",
     "fullName": "Phan Thị Cầu",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "131"
+      "113"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1969"
   },
   {
-    "id": "133",
+    "id": "115",
     "fullName": "Nguyễn Thị Sanh",
     "gender": "female",
     "generation": 10,
@@ -1940,13 +1674,87 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1970",
-    "fatherId": "77",
-    "motherId": "78",
+    "fatherId": "73",
+    "motherId": "74",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Dương, thôn 3"
   },
   {
-    "id": "134",
+    "id": "116",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "73",
+    "motherId": "74"
+  },
+  {
+    "id": "117",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "73",
+    "motherId": "74"
+  },
+  {
+    "id": "118",
+    "fullName": "Nguyễn Tấn Long",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "119",
+      "120"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1939",
+    "deathDate": "2014",
+    "fatherId": "77",
+    "motherId": "78"
+  },
+  {
+    "id": "119",
+    "fullName": "Vũ Thị Hường",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "118"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1948",
+    "deathDate": "1989"
+  },
+  {
+    "id": "120",
+    "fullName": "Trần Thị Hà",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "118"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1954",
+    "deathDate": "2014"
+  },
+  {
+    "id": "121",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 10,
@@ -1957,11 +1765,202 @@
     "branch": "Chi Nhất",
     "fatherId": "77",
     "motherId": "78"
+  },
+  {
+    "id": "122",
+    "fullName": "Nguyễn Tấn Á",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "123",
+      "124"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "1998",
+    "fatherId": "77",
+    "motherId": "78"
+  },
+  {
+    "id": "123",
+    "fullName": "Phan Thị Được",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "122"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "2008"
+  },
+  {
+    "id": "124",
+    "fullName": "Hoàng Thị Lan",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "122"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1949"
+  },
+  {
+    "id": "125",
+    "fullName": "Nguyễn Tấn Ca",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ; Vô tự"
+  },
+  {
+    "id": "126",
+    "fullName": "Nguyễn Tấn Còn",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ; Vô tự"
+  },
+  {
+    "id": "127",
+    "fullName": "Nguyễn Tấn Hoàng",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "2003",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Vô tự"
+  },
+  {
+    "id": "128",
+    "fullName": "Nguyễn Tấn Ích",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "129"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "2020",
+    "fatherId": "77",
+    "motherId": "78"
+  },
+  {
+    "id": "129",
+    "fullName": "Phan Thị Xâng",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "128"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1940"
+  },
+  {
+    "id": "130",
+    "fullName": "Nguyễn Tấn Lai",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ"
+  },
+  {
+    "id": "131",
+    "fullName": "Nguyễn Tấn Nho",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ"
+  },
+  {
+    "id": "132",
+    "fullName": "Nguyễn Thị Bổn",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "1950",
+    "fatherId": "77",
+    "motherId": "78",
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Phan, thôn 3"
+  },
+  {
+    "id": "133",
+    "fullName": "Nguyễn Thị Đá",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "1954",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ"
+  },
+  {
+    "id": "134",
+    "fullName": "Nguyễn Thị Đốn",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "77",
+    "motherId": "78",
+    "biography": "Chết nhỏ"
   },
   {
     "id": "135",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
+    "fullName": "Nguyễn Thị Sót",
+    "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
@@ -1969,11 +1968,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "fatherId": "77",
-    "motherId": "78"
+    "motherId": "78",
+    "biography": "Chết nhỏ"
   },
   {
     "id": "136",
-    "fullName": "Nguyễn Tấn Hai",
+    "fullName": "Nguyễn Tấn Thái",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
@@ -1983,14 +1983,13 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "birthDate": "1934",
-    "deathDate": "2023",
-    "fatherId": "82",
-    "motherId": "83"
+    "fatherId": "87",
+    "motherId": "89",
+    "hometown": "Thôn 1"
   },
   {
     "id": "137",
-    "fullName": "Bùi Thị Phụng",
+    "fullName": "Phan Thị Xá",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
@@ -2000,160 +1999,10 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "birthDate": "1945",
-    "deathDate": "2010"
+    "hometown": "Thôn 1"
   },
   {
     "id": "138",
-    "fullName": "Nguyễn Tấn Lài",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "139"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1945",
-    "fatherId": "82",
-    "motherId": "83"
-  },
-  {
-    "id": "139",
-    "fullName": "Dương Thị Tấn",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "138"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1947"
-  },
-  {
-    "id": "140",
-    "fullName": "Nguyễn Thị Lệ",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1947",
-    "fatherId": "82",
-    "motherId": "83",
-    "hometown": "Bình Giang",
-    "biography": "Giá tộc Đỗ, Bình Giang"
-  },
-  {
-    "id": "141",
-    "fullName": "Nguyễn Tấn Linh",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "142"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1954",
-    "fatherId": "82",
-    "motherId": "83",
-    "hometown": "Thôn 1"
-  },
-  {
-    "id": "142",
-    "fullName": "Phan Thị Hồng",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "141"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1959",
-    "hometown": "Thôn 1",
-    "biography": "Quán Thôn 1"
-  },
-  {
-    "id": "143",
-    "fullName": "Nguyễn Tấn Lặc",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "82",
-    "motherId": "83",
-    "biography": "Vô tự"
-  },
-  {
-    "id": "144",
-    "fullName": "Nguyễn Thị Cái",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "82",
-    "motherId": "83"
-  },
-  {
-    "id": "145",
-    "fullName": "Nguyễn Thị Hết",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "82",
-    "motherId": "83"
-  },
-  {
-    "id": "146",
-    "fullName": "Nguyễn Tấn Thái",
-    "gender": "male",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "147"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "86",
-    "hometown": "Thôn 1"
-  },
-  {
-    "id": "147",
-    "fullName": "Phan Thị Xá",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": false,
-    "spouseIds": [
-      "146"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "hometown": "Thôn 1"
-  },
-  {
-    "id": "148",
     "fullName": "Nguyễn Thị Nhứt",
     "gender": "female",
     "generation": 10,
@@ -2162,13 +2011,13 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "86",
+    "fatherId": "87",
+    "motherId": "89",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Phan, Thôn 3"
   },
   {
-    "id": "149",
+    "id": "139",
     "fullName": "Nguyễn Thị Thẩm",
     "gender": "female",
     "generation": 10,
@@ -2177,11 +2026,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "86"
+    "fatherId": "87",
+    "motherId": "89"
   },
   {
-    "id": "150",
+    "id": "140",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 10,
@@ -2190,12 +2039,12 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "85",
+    "fatherId": "87",
+    "motherId": "88",
     "biography": "Con vợ chính"
   },
   {
-    "id": "151",
+    "id": "141",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 10,
@@ -2204,25 +2053,173 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "86"
+    "fatherId": "87",
+    "motherId": "89"
+  },
+  {
+    "id": "142",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "87",
+    "motherId": "89"
+  },
+  {
+    "id": "143",
+    "fullName": "Nguyễn Tấn Trưởng",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "90",
+    "motherId": "91",
+    "biography": "Vô tự"
+  },
+  {
+    "id": "144",
+    "fullName": "Nguyễn Thị Khách",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "90",
+    "motherId": "91",
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Bùi, Thôn 3"
+  },
+  {
+    "id": "145",
+    "fullName": "Nguyễn Tấn Ái",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "146"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1935",
+    "deathDate": "1969",
+    "fatherId": "92",
+    "motherId": "93"
+  },
+  {
+    "id": "146",
+    "fullName": "Trần Thị Xí",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": false,
+    "spouseIds": [
+      "145"
+    ],
+    "otherName": "Lê",
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1937",
+    "deathDate": "2012"
+  },
+  {
+    "id": "147",
+    "fullName": "Nguyễn Tấn Tân",
+    "gender": "male",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [
+      "148"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "92",
+    "motherId": "93"
+  },
+  {
+    "id": "148",
+    "fullName": "Nguyễn Thị Mót",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "147"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1932"
+  },
+  {
+    "id": "149",
+    "fullName": "Nguyễn Thị Ân",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "92",
+    "motherId": "93",
+    "hometown": "Thôn 3",
+    "biography": "Chết, giá tộc Trần, thôn 3"
+  },
+  {
+    "id": "150",
+    "fullName": "Nguyễn Thị Ánh Tuyết",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "92",
+    "motherId": "93"
+  },
+  {
+    "id": "151",
+    "fullName": "Nguyễn Thị Bán",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "92",
+    "motherId": "93",
+    "hometown": "Thôn 2",
+    "biography": "Giá tộc Ngô, thôn 2"
   },
   {
     "id": "152",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
+    "fullName": "Nguyễn Thị Trắc",
+    "gender": "female",
     "generation": 10,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "84",
-    "motherId": "86"
+    "fatherId": "92",
+    "motherId": "93",
+    "biography": "Chết"
   },
   {
     "id": "153",
-    "fullName": "Nguyễn Tấn Ái",
+    "fullName": "Nguyễn Tấn Hai",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
@@ -2232,14 +2229,14 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "birthDate": "1935",
-    "deathDate": "1969",
-    "fatherId": "87",
-    "motherId": "88"
+    "birthDate": "1934",
+    "deathDate": "2023",
+    "fatherId": "94",
+    "motherId": "95"
   },
   {
     "id": "154",
-    "fullName": "Trần Thị Xí",
+    "fullName": "Bùi Thị Phụng",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
@@ -2247,30 +2244,30 @@
     "spouseIds": [
       "153"
     ],
-    "otherName": "Lê",
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "birthDate": "1937",
-    "deathDate": "2012"
+    "birthDate": "1945",
+    "deathDate": "2010"
   },
   {
     "id": "155",
-    "fullName": "Nguyễn Tấn Tân",
+    "fullName": "Nguyễn Tấn Lài",
     "gender": "male",
     "generation": 10,
-    "isAlive": false,
+    "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
       "156"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "87",
-    "motherId": "88"
+    "birthDate": "1945",
+    "fatherId": "94",
+    "motherId": "95"
   },
   {
     "id": "156",
-    "fullName": "Nguyễn Thị Mót",
+    "fullName": "Dương Thị Tấn",
     "gender": "female",
     "generation": 10,
     "isAlive": true,
@@ -2280,68 +2277,60 @@
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "birthDate": "1932"
+    "birthDate": "1947"
   },
   {
     "id": "157",
-    "fullName": "Nguyễn Thị Ân",
+    "fullName": "Nguyễn Thị Lệ",
     "gender": "female",
     "generation": 10,
-    "isAlive": false,
+    "isAlive": true,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "87",
-    "motherId": "88",
-    "hometown": "Thôn 3",
-    "biography": "Chết, giá tộc Trần, thôn 3"
+    "birthDate": "1947",
+    "fatherId": "94",
+    "motherId": "95",
+    "hometown": "Bình Giang",
+    "biography": "Giá tộc Đỗ, Bình Giang"
   },
   {
     "id": "158",
-    "fullName": "Nguyễn Thị Ánh Tuyết",
-    "gender": "female",
+    "fullName": "Nguyễn Tấn Linh",
+    "gender": "male",
     "generation": 10,
     "isAlive": true,
     "isBloodline": true,
-    "spouseIds": [],
+    "spouseIds": [
+      "159"
+    ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "87",
-    "motherId": "88"
+    "birthDate": "1954",
+    "fatherId": "94",
+    "motherId": "95",
+    "hometown": "Thôn 1"
   },
   {
     "id": "159",
-    "fullName": "Nguyễn Thị Bán",
+    "fullName": "Phan Thị Hồng",
     "gender": "female",
     "generation": 10,
     "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
+    "isBloodline": false,
+    "spouseIds": [
+      "158"
+    ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "87",
-    "motherId": "88",
-    "hometown": "Thôn 2",
-    "biography": "Giá tộc Ngô, thôn 2"
+    "birthDate": "1959",
+    "hometown": "Thôn 1",
+    "biography": "Quán Thôn 1"
   },
   {
     "id": "160",
-    "fullName": "Nguyễn Thị Trắc",
-    "gender": "female",
-    "generation": 10,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "87",
-    "motherId": "88",
-    "biography": "Chết"
-  },
-  {
-    "id": "161",
-    "fullName": "Nguyễn Tấn Trưởng",
+    "fullName": "Nguyễn Tấn Lặc",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
@@ -2349,13 +2338,13 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "95",
-    "motherId": "96",
+    "fatherId": "94",
+    "motherId": "95",
     "biography": "Vô tự"
   },
   {
-    "id": "162",
-    "fullName": "Nguyễn Thị Khách",
+    "id": "161",
+    "fullName": "Nguyễn Thị Cái",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
@@ -2363,10 +2352,21 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "95",
-    "motherId": "96",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Bùi, Thôn 3"
+    "fatherId": "94",
+    "motherId": "95"
+  },
+  {
+    "id": "162",
+    "fullName": "Nguyễn Thị Hết",
+    "gender": "female",
+    "generation": 10,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "94",
+    "motherId": "95"
   },
   {
     "id": "163",
@@ -2383,8 +2383,8 @@
     "branch": "Chi Ba",
     "birthDate": "1926",
     "deathDate": "1998",
-    "fatherId": "100",
-    "motherId": "101"
+    "fatherId": "97",
+    "motherId": "98"
   },
   {
     "id": "164",
@@ -2432,8 +2432,8 @@
     "branch": "Chi Ba",
     "birthDate": "1930",
     "deathDate": "2019",
-    "fatherId": "100",
-    "motherId": "101"
+    "fatherId": "97",
+    "motherId": "98"
   },
   {
     "id": "167",
@@ -2464,8 +2464,8 @@
     "branch": "Chi Ba",
     "birthDate": "1934",
     "deathDate": "2020",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Bùi, Thôn 3"
   },
@@ -2481,8 +2481,8 @@
     "branch": "Chi Ba",
     "birthDate": "1937",
     "deathDate": "2014",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "hometown": "Bàu Bình",
     "biography": "Giá tộc Nguyễn, Bầu Bình"
   },
@@ -2497,8 +2497,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "birthDate": "1944",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Bùi, Thôn 3"
   },
@@ -2513,8 +2513,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "deathLunar": "2",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "biography": "Chết 02 ÂL (không ghi tháng). Vô tự"
   },
   {
@@ -2528,8 +2528,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "deathLunar": "8",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "biography": "Chết 08 ÂL (không ghi tháng). Vô tự"
   },
   {
@@ -2543,441 +2543,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
     "deathDate": "1973",
-    "fatherId": "100",
-    "motherId": "101",
+    "fatherId": "97",
+    "motherId": "98",
     "hometown": "Bàu Bình",
     "biography": "Giá tộc Phạm, Bàu Bình"
   },
   {
     "id": "174",
-    "fullName": "Nguyễn Thị Cúc",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1954",
-    "deathDate": "1974",
-    "fatherId": "106"
-  },
-  {
-    "id": "175",
-    "fullName": "Nguyễn Tấn Tân",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "176"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1958",
-    "fatherId": "106"
-  },
-  {
-    "id": "176",
-    "fullName": "Phan Thị Thu",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "175"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1958"
-  },
-  {
-    "id": "177",
-    "fullName": "Nguyễn Tấn Tư",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "178"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1959",
-    "fatherId": "106"
-  },
-  {
-    "id": "178",
-    "fullName": "Đào Thị Liêm",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "177"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1961"
-  },
-  {
-    "id": "179",
-    "fullName": "Nguyễn Tấn Năm",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [
-      "180"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1962",
-    "deathDate": "2005",
-    "fatherId": "106"
-  },
-  {
-    "id": "180",
-    "fullName": "Thủy Thị Kim Dung",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "179"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1966"
-  },
-  {
-    "id": "181",
-    "fullName": "Nguyễn Tấn Bảy",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "182"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1966",
-    "fatherId": "106"
-  },
-  {
-    "id": "182",
-    "fullName": "Trần Thị Lý",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "181"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1964"
-  },
-  {
-    "id": "183",
-    "fullName": "Nguyễn Tấn Sáu",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "106",
-    "biography": "Vô tự"
-  },
-  {
-    "id": "184",
-    "fullName": "Nguyễn Tấn Tùng",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "185"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1957",
-    "fatherId": "110"
-  },
-  {
-    "id": "185",
-    "fullName": "Ngô Thị Thành",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "184"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1958"
-  },
-  {
-    "id": "186",
-    "fullName": "Nguyễn Tấn Sơn",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "187"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1960",
-    "fatherId": "110",
-    "hometown": "Thôn 3"
-  },
-  {
-    "id": "187",
-    "fullName": "Phan Thị Hai",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "186"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1963",
-    "hometown": "Thôn 3"
-  },
-  {
-    "id": "188",
-    "fullName": "Nguyễn Thị Lan",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "110"
-  },
-  {
-    "id": "189",
-    "fullName": "Nguyễn Thị Xuân",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "110",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Bùi, thôn 3"
-  },
-  {
-    "id": "190",
-    "fullName": "Nguyễn Tấn Hà",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "191"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1973",
-    "fatherId": "116",
-    "motherId": "117",
-    "hometown": "Hà Nội"
-  },
-  {
-    "id": "191",
-    "fullName": "Hoàng Thị Hường",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "190"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1980",
-    "hometown": "Hà Nội"
-  },
-  {
-    "id": "192",
-    "fullName": "Nguyễn Thị Lan Hương",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1973",
-    "fatherId": "116",
-    "motherId": "117",
-    "hometown": "Hà Nội",
-    "biography": "Giá tộc Nguyễn, Hà Nội"
-  },
-  {
-    "id": "193",
-    "fullName": "Nguyễn Tấn Dũng",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "194"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1977",
-    "fatherId": "106",
-    "motherId": "107",
-    "birthOrder": 2
-  },
-  {
-    "id": "194",
-    "fullName": "Phan Thị Xuân Hiếu",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "193"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1981"
-  },
-  {
-    "id": "195",
-    "fullName": "Nguyễn Thị Thúy Hằng",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1981",
-    "fatherId": "106",
-    "motherId": "107",
-    "hometown": "Bình Nguyên",
-    "biography": "Giá tộc Trần, Bình Nguyên"
-  },
-  {
-    "id": "196",
-    "fullName": "Nguyễn Tấn Trà",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "197"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1985",
-    "fatherId": "116",
-    "motherId": "117"
-  },
-  {
-    "id": "197",
-    "fullName": "Nguyễn Thị Thanh Mai",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "196"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1984"
-  },
-  {
-    "id": "198",
-    "fullName": "Nguyễn Thị Hương",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1992",
-    "fatherId": "116",
-    "motherId": "117",
-    "hometown": "Tam Kỳ",
-    "biography": "Giá tộc Nguyễn, Tam Kỳ"
-  },
-  {
-    "id": "199",
-    "fullName": "Nguyễn Tấn Tồn",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "116",
-    "motherId": "117",
-    "biography": "Chết nhỏ; Vô tự"
-  },
-  {
-    "id": "200",
-    "fullName": "Nguyễn Tấn Văn",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "deathDate": "1962",
-    "fatherId": "116",
-    "motherId": "117",
-    "biography": "Vô tự"
-  },
-  {
-    "id": "201",
-    "fullName": "Nguyễn Thị Minh",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "116",
-    "motherId": "117"
-  },
-  {
-    "id": "202",
-    "fullName": "Nguyễn Thị Thọ",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "116",
-    "motherId": "117",
-    "hometown": "Thôn 2",
-    "biography": "Giá tộc Phan, thôn 2"
-  },
-  {
-    "id": "203",
     "fullName": "Nguyễn Thị Nhạn",
     "gender": "female",
     "generation": 11,
@@ -2987,42 +2559,42 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1985",
-    "fatherId": "124",
-    "motherId": "125",
+    "fatherId": "106",
+    "motherId": "107",
     "biography": "[lưu ý] Năm sinh 1985 sau năm mất của cha (1969) trên sơ đồ"
   },
   {
-    "id": "204",
+    "id": "175",
     "fullName": "Nguyễn Tấn Hường",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "205"
+      "176"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1970",
-    "fatherId": "124",
-    "motherId": "125",
+    "fatherId": "106",
+    "motherId": "107",
     "biography": "[lưu ý] Sơ đồ ghi '(CHẾT 1970)' nhưng đường nối lại dẫn tới nhiều con Đời 12 sinh 1981-1994"
   },
   {
-    "id": "205",
+    "id": "176",
     "fullName": "Phan Thị Cử",
     "gender": "female",
     "generation": 11,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "204"
+      "175"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất"
   },
   {
-    "id": "206",
+    "id": "177",
     "fullName": "Nguyễn Tấn Sào",
     "gender": "male",
     "generation": 11,
@@ -3031,12 +2603,12 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "124",
-    "motherId": "125",
+    "fatherId": "106",
+    "motherId": "107",
     "biography": "Chết nhỏ; Vô tự"
   },
   {
-    "id": "207",
+    "id": "178",
     "fullName": "Nguyễn Tấn Tuấn",
     "gender": "male",
     "generation": 11,
@@ -3046,12 +2618,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1968",
-    "fatherId": "124",
-    "motherId": "125",
+    "fatherId": "106",
+    "motherId": "107",
     "biography": "Chết 1968; Vô tự"
   },
   {
-    "id": "208",
+    "id": "179",
     "fullName": "Nguyễn Thị Nhồng",
     "gender": "female",
     "generation": 11,
@@ -3061,12 +2633,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1968",
-    "fatherId": "124",
-    "motherId": "125",
+    "fatherId": "106",
+    "motherId": "107",
     "biography": "Chết 1968"
   },
   {
-    "id": "209",
+    "id": "180",
     "fullName": "Nguyễn Thị Đào",
     "gender": "female",
     "generation": 11,
@@ -3076,13 +2648,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1940",
-    "fatherId": "129",
-    "motherId": "130",
+    "fatherId": "111",
+    "motherId": "112",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Bùi Văn Thôn 3; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "210",
+    "id": "181",
     "fullName": "Nguyễn Thị Huệ",
     "gender": "female",
     "generation": 11,
@@ -3092,13 +2664,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1969",
-    "fatherId": "129",
-    "motherId": "130",
+    "fatherId": "111",
+    "motherId": "112",
     "hometown": "Thôn 3",
     "biography": "Giá họ Dương Thôn 3; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "211",
+    "id": "182",
     "fullName": "Nguyễn Thị Ít",
     "gender": "female",
     "generation": 11,
@@ -3109,12 +2681,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1971",
-    "fatherId": "129",
-    "motherId": "130",
+    "fatherId": "111",
+    "motherId": "112",
     "biography": "Không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "212",
+    "id": "183",
     "fullName": "Nguyễn Thị Phụng",
     "gender": "female",
     "generation": 11,
@@ -3124,12 +2696,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1931",
-    "fatherId": "129",
-    "motherId": "130",
+    "fatherId": "111",
+    "motherId": "112",
     "biography": "Tên trên sơ đồ bị lem mực ở nguyên âm (đọc là Phụng/Phửng)"
   },
   {
-    "id": "213",
+    "id": "184",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 11,
@@ -3138,12 +2710,12 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "129",
-    "motherId": "130",
+    "fatherId": "111",
+    "motherId": "112",
     "biography": "Nằm giữa Nguyễn Thị Huệ và Nguyễn Thị Đào"
   },
   {
-    "id": "214",
+    "id": "185",
     "fullName": "Nguyễn Tấn Ảnh",
     "gender": "male",
     "generation": 11,
@@ -3154,12 +2726,12 @@
     "branch": "Chi Nhất",
     "birthDate": "1949",
     "deathDate": "1970",
-    "fatherId": "131",
-    "motherId": "132",
+    "fatherId": "113",
+    "motherId": "114",
     "biography": "Vô tự; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "215",
+    "id": "186",
     "fullName": "Nguyễn Thị Hoa",
     "gender": "female",
     "generation": 11,
@@ -3169,13 +2741,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1953",
-    "fatherId": "131",
-    "motherId": "132",
+    "fatherId": "113",
+    "motherId": "114",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Huỳnh Thôn 3; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "216",
+    "id": "187",
     "fullName": "Nguyễn Thị Lý",
     "gender": "female",
     "generation": 11,
@@ -3185,44 +2757,44 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1955",
-    "fatherId": "131",
-    "motherId": "132",
+    "fatherId": "113",
+    "motherId": "114",
     "hometown": "Đà Nẵng",
     "biography": "Giá tộc Dương Đà Nẵng; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "217",
+    "id": "188",
     "fullName": "Nguyễn Tấn Tâm",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "218"
+      "189"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1959",
-    "fatherId": "131",
-    "motherId": "132",
+    "fatherId": "113",
+    "motherId": "114",
     "biography": "Không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "218",
+    "id": "189",
     "fullName": "Phan Thị Tưởng",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "217"
+      "188"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1958"
   },
   {
-    "id": "219",
+    "id": "190",
     "fullName": "Nguyễn Tấn Hồng",
     "gender": "male",
     "generation": 11,
@@ -3233,440 +2805,440 @@
     "branch": "Chi Nhất",
     "birthDate": "1962",
     "deathDate": "1985",
-    "fatherId": "131",
-    "motherId": "132",
+    "fatherId": "113",
+    "motherId": "114",
     "biography": "Vô tự; không có đường nối dọc lên Đời 10"
   },
   {
-    "id": "220",
-    "fullName": "Nguyễn Thị Hai",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1968",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Thôn 2",
-    "biography": "Giá tộc Võ, thôn 2"
-  },
-  {
-    "id": "221",
-    "fullName": "Nguyễn Tấn Cường",
+    "id": "191",
+    "fullName": "Nguyễn Tấn Dũng",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "222"
+      "192"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1970",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Miền Bắc"
+    "branch": "Chi Nhất",
+    "birthDate": "1977",
+    "fatherId": "118",
+    "motherId": "119",
+    "birthOrder": 2
   },
   {
-    "id": "222",
-    "fullName": "Nguyễn Thị Phượng",
+    "id": "192",
+    "fullName": "Phan Thị Xuân Hiếu",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "221"
+      "191"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1973",
-    "hometown": "Miền Bắc"
+    "branch": "Chi Nhất",
+    "birthDate": "1981"
   },
   {
-    "id": "223",
-    "fullName": "Nguyễn Thị Bốn",
+    "id": "193",
+    "fullName": "Nguyễn Thị Cúc",
     "gender": "female",
     "generation": 11,
-    "isAlive": true,
+    "isAlive": false,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1973",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Thôn 3",
-    "biography": "Giá tộc Huỳnh, thôn 3"
+    "branch": "Chi Nhất",
+    "birthDate": "1954",
+    "deathDate": "1974",
+    "fatherId": "118"
   },
   {
-    "id": "224",
+    "id": "194",
+    "fullName": "Nguyễn Tấn Tân",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "195"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1958",
+    "fatherId": "118"
+  },
+  {
+    "id": "195",
+    "fullName": "Phan Thị Thu",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "194"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1958"
+  },
+  {
+    "id": "196",
+    "fullName": "Nguyễn Tấn Tư",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "197"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1959",
+    "fatherId": "118"
+  },
+  {
+    "id": "197",
+    "fullName": "Đào Thị Liêm",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "196"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1961"
+  },
+  {
+    "id": "198",
     "fullName": "Nguyễn Tấn Năm",
     "gender": "male",
     "generation": 11,
-    "isAlive": true,
+    "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "225"
+      "199"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1976",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Xã Bình Đào"
+    "branch": "Chi Nhất",
+    "birthDate": "1962",
+    "deathDate": "2005",
+    "fatherId": "118"
   },
   {
-    "id": "225",
-    "fullName": "Lê Thị Hiếu",
+    "id": "199",
+    "fullName": "Thủy Thị Kim Dung",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "224"
+      "198"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1982",
-    "hometown": "Xã Bình Đào"
+    "branch": "Chi Nhất",
+    "birthDate": "1966"
   },
   {
-    "id": "226",
-    "fullName": "Nguyễn Thị Sáu",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1979",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Huế",
-    "biography": "Giá tộc Trần, Huế"
-  },
-  {
-    "id": "227",
+    "id": "200",
     "fullName": "Nguyễn Tấn Bảy",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1982",
-    "fatherId": "136",
-    "motherId": "137"
-  },
-  {
-    "id": "228",
-    "fullName": "Nguyễn Tấn Mười",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
     "spouseIds": [
-      "229"
+      "201"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1989",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Xã Bình Sa"
+    "branch": "Chi Nhất",
+    "birthDate": "1966",
+    "fatherId": "118"
   },
   {
-    "id": "229",
-    "fullName": "Trần Thị Sang",
+    "id": "201",
+    "fullName": "Trần Thị Lý",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "228"
+      "200"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "hometown": "Xã Bình Sa"
+    "branch": "Chi Nhất",
+    "birthDate": "1964"
   },
   {
-    "id": "230",
-    "fullName": "Nguyễn Tấn Vô Danh",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "136",
-    "motherId": "137"
-  },
-  {
-    "id": "231",
-    "fullName": "Nguyễn Thị Tám",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "136",
-    "motherId": "137"
-  },
-  {
-    "id": "232",
-    "fullName": "Nguyễn Tấn Mười",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "233"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1969",
-    "fatherId": "138",
-    "motherId": "139",
-    "biography": "Năm sinh mờ nhỏ ở"
-  },
-  {
-    "id": "233",
-    "fullName": "Trần Thị Sang",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "232"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "hometown": "Xã Bình Sa",
-    "biography": "Quán xã Bình Sa"
-  },
-  {
-    "id": "234",
-    "fullName": "Nguyễn Tấn Bé",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "otherName": "Chỉ",
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1976",
-    "fatherId": "138",
-    "motherId": "139"
-  },
-  {
-    "id": "235",
-    "fullName": "Nguyễn Tấn Nhớ",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "236"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1978",
-    "fatherId": "138",
-    "motherId": "139",
-    "hometown": "Hòa Xuân, Đà Nẵng"
-  },
-  {
-    "id": "236",
-    "fullName": "Lê Thị Đến",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "235"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "hometown": "Hòa Xuân, Đà Nẵng"
-  },
-  {
-    "id": "237",
-    "fullName": "Nguyễn Thị Hải",
+    "id": "202",
+    "fullName": "Nguyễn Thị Thúy Hằng",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1983",
-    "fatherId": "138",
-    "motherId": "139",
-    "hometown": "Duy Thành",
-    "biography": "Giá tộc Trần, Duy Thành"
-  },
-  {
-    "id": "238",
-    "fullName": "Nguyễn Tấn Chinh",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "239"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1984",
-    "fatherId": "138",
-    "motherId": "139",
-    "hometown": "Xã Bình Phú, Thăng Bình"
-  },
-  {
-    "id": "239",
-    "fullName": "Nguyễn Thị Tiên",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "238"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "hometown": "Xã Bình Phú, Thăng Bình"
-  },
-  {
-    "id": "240",
-    "fullName": "Nguyễn Thị Lại",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1986",
-    "fatherId": "138",
-    "motherId": "139",
-    "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Huỳnh, Đà Nẵng"
-  },
-  {
-    "id": "241",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "138",
-    "motherId": "139"
-  },
-  {
-    "id": "242",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "138",
-    "motherId": "139"
-  },
-  {
-    "id": "243",
-    "fullName": "Nguyễn Tấn Chí Tuấn",
-    "gender": "male",
-    "generation": 11,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
+    "branch": "Chi Nhất",
     "birthDate": "1981",
-    "fatherId": "141",
-    "motherId": "142",
+    "fatherId": "118",
+    "motherId": "119",
+    "hometown": "Bình Nguyên",
+    "biography": "Giá tộc Trần, Bình Nguyên"
+  },
+  {
+    "id": "203",
+    "fullName": "Nguyễn Tấn Sáu",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "118",
     "biography": "Vô tự"
   },
   {
-    "id": "244",
-    "fullName": "Nguyễn Thị Thủy",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1987",
-    "fatherId": "141",
-    "motherId": "142",
-    "hometown": "Nghệ An",
-    "biography": "Giá tộc Hoàng, Nghệ An"
-  },
-  {
-    "id": "245",
-    "fullName": "Nguyễn Thị Hà",
-    "gender": "female",
-    "generation": 11,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1989",
-    "fatherId": "141",
-    "motherId": "142",
-    "hometown": "Thôn 2",
-    "biography": "Giá tộc Nguyễn, Thôn 2"
-  },
-  {
-    "id": "246",
-    "fullName": "Nguyễn Tấn Chí Hùng",
+    "id": "204",
+    "fullName": "Nguyễn Tấn Tùng",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "247"
+      "205"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1992",
-    "fatherId": "141",
-    "motherId": "142"
+    "branch": "Chi Nhất",
+    "birthDate": "1957",
+    "fatherId": "122"
   },
   {
-    "id": "247",
-    "fullName": "Trần Hương Giang",
+    "id": "205",
+    "fullName": "Ngô Thị Thành",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "246"
+      "204"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1993",
-    "hometown": "Tam Tiến, Núi Thành"
+    "branch": "Chi Nhất",
+    "birthDate": "1958"
   },
   {
-    "id": "248",
+    "id": "206",
+    "fullName": "Nguyễn Tấn Sơn",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "207"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1960",
+    "fatherId": "122",
+    "hometown": "Thôn 3"
+  },
+  {
+    "id": "207",
+    "fullName": "Phan Thị Hai",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "206"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1963",
+    "hometown": "Thôn 3"
+  },
+  {
+    "id": "208",
+    "fullName": "Nguyễn Thị Lan",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "122"
+  },
+  {
+    "id": "209",
+    "fullName": "Nguyễn Thị Xuân",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "122",
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Bùi, thôn 3"
+  },
+  {
+    "id": "210",
+    "fullName": "Nguyễn Tấn Hà",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "211"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1973",
+    "fatherId": "128",
+    "motherId": "129",
+    "hometown": "Hà Nội"
+  },
+  {
+    "id": "211",
+    "fullName": "Hoàng Thị Hường",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "210"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1980",
+    "hometown": "Hà Nội"
+  },
+  {
+    "id": "212",
+    "fullName": "Nguyễn Thị Lan Hương",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1973",
+    "fatherId": "128",
+    "motherId": "129",
+    "hometown": "Hà Nội",
+    "biography": "Giá tộc Nguyễn, Hà Nội"
+  },
+  {
+    "id": "213",
+    "fullName": "Nguyễn Tấn Trà",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "214"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1985",
+    "fatherId": "128",
+    "motherId": "129"
+  },
+  {
+    "id": "214",
+    "fullName": "Nguyễn Thị Thanh Mai",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "213"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1984"
+  },
+  {
+    "id": "215",
+    "fullName": "Nguyễn Thị Hương",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1992",
+    "fatherId": "128",
+    "motherId": "129",
+    "hometown": "Tam Kỳ",
+    "biography": "Giá tộc Nguyễn, Tam Kỳ"
+  },
+  {
+    "id": "216",
+    "fullName": "Nguyễn Tấn Tồn",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "128",
+    "motherId": "129",
+    "biography": "Chết nhỏ; Vô tự"
+  },
+  {
+    "id": "217",
+    "fullName": "Nguyễn Tấn Văn",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "deathDate": "1962",
+    "fatherId": "128",
+    "motherId": "129",
+    "biography": "Vô tự"
+  },
+  {
+    "id": "218",
+    "fullName": "Nguyễn Thị Minh",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "128",
+    "motherId": "129"
+  },
+  {
+    "id": "219",
+    "fullName": "Nguyễn Thị Thọ",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "128",
+    "motherId": "129",
+    "hometown": "Thôn 2",
+    "biography": "Giá tộc Phan, thôn 2"
+  },
+  {
+    "id": "220",
     "fullName": "Nguyễn Tấn Cược",
     "gender": "male",
     "generation": 11,
@@ -3676,72 +3248,72 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1952",
-    "fatherId": "146",
-    "motherId": "147",
+    "fatherId": "136",
+    "motherId": "137",
     "biography": "Vô tự"
   },
   {
-    "id": "249",
+    "id": "221",
     "fullName": "Nguyễn Tấn Đức",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "250"
+      "222"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1953",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "250",
+    "id": "222",
     "fullName": "Phan Thị Hòa",
     "gender": "female",
     "generation": 11,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "249"
+      "221"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1953"
   },
   {
-    "id": "251",
+    "id": "223",
     "fullName": "Nguyễn Tấn Thiện",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "252"
+      "224"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1966",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "252",
+    "id": "224",
     "fullName": "Nguyễn Thị Hồng",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "251"
+      "223"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1970"
   },
   {
-    "id": "253",
+    "id": "225",
     "fullName": "Nguyễn Thị Hà",
     "gender": "female",
     "generation": 11,
@@ -3751,68 +3323,68 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1970",
-    "fatherId": "146",
-    "motherId": "147",
+    "fatherId": "136",
+    "motherId": "137",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Dương, thôn 3"
   },
   {
-    "id": "254",
+    "id": "226",
     "fullName": "Nguyễn Tấn Bảy",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "255"
+      "227"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1972",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "255",
+    "id": "227",
     "fullName": "Bùi Thị Hồng",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "254"
+      "226"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1981"
   },
   {
-    "id": "256",
+    "id": "228",
     "fullName": "Nguyễn Tấn Lẫm",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
     "isBloodline": true,
     "spouseIds": [
-      "257"
+      "229"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1982",
     "deathDate": "2020",
-    "fatherId": "146",
-    "motherId": "147",
+    "fatherId": "136",
+    "motherId": "137",
     "hometown": "Đà Nẵng"
   },
   {
-    "id": "257",
+    "id": "229",
     "fullName": "Trần Thị Mỹ Vũ",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "256"
+      "228"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -3820,7 +3392,7 @@
     "hometown": "Đà Nẵng"
   },
   {
-    "id": "258",
+    "id": "230",
     "fullName": "Nguyễn Tấn Hạnh",
     "gender": "male",
     "generation": 11,
@@ -3829,12 +3401,12 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "146",
-    "motherId": "147",
+    "fatherId": "136",
+    "motherId": "137",
     "biography": "Vô tự"
   },
   {
-    "id": "259",
+    "id": "231",
     "fullName": "Nguyễn Thị Bảy",
     "gender": "female",
     "generation": 11,
@@ -3843,13 +3415,13 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "146",
-    "motherId": "147",
+    "fatherId": "136",
+    "motherId": "137",
     "hometown": "Hiệp Đức",
     "biography": "Giá tộc Hiệp Đức"
   },
   {
-    "id": "260",
+    "id": "232",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 11,
@@ -3858,11 +3430,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "261",
+    "id": "233",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 11,
@@ -3871,11 +3443,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "262",
+    "id": "234",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 11,
@@ -3884,11 +3456,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "146",
-    "motherId": "147"
+    "fatherId": "136",
+    "motherId": "137"
   },
   {
-    "id": "263",
+    "id": "235",
     "fullName": "Nguyễn Thị Xể",
     "gender": "female",
     "generation": 11,
@@ -3898,37 +3470,37 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1965",
-    "fatherId": "153",
-    "motherId": "154",
+    "fatherId": "145",
+    "motherId": "146",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Phan, thôn 3"
   },
   {
-    "id": "264",
+    "id": "236",
     "fullName": "Nguyễn Tấn Hoan",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "265"
+      "237"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1968",
-    "fatherId": "153",
-    "motherId": "154",
+    "fatherId": "145",
+    "motherId": "146",
     "hometown": "Tam Vinh, Núi Thành"
   },
   {
-    "id": "265",
+    "id": "237",
     "fullName": "Nguyễn Thị Kim Hường",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "264"
+      "236"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -3936,7 +3508,7 @@
     "hometown": "Tam Vinh, Núi Thành"
   },
   {
-    "id": "266",
+    "id": "238",
     "fullName": "Nguyễn Thị Còn",
     "gender": "female",
     "generation": 11,
@@ -3945,66 +3517,66 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "153",
-    "motherId": "154",
+    "fatherId": "145",
+    "motherId": "146",
     "biography": "Chết"
   },
   {
-    "id": "267",
+    "id": "239",
     "fullName": "Nguyễn Tấn Mẫn",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "268"
+      "240"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1964",
-    "fatherId": "155",
-    "motherId": "156"
+    "fatherId": "147",
+    "motherId": "148"
   },
   {
-    "id": "268",
+    "id": "240",
     "fullName": "Phan Thị Đơn",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "267"
+      "239"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1964"
   },
   {
-    "id": "269",
+    "id": "241",
     "fullName": "Nguyễn Tấn Dũng",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "270"
+      "242"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1968",
-    "fatherId": "155",
-    "motherId": "156",
+    "fatherId": "147",
+    "motherId": "148",
     "hometown": "Phú Lương, Thái Nguyên"
   },
   {
-    "id": "270",
+    "id": "242",
     "fullName": "Bùi Thị Chiến",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "269"
+      "241"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -4012,7 +3584,7 @@
     "hometown": "Phú Lương, Thái Nguyên"
   },
   {
-    "id": "271",
+    "id": "243",
     "fullName": "Nguyễn Thị Vân",
     "gender": "female",
     "generation": 11,
@@ -4023,9 +3595,437 @@
     "branch": "Chi Nhì",
     "birthDate": "1968",
     "deathDate": "1968",
+    "fatherId": "147",
+    "motherId": "148",
+    "biography": "Chết 1968"
+  },
+  {
+    "id": "244",
+    "fullName": "Nguyễn Thị Hai",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1968",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Thôn 2",
+    "biography": "Giá tộc Võ, thôn 2"
+  },
+  {
+    "id": "245",
+    "fullName": "Nguyễn Tấn Cường",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "246"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1970",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Miền Bắc"
+  },
+  {
+    "id": "246",
+    "fullName": "Nguyễn Thị Phượng",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "245"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1973",
+    "hometown": "Miền Bắc"
+  },
+  {
+    "id": "247",
+    "fullName": "Nguyễn Thị Bốn",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1973",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Thôn 3",
+    "biography": "Giá tộc Huỳnh, thôn 3"
+  },
+  {
+    "id": "248",
+    "fullName": "Nguyễn Tấn Năm",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "249"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1976",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Xã Bình Đào"
+  },
+  {
+    "id": "249",
+    "fullName": "Lê Thị Hiếu",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "248"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1982",
+    "hometown": "Xã Bình Đào"
+  },
+  {
+    "id": "250",
+    "fullName": "Nguyễn Thị Sáu",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1979",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Huế",
+    "biography": "Giá tộc Trần, Huế"
+  },
+  {
+    "id": "251",
+    "fullName": "Nguyễn Tấn Bảy",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1982",
+    "fatherId": "153",
+    "motherId": "154"
+  },
+  {
+    "id": "252",
+    "fullName": "Nguyễn Tấn Mười",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "253"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1989",
+    "fatherId": "153",
+    "motherId": "154",
+    "hometown": "Xã Bình Sa"
+  },
+  {
+    "id": "253",
+    "fullName": "Trần Thị Sang",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "252"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "hometown": "Xã Bình Sa"
+  },
+  {
+    "id": "254",
+    "fullName": "Nguyễn Tấn Vô Danh",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "153",
+    "motherId": "154"
+  },
+  {
+    "id": "255",
+    "fullName": "Nguyễn Thị Tám",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "153",
+    "motherId": "154"
+  },
+  {
+    "id": "256",
+    "fullName": "Nguyễn Tấn Mười",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "257"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1969",
     "fatherId": "155",
     "motherId": "156",
-    "biography": "Chết 1968"
+    "biography": "Năm sinh mờ nhỏ ở"
+  },
+  {
+    "id": "257",
+    "fullName": "Trần Thị Sang",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "256"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "hometown": "Xã Bình Sa",
+    "biography": "Quán xã Bình Sa"
+  },
+  {
+    "id": "258",
+    "fullName": "Nguyễn Tấn Bé",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "otherName": "Chỉ",
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1976",
+    "fatherId": "155",
+    "motherId": "156"
+  },
+  {
+    "id": "259",
+    "fullName": "Nguyễn Tấn Nhớ",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "260"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1978",
+    "fatherId": "155",
+    "motherId": "156",
+    "hometown": "Hòa Xuân, Đà Nẵng"
+  },
+  {
+    "id": "260",
+    "fullName": "Lê Thị Đến",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "259"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "hometown": "Hòa Xuân, Đà Nẵng"
+  },
+  {
+    "id": "261",
+    "fullName": "Nguyễn Thị Hải",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1983",
+    "fatherId": "155",
+    "motherId": "156",
+    "hometown": "Duy Thành",
+    "biography": "Giá tộc Trần, Duy Thành"
+  },
+  {
+    "id": "262",
+    "fullName": "Nguyễn Tấn Chinh",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "263"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1984",
+    "fatherId": "155",
+    "motherId": "156",
+    "hometown": "Xã Bình Phú, Thăng Bình"
+  },
+  {
+    "id": "263",
+    "fullName": "Nguyễn Thị Tiên",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "262"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "hometown": "Xã Bình Phú, Thăng Bình"
+  },
+  {
+    "id": "264",
+    "fullName": "Nguyễn Thị Lại",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1986",
+    "fatherId": "155",
+    "motherId": "156",
+    "hometown": "Đà Nẵng",
+    "biography": "Giá tộc Huỳnh, Đà Nẵng"
+  },
+  {
+    "id": "265",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "155",
+    "motherId": "156"
+  },
+  {
+    "id": "266",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "155",
+    "motherId": "156"
+  },
+  {
+    "id": "267",
+    "fullName": "Nguyễn Tấn Chí Tuấn",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1981",
+    "fatherId": "158",
+    "motherId": "159",
+    "biography": "Vô tự"
+  },
+  {
+    "id": "268",
+    "fullName": "Nguyễn Thị Thủy",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1987",
+    "fatherId": "158",
+    "motherId": "159",
+    "hometown": "Nghệ An",
+    "biography": "Giá tộc Hoàng, Nghệ An"
+  },
+  {
+    "id": "269",
+    "fullName": "Nguyễn Thị Hà",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1989",
+    "fatherId": "158",
+    "motherId": "159",
+    "hometown": "Thôn 2",
+    "biography": "Giá tộc Nguyễn, Thôn 2"
+  },
+  {
+    "id": "270",
+    "fullName": "Nguyễn Tấn Chí Hùng",
+    "gender": "male",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "271"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1992",
+    "fatherId": "158",
+    "motherId": "159"
+  },
+  {
+    "id": "271",
+    "fullName": "Trần Hương Giang",
+    "gender": "female",
+    "generation": 11,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "270"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1993",
+    "hometown": "Tam Tiến, Núi Thành"
   },
   {
     "id": "272",
@@ -4400,567 +4400,6 @@
   },
   {
     "id": "296",
-    "fullName": "Nguyễn Thị Mỹ Lệ",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1987",
-    "fatherId": "175",
-    "motherId": "176",
-    "biography": "Giá tộc"
-  },
-  {
-    "id": "297",
-    "fullName": "Nguyễn Tấn Thanh Minh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "298"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1990",
-    "fatherId": "175",
-    "motherId": "176"
-  },
-  {
-    "id": "298",
-    "fullName": "Trần Thị Xuân Oanh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "297"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1988"
-  },
-  {
-    "id": "299",
-    "fullName": "Nguyễn Thị Mỹ Hà",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1992",
-    "fatherId": "175",
-    "motherId": "176",
-    "biography": "Giá tộc"
-  },
-  {
-    "id": "300",
-    "fullName": "Nguyễn Tấn Thanh Hưng",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1996",
-    "fatherId": "177",
-    "motherId": "178"
-  },
-  {
-    "id": "301",
-    "fullName": "Nguyễn Tấn Công",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "302"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1989",
-    "fatherId": "179",
-    "motherId": "180"
-  },
-  {
-    "id": "302",
-    "fullName": "Hà Thị Vân",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "301"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1992"
-  },
-  {
-    "id": "303",
-    "fullName": "Nguyễn Thị Hà Danh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1991",
-    "fatherId": "179",
-    "motherId": "180",
-    "hometown": "Đắc Lắc",
-    "biography": "Giá tộc Trần"
-  },
-  {
-    "id": "304",
-    "fullName": "Nguyễn Tấn Xuân Tài",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "305"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1993",
-    "fatherId": "179",
-    "motherId": "180"
-  },
-  {
-    "id": "305",
-    "fullName": "Lê Huỳnh Ngọc Trâm",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "304"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2000"
-  },
-  {
-    "id": "306",
-    "fullName": "Nguyễn Tấn Trung Hải",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2003",
-    "fatherId": "181",
-    "motherId": "182"
-  },
-  {
-    "id": "307",
-    "fullName": "Nguyễn Kim Ngân",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2012",
-    "fatherId": "181",
-    "motherId": "182"
-  },
-  {
-    "id": "308",
-    "fullName": "Nguyễn Tấn Thành Trung",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "309"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1981",
-    "fatherId": "184",
-    "motherId": "185"
-  },
-  {
-    "id": "309",
-    "fullName": "Nguyễn Thị Dung",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "308"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1984"
-  },
-  {
-    "id": "310",
-    "fullName": "Nguyễn Tấn Trung Thành",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "311"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1983",
-    "fatherId": "184",
-    "motherId": "185"
-  },
-  {
-    "id": "311",
-    "fullName": "Nguyễn Thị Kiều Khanh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "310"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1984"
-  },
-  {
-    "id": "312",
-    "fullName": "Nguyễn Tấn Văn Thảo",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "313"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1985",
-    "fatherId": "184",
-    "motherId": "185"
-  },
-  {
-    "id": "313",
-    "fullName": "Nguyễn Mai Tường Vy",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "312"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1984"
-  },
-  {
-    "id": "314",
-    "fullName": "Nguyễn Tấn Văn Hiếu",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "315"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1988",
-    "fatherId": "184",
-    "motherId": "185"
-  },
-  {
-    "id": "315",
-    "fullName": "Dương Thị Hồng",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "314"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1990"
-  },
-  {
-    "id": "316",
-    "fullName": "Nguyễn Tấn Xuân Bình",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1980",
-    "fatherId": "186",
-    "motherId": "187"
-  },
-  {
-    "id": "317",
-    "fullName": "Nguyễn Thị Trang",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1982",
-    "fatherId": "186",
-    "motherId": "187",
-    "hometown": "Bình Định",
-    "biography": "Giá tộc Võ, Bình Định"
-  },
-  {
-    "id": "318",
-    "fullName": "Nguyễn Tấn Xuân Hòa",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "319"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1984",
-    "fatherId": "186",
-    "motherId": "187"
-  },
-  {
-    "id": "319",
-    "fullName": "Mai Thị Duyên",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "318"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1989"
-  },
-  {
-    "id": "320",
-    "fullName": "Nguyễn Tấn Xuân Thân",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "321"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1993",
-    "fatherId": "186",
-    "motherId": "187"
-  },
-  {
-    "id": "321",
-    "fullName": "Phạm Thị Lan Anh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "320"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1997"
-  },
-  {
-    "id": "322",
-    "fullName": "Nguyễn Mai Kha",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2018",
-    "fatherId": "190",
-    "motherId": "191"
-  },
-  {
-    "id": "323",
-    "fullName": "Nguyễn Tấn Khôi",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2023",
-    "fatherId": "190",
-    "motherId": "191"
-  },
-  {
-    "id": "324",
-    "fullName": "Nguyễn Thị Thúy",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1992",
-    "fatherId": "193",
-    "motherId": "194",
-    "hometown": "Bình Giang",
-    "biography": "Giá tộc Nguyễn, Bình Giang"
-  },
-  {
-    "id": "325",
-    "fullName": "Nguyễn Tấn Ba",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1995",
-    "fatherId": "193",
-    "motherId": "194"
-  },
-  {
-    "id": "326",
-    "fullName": "Nguyễn Tấn Tài",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [
-      "327"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "1999",
-    "fatherId": "193",
-    "motherId": "194",
-    "hometown": "Thôn 1"
-  },
-  {
-    "id": "327",
-    "fullName": "Trịnh Thị Hạnh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": false,
-    "spouseIds": [
-      "326"
-    ],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "hometown": "Thôn 1"
-  },
-  {
-    "id": "328",
-    "fullName": "Nguyễn Tấn Hiển",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2004",
-    "fatherId": "196",
-    "motherId": "197"
-  },
-  {
-    "id": "329",
-    "fullName": "Nguyễn Tấn Văn Hiếu",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2014",
-    "fatherId": "196",
-    "motherId": "197"
-  },
-  {
-    "id": "330",
-    "fullName": "Nguyễn Trần Ngọc Yến",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2006",
-    "motherId": "198",
-    "biography": "Con bà Nguyễn Thị Hương (Đời 11)"
-  },
-  {
-    "id": "331",
-    "fullName": "Nguyễn Tấn Phúc",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2013",
-    "motherId": "198",
-    "biography": "Con bà Nguyễn Thị Hương (Đời 11)"
-  },
-  {
-    "id": "332",
-    "fullName": "Nguyễn Phạm Thục Khuê",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2015",
-    "motherId": "202",
-    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
-  },
-  {
-    "id": "333",
-    "fullName": "Nguyễn Tấn Thanh Phong",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2017",
-    "motherId": "202",
-    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
-  },
-  {
-    "id": "334",
     "fullName": "Nguyễn Thị Thúy Ngân",
     "gender": "female",
     "generation": 12,
@@ -4970,42 +4409,42 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1985",
-    "fatherId": "204",
-    "motherId": "205",
+    "fatherId": "175",
+    "motherId": "176",
     "biography": "[lưu ý] đường nối dọc đi thẳng lên Nguyễn Tấn Hường (chết 1970)"
   },
   {
-    "id": "335",
+    "id": "297",
     "fullName": "Nguyễn Tấn Hằng",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "336"
+      "298"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1988",
-    "fatherId": "204",
-    "motherId": "205",
+    "fatherId": "175",
+    "motherId": "176",
     "biography": "[lưu ý] đường nối dọc đi thẳng lên Nguyễn Tấn Hường (chết 1970)"
   },
   {
-    "id": "336",
+    "id": "298",
     "fullName": "Lê Thị Ly Na",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "335"
+      "297"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất"
   },
   {
-    "id": "337",
+    "id": "299",
     "fullName": "Nguyễn Tấn Việt",
     "gender": "male",
     "generation": 12,
@@ -5015,12 +4454,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1994",
-    "fatherId": "204",
-    "motherId": "205",
+    "fatherId": "175",
+    "motherId": "176",
     "biography": "[lưu ý] đường nối dọc đi thẳng lên Nguyễn Tấn Hường (chết 1970)"
   },
   {
-    "id": "338",
+    "id": "300",
     "fullName": "Nguyễn Thị Thanh Thảo",
     "gender": "female",
     "generation": 12,
@@ -5030,41 +4469,41 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1981",
-    "fatherId": "213",
+    "fatherId": "184",
     "hometown": "Đà Nẵng",
     "biography": "Giá tộc Nguyễn, Đà Nẵng"
   },
   {
-    "id": "339",
+    "id": "301",
     "fullName": "Nguyễn Tấn Ba",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "340"
+      "302"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1983",
-    "fatherId": "213"
+    "fatherId": "184"
   },
   {
-    "id": "340",
+    "id": "302",
     "fullName": "Bùi Thị Chanh",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "339"
+      "301"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1987"
   },
   {
-    "id": "341",
+    "id": "303",
     "fullName": "Nguyễn Thị Thanh Thủy",
     "gender": "female",
     "generation": 12,
@@ -5074,12 +4513,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1985",
-    "fatherId": "213",
+    "fatherId": "184",
     "hometown": "Đà Nẵng",
     "biography": "Giá tộc Hà, Đà Nẵng"
   },
   {
-    "id": "342",
+    "id": "304",
     "fullName": "Nguyễn Thị Thanh Nga",
     "gender": "female",
     "generation": 12,
@@ -5089,12 +4528,12 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1987",
-    "fatherId": "213",
+    "fatherId": "184",
     "hometown": "Huế",
     "biography": "Giá tộc Tống (Huế)"
   },
   {
-    "id": "343",
+    "id": "305",
     "fullName": "Nguyễn Tấn Ly",
     "gender": "male",
     "generation": 12,
@@ -5104,10 +4543,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1990",
-    "fatherId": "213"
+    "fatherId": "184"
   },
   {
-    "id": "344",
+    "id": "306",
     "fullName": "Nguyễn Tấn Việt",
     "gender": "male",
     "generation": 12,
@@ -5116,11 +4555,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "214",
+    "fatherId": "185",
     "biography": "Chết nhỏ; Vô tự"
   },
   {
-    "id": "345",
+    "id": "307",
     "fullName": "Nguyễn Thị Thanh Thủy",
     "gender": "female",
     "generation": 12,
@@ -5130,13 +4569,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1984",
-    "fatherId": "217",
-    "motherId": "218",
+    "fatherId": "188",
+    "motherId": "189",
     "hometown": "Tam Kỳ",
     "biography": "Giá tộc Trịnh, Tam Kỳ"
   },
   {
-    "id": "346",
+    "id": "308",
     "fullName": "Nguyễn Thị Thanh Tiền",
     "gender": "female",
     "generation": 12,
@@ -5146,43 +4585,43 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1988",
-    "fatherId": "217",
-    "motherId": "218",
+    "fatherId": "188",
+    "motherId": "189",
     "hometown": "Tam Kỳ",
     "biography": "Giá tộc Trần, Tam Kỳ"
   },
   {
-    "id": "347",
+    "id": "309",
     "fullName": "Nguyễn Tấn Đạt",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "348"
+      "310"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1991",
-    "fatherId": "217",
-    "motherId": "218"
+    "fatherId": "188",
+    "motherId": "189"
   },
   {
-    "id": "348",
+    "id": "310",
     "fullName": "Đoàn Thị Quế Linh",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "347"
+      "309"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1999"
   },
   {
-    "id": "349",
+    "id": "311",
     "fullName": "Nguyễn Tấn Vô Danh",
     "gender": "male",
     "generation": 12,
@@ -5191,268 +4630,572 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "217",
-    "motherId": "218"
+    "fatherId": "188",
+    "motherId": "189"
   },
   {
-    "id": "350",
+    "id": "312",
+    "fullName": "Nguyễn Thị Thúy",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1992",
+    "fatherId": "191",
+    "motherId": "192",
+    "hometown": "Bình Giang",
+    "biography": "Giá tộc Nguyễn, Bình Giang"
+  },
+  {
+    "id": "313",
+    "fullName": "Nguyễn Tấn Ba",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1995",
+    "fatherId": "191",
+    "motherId": "192"
+  },
+  {
+    "id": "314",
+    "fullName": "Nguyễn Tấn Tài",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "315"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1999",
+    "fatherId": "191",
+    "motherId": "192",
+    "hometown": "Thôn 1"
+  },
+  {
+    "id": "315",
+    "fullName": "Trịnh Thị Hạnh",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "314"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "hometown": "Thôn 1"
+  },
+  {
+    "id": "316",
+    "fullName": "Nguyễn Thị Mỹ Lệ",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1987",
+    "fatherId": "194",
+    "motherId": "195",
+    "biography": "Giá tộc"
+  },
+  {
+    "id": "317",
+    "fullName": "Nguyễn Tấn Thanh Minh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "318"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1990",
+    "fatherId": "194",
+    "motherId": "195"
+  },
+  {
+    "id": "318",
+    "fullName": "Trần Thị Xuân Oanh",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "317"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1988"
+  },
+  {
+    "id": "319",
+    "fullName": "Nguyễn Thị Mỹ Hà",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1992",
+    "fatherId": "194",
+    "motherId": "195",
+    "biography": "Giá tộc"
+  },
+  {
+    "id": "320",
+    "fullName": "Nguyễn Tấn Thanh Hưng",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1996",
+    "fatherId": "196",
+    "motherId": "197"
+  },
+  {
+    "id": "321",
     "fullName": "Nguyễn Tấn Công",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
-    "spouseIds": [],
+    "spouseIds": [
+      "322"
+    ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2002",
-    "fatherId": "221",
-    "motherId": "222"
+    "branch": "Chi Nhất",
+    "birthDate": "1989",
+    "fatherId": "198",
+    "motherId": "199"
   },
   {
-    "id": "351",
-    "fullName": "Nguyễn Thị Tú Phượng",
+    "id": "322",
+    "fullName": "Hà Thị Vân",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "321"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1992"
+  },
+  {
+    "id": "323",
+    "fullName": "Nguyễn Thị Hà Danh",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2008",
-    "fatherId": "221",
-    "motherId": "222"
-  },
-  {
-    "id": "352",
-    "fullName": "Nguyễn Tấn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "221",
-    "motherId": "222"
-  },
-  {
-    "id": "353",
-    "fullName": "Nguyễn Thị Tú Vy",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2015",
-    "fatherId": "224",
-    "motherId": "225"
-  },
-  {
-    "id": "354",
-    "fullName": "Nguyễn Trần Tú Trinh",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2020",
-    "fatherId": "224",
-    "motherId": "225"
-  },
-  {
-    "id": "355",
-    "fullName": "Nguyễn Tấn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "224",
-    "motherId": "225"
-  },
-  {
-    "id": "356",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "227"
-  },
-  {
-    "id": "357",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "227"
-  },
-  {
-    "id": "358",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "227"
-  },
-  {
-    "id": "359",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "228",
-    "motherId": "229"
-  },
-  {
-    "id": "360",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "228",
-    "motherId": "229"
-  },
-  {
-    "id": "361",
-    "fullName": "Nguyễn Vô Danh",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": false,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "228",
-    "motherId": "229"
-  },
-  {
-    "id": "362",
-    "fullName": "Nguyễn Thị Thụy Trang",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2005",
-    "fatherId": "234",
-    "motherId": "229"
-  },
-  {
-    "id": "363",
-    "fullName": "Nguyễn Thị Mỹ Nhung",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2010",
-    "fatherId": "234",
-    "motherId": "229"
-  },
-  {
-    "id": "364",
-    "fullName": "Nguyễn Lê Tấn Phúc",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2016",
-    "fatherId": "235",
-    "motherId": "236"
-  },
-  {
-    "id": "365",
-    "fullName": "Nguyễn Lê Tấn Hậu",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2019",
-    "fatherId": "235",
-    "motherId": "236"
-  },
-  {
-    "id": "366",
-    "fullName": "Nguyễn Thị Bảo Ngọc",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "2022",
-    "fatherId": "235",
-    "motherId": "236"
-  },
-  {
-    "id": "367",
-    "fullName": "Nguyễn Tấn Vàng",
-    "gender": "male",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "birthDate": "1987",
-    "fatherId": "238",
-    "motherId": "239"
-  },
-  {
-    "id": "368",
-    "fullName": "Nguyễn Thị Vân",
-    "gender": "female",
-    "generation": 12,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
+    "branch": "Chi Nhất",
     "birthDate": "1991",
-    "fatherId": "238",
-    "motherId": "239",
-    "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Phạm, Đà Nẵng"
+    "fatherId": "198",
+    "motherId": "199",
+    "hometown": "Đắc Lắc",
+    "biography": "Giá tộc Trần"
   },
   {
-    "id": "369",
+    "id": "324",
+    "fullName": "Nguyễn Tấn Xuân Tài",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "325"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1993",
+    "fatherId": "198",
+    "motherId": "199"
+  },
+  {
+    "id": "325",
+    "fullName": "Lê Huỳnh Ngọc Trâm",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "324"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2000"
+  },
+  {
+    "id": "326",
+    "fullName": "Nguyễn Tấn Trung Hải",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2003",
+    "fatherId": "200",
+    "motherId": "201"
+  },
+  {
+    "id": "327",
+    "fullName": "Nguyễn Kim Ngân",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2012",
+    "fatherId": "200",
+    "motherId": "201"
+  },
+  {
+    "id": "328",
+    "fullName": "Nguyễn Tấn Thành Trung",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "329"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1981",
+    "fatherId": "204",
+    "motherId": "205"
+  },
+  {
+    "id": "329",
+    "fullName": "Nguyễn Thị Dung",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "328"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1984"
+  },
+  {
+    "id": "330",
+    "fullName": "Nguyễn Tấn Trung Thành",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "331"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1983",
+    "fatherId": "204",
+    "motherId": "205"
+  },
+  {
+    "id": "331",
+    "fullName": "Nguyễn Thị Kiều Khanh",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "330"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1984"
+  },
+  {
+    "id": "332",
+    "fullName": "Nguyễn Tấn Văn Thảo",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "333"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1985",
+    "fatherId": "204",
+    "motherId": "205"
+  },
+  {
+    "id": "333",
+    "fullName": "Nguyễn Mai Tường Vy",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "332"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1984"
+  },
+  {
+    "id": "334",
+    "fullName": "Nguyễn Tấn Văn Hiếu",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "335"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1988",
+    "fatherId": "204",
+    "motherId": "205"
+  },
+  {
+    "id": "335",
+    "fullName": "Dương Thị Hồng",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "334"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1990"
+  },
+  {
+    "id": "336",
+    "fullName": "Nguyễn Tấn Xuân Bình",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1980",
+    "fatherId": "206",
+    "motherId": "207"
+  },
+  {
+    "id": "337",
+    "fullName": "Nguyễn Thị Trang",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1982",
+    "fatherId": "206",
+    "motherId": "207",
+    "hometown": "Bình Định",
+    "biography": "Giá tộc Võ, Bình Định"
+  },
+  {
+    "id": "338",
+    "fullName": "Nguyễn Tấn Xuân Hòa",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "339"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1984",
+    "fatherId": "206",
+    "motherId": "207"
+  },
+  {
+    "id": "339",
+    "fullName": "Mai Thị Duyên",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "338"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1989"
+  },
+  {
+    "id": "340",
+    "fullName": "Nguyễn Tấn Xuân Thân",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [
+      "341"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1993",
+    "fatherId": "206",
+    "motherId": "207"
+  },
+  {
+    "id": "341",
+    "fullName": "Phạm Thị Lan Anh",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": false,
+    "spouseIds": [
+      "340"
+    ],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "1997"
+  },
+  {
+    "id": "342",
+    "fullName": "Nguyễn Mai Kha",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2018",
+    "fatherId": "210",
+    "motherId": "211"
+  },
+  {
+    "id": "343",
+    "fullName": "Nguyễn Tấn Khôi",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2023",
+    "fatherId": "210",
+    "motherId": "211"
+  },
+  {
+    "id": "344",
+    "fullName": "Nguyễn Tấn Hiển",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2004",
+    "fatherId": "213",
+    "motherId": "214"
+  },
+  {
+    "id": "345",
+    "fullName": "Nguyễn Tấn Văn Hiếu",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2014",
+    "fatherId": "213",
+    "motherId": "214"
+  },
+  {
+    "id": "346",
+    "fullName": "Nguyễn Trần Ngọc Yến",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2006",
+    "motherId": "215",
+    "biography": "Con bà Nguyễn Thị Hương (Đời 11)"
+  },
+  {
+    "id": "347",
+    "fullName": "Nguyễn Tấn Phúc",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2013",
+    "motherId": "215",
+    "biography": "Con bà Nguyễn Thị Hương (Đời 11)"
+  },
+  {
+    "id": "348",
+    "fullName": "Nguyễn Phạm Thục Khuê",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2015",
+    "motherId": "219",
+    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
+  },
+  {
+    "id": "349",
+    "fullName": "Nguyễn Tấn Thanh Phong",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2017",
+    "motherId": "219",
+    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
+  },
+  {
+    "id": "350",
     "fullName": "Nguyễn Thị Ngọc Anh",
     "gender": "female",
     "generation": 12,
@@ -5462,13 +5205,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1987",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Bùi, Thôn 3"
   },
   {
-    "id": "370",
+    "id": "351",
     "fullName": "Nguyễn Thị Ngọc Việt",
     "gender": "female",
     "generation": 12,
@@ -5478,37 +5221,37 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1987",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Quế Sơn",
     "biography": "Giá tộc Nguyễn, Quế Sơn"
   },
   {
-    "id": "371",
+    "id": "352",
     "fullName": "Nguyễn Tấn Quảng",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "372"
+      "353"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1988",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Phú Lương, Thái Nguyên"
   },
   {
-    "id": "372",
+    "id": "353",
     "fullName": "Tăng Thị An",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "371"
+      "352"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5516,31 +5259,31 @@
     "hometown": "Phú Lương, Thái Nguyên"
   },
   {
-    "id": "373",
+    "id": "354",
     "fullName": "Nguyễn Tấn Nam",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "374"
+      "355"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1990",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Thái Nguyên"
   },
   {
-    "id": "374",
+    "id": "355",
     "fullName": "Đoàn Thị Thịnh",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "373"
+      "354"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5548,7 +5291,7 @@
     "hometown": "Thái Nguyên"
   },
   {
-    "id": "375",
+    "id": "356",
     "fullName": "Nguyễn Thị Ngọc Nam",
     "gender": "female",
     "generation": 12,
@@ -5558,37 +5301,37 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1993",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Đà Nẵng",
     "biography": "Giá tộc Nguyễn, Đà Nẵng"
   },
   {
-    "id": "376",
+    "id": "357",
     "fullName": "Nguyễn Tấn Tịnh",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "377"
+      "358"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1994",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Thái Nguyên"
   },
   {
-    "id": "377",
+    "id": "358",
     "fullName": "Danh Cổ Yến",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "376"
+      "357"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5596,7 +5339,7 @@
     "hometown": "Thái Nguyên"
   },
   {
-    "id": "378",
+    "id": "359",
     "fullName": "Nguyễn Thị Ngọc Hoa",
     "gender": "female",
     "generation": 12,
@@ -5606,13 +5349,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1996",
-    "fatherId": "249",
-    "motherId": "250",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Bình Minh",
     "biography": "Giá tộc Võ, Bình Minh"
   },
   {
-    "id": "379",
+    "id": "360",
     "fullName": "Nguyễn Thị Huyền",
     "gender": "female",
     "generation": 12,
@@ -5622,37 +5365,37 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1974",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Thôn 3",
     "biography": "Giá tộc Nguyễn, Thôn 3"
   },
   {
-    "id": "380",
+    "id": "361",
     "fullName": "Nguyễn Tấn Ba",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "381"
+      "362"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1977",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Thôn 1"
   },
   {
-    "id": "381",
+    "id": "362",
     "fullName": "Phan Thị Nhiên",
     "gender": "female",
     "generation": 12,
     "isAlive": false,
     "isBloodline": false,
     "spouseIds": [
-      "380"
+      "361"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5661,31 +5404,31 @@
     "hometown": "Thôn 1"
   },
   {
-    "id": "382",
+    "id": "363",
     "fullName": "Nguyễn Tấn Duy",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "383"
+      "364"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1978",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Huế"
   },
   {
-    "id": "383",
+    "id": "364",
     "fullName": "Trần Thị Ngọc Hảo",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "382"
+      "363"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5693,7 +5436,7 @@
     "hometown": "Huế"
   },
   {
-    "id": "384",
+    "id": "365",
     "fullName": "Nguyễn Thị Thanh Nga",
     "gender": "female",
     "generation": 12,
@@ -5703,13 +5446,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1982",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Quảng Ngãi",
     "biography": "Giá tộc Phạm, Quảng Ngãi"
   },
   {
-    "id": "385",
+    "id": "366",
     "fullName": "Nguyễn Thị Thanh Ngân",
     "gender": "female",
     "generation": 12,
@@ -5719,13 +5462,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1984",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Thôn 5",
     "biography": "Giá tộc Võ, Thôn 5"
   },
   {
-    "id": "386",
+    "id": "367",
     "fullName": "Nguyễn Thị Thanh Thảo",
     "gender": "female",
     "generation": 12,
@@ -5735,36 +5478,36 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1993",
-    "fatherId": "251",
-    "motherId": "252",
+    "fatherId": "223",
+    "motherId": "224",
     "hometown": "Ninh Thuận",
     "biography": "Giá tộc Trường, Ninh Thuận"
   },
   {
-    "id": "387",
+    "id": "368",
     "fullName": "Nguyễn Tấn Việt",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
     "isBloodline": true,
     "spouseIds": [
-      "388"
+      "369"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1993",
-    "fatherId": "264",
-    "motherId": "265"
+    "fatherId": "236",
+    "motherId": "237"
   },
   {
-    "id": "388",
+    "id": "369",
     "fullName": "Mai Thị Phượng",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
     "isBloodline": false,
     "spouseIds": [
-      "387"
+      "368"
     ],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
@@ -5772,7 +5515,7 @@
     "hometown": "Điện Bàn"
   },
   {
-    "id": "389",
+    "id": "370",
     "fullName": "Nguyễn Tấn Hưng",
     "gender": "male",
     "generation": 12,
@@ -5782,11 +5525,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2001",
-    "fatherId": "264",
-    "motherId": "265"
+    "fatherId": "236",
+    "motherId": "237"
   },
   {
-    "id": "390",
+    "id": "371",
     "fullName": "Nguyễn Tấn Vô Danh",
     "gender": "male",
     "generation": 12,
@@ -5795,11 +5538,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "264",
-    "motherId": "265"
+    "fatherId": "236",
+    "motherId": "237"
   },
   {
-    "id": "391",
+    "id": "372",
     "fullName": "Nguyễn Thị Bích Lan",
     "gender": "female",
     "generation": 12,
@@ -5809,13 +5552,13 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1992",
-    "fatherId": "267",
-    "motherId": "268",
+    "fatherId": "239",
+    "motherId": "240",
     "hometown": "Điện Quang, Điện Bàn",
     "biography": "Giá tộc Nguyễn, Điện Quang, Điện Bàn"
   },
   {
-    "id": "392",
+    "id": "373",
     "fullName": "Nguyễn Thị Kim Huệ",
     "gender": "female",
     "generation": 12,
@@ -5825,11 +5568,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1994",
-    "fatherId": "267",
-    "motherId": "268"
+    "fatherId": "239",
+    "motherId": "240"
   },
   {
-    "id": "393",
+    "id": "374",
     "fullName": "Nguyễn Thị Hồng",
     "gender": "female",
     "generation": 12,
@@ -5840,12 +5583,12 @@
     "branch": "Chi Nhì",
     "birthDate": "1998",
     "deathDate": "1999",
-    "fatherId": "269",
-    "motherId": "270",
+    "fatherId": "241",
+    "motherId": "242",
     "biography": "Chết nhỏ"
   },
   {
-    "id": "394",
+    "id": "375",
     "fullName": "Nguyễn Tấn Vinh",
     "gender": "male",
     "generation": 12,
@@ -5855,11 +5598,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2000",
-    "fatherId": "269",
-    "motherId": "270"
+    "fatherId": "241",
+    "motherId": "242"
   },
   {
-    "id": "395",
+    "id": "376",
     "fullName": "Nguyễn Tấn Huy",
     "gender": "male",
     "generation": 12,
@@ -5869,11 +5612,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2008",
-    "fatherId": "269",
-    "motherId": "270"
+    "fatherId": "241",
+    "motherId": "242"
   },
   {
-    "id": "396",
+    "id": "377",
     "fullName": "Nguyễn Vô Danh",
     "gender": "male",
     "generation": 12,
@@ -5882,8 +5625,265 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "269",
-    "motherId": "270"
+    "fatherId": "241",
+    "motherId": "242"
+  },
+  {
+    "id": "378",
+    "fullName": "Nguyễn Tấn Công",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2002",
+    "fatherId": "245",
+    "motherId": "246"
+  },
+  {
+    "id": "379",
+    "fullName": "Nguyễn Thị Tú Phượng",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2008",
+    "fatherId": "245",
+    "motherId": "246"
+  },
+  {
+    "id": "380",
+    "fullName": "Nguyễn Tấn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "245",
+    "motherId": "246"
+  },
+  {
+    "id": "381",
+    "fullName": "Nguyễn Thị Tú Vy",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2015",
+    "fatherId": "248",
+    "motherId": "249"
+  },
+  {
+    "id": "382",
+    "fullName": "Nguyễn Trần Tú Trinh",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2020",
+    "fatherId": "248",
+    "motherId": "249"
+  },
+  {
+    "id": "383",
+    "fullName": "Nguyễn Tấn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "248",
+    "motherId": "249"
+  },
+  {
+    "id": "384",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "251"
+  },
+  {
+    "id": "385",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "251"
+  },
+  {
+    "id": "386",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "251"
+  },
+  {
+    "id": "387",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "252",
+    "motherId": "253"
+  },
+  {
+    "id": "388",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "252",
+    "motherId": "253"
+  },
+  {
+    "id": "389",
+    "fullName": "Nguyễn Vô Danh",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": false,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "fatherId": "252",
+    "motherId": "253"
+  },
+  {
+    "id": "390",
+    "fullName": "Nguyễn Thị Thụy Trang",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2005",
+    "fatherId": "258",
+    "motherId": "253"
+  },
+  {
+    "id": "391",
+    "fullName": "Nguyễn Thị Mỹ Nhung",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2010",
+    "fatherId": "258",
+    "motherId": "253"
+  },
+  {
+    "id": "392",
+    "fullName": "Nguyễn Lê Tấn Phúc",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2016",
+    "fatherId": "259",
+    "motherId": "260"
+  },
+  {
+    "id": "393",
+    "fullName": "Nguyễn Lê Tấn Hậu",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2019",
+    "fatherId": "259",
+    "motherId": "260"
+  },
+  {
+    "id": "394",
+    "fullName": "Nguyễn Thị Bảo Ngọc",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "2022",
+    "fatherId": "259",
+    "motherId": "260"
+  },
+  {
+    "id": "395",
+    "fullName": "Nguyễn Tấn Vàng",
+    "gender": "male",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1987",
+    "fatherId": "262",
+    "motherId": "263"
+  },
+  {
+    "id": "396",
+    "fullName": "Nguyễn Thị Vân",
+    "gender": "female",
+    "generation": 12,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhì",
+    "birthDate": "1991",
+    "fatherId": "262",
+    "motherId": "263",
+    "hometown": "Đà Nẵng",
+    "biography": "Giá tộc Phạm, Đà Nẵng"
   },
   {
     "id": "397",
@@ -6364,183 +6364,6 @@
   },
   {
     "id": "429",
-    "fullName": "Nguyễn Thị Đoan",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2021",
-    "fatherId": "297",
-    "motherId": "298"
-  },
-  {
-    "id": "430",
-    "fullName": "Nguyễn Hà Thủy Tiên",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2014",
-    "fatherId": "301",
-    "motherId": "302"
-  },
-  {
-    "id": "431",
-    "fullName": "Nguyễn Hà Ngọc Trâm",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2022",
-    "fatherId": "301",
-    "motherId": "302"
-  },
-  {
-    "id": "432",
-    "fullName": "Nguyễn Tấn Gia Huy",
-    "gender": "male",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2002",
-    "fatherId": "308",
-    "motherId": "309"
-  },
-  {
-    "id": "433",
-    "fullName": "Nguyễn Tấn Gia Hưng",
-    "gender": "male",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2016",
-    "fatherId": "308",
-    "motherId": "309"
-  },
-  {
-    "id": "434",
-    "fullName": "Nguyễn Ngọc Bảo Châu",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "312",
-    "motherId": "313"
-  },
-  {
-    "id": "435",
-    "fullName": "Nguyễn Ngọc Tường Vy",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "312",
-    "motherId": "313"
-  },
-  {
-    "id": "436",
-    "fullName": "Nguyễn Tấn Hoàng Bảo",
-    "gender": "male",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2015",
-    "fatherId": "316"
-  },
-  {
-    "id": "437",
-    "fullName": "Nguyễn Ngọc Bảo Nhi",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2019",
-    "fatherId": "316"
-  },
-  {
-    "id": "438",
-    "fullName": "Nguyễn Tấn Minh Trí",
-    "gender": "male",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2014",
-    "fatherId": "318",
-    "motherId": "319"
-  },
-  {
-    "id": "439",
-    "fullName": "Nguyễn Tấn Trọng Nhân",
-    "gender": "male",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2013",
-    "fatherId": "320",
-    "motherId": "321"
-  },
-  {
-    "id": "440",
-    "fullName": "Nguyễn Mai An",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "birthDate": "2021",
-    "fatherId": "320",
-    "motherId": "321"
-  },
-  {
-    "id": "441",
-    "fullName": "Nguyễn Thị Tuệ Nhi",
-    "gender": "female",
-    "generation": 13,
-    "isAlive": true,
-    "isBloodline": true,
-    "spouseIds": [],
-    "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhất",
-    "fatherId": "326",
-    "motherId": "327"
-  },
-  {
-    "id": "442",
     "fullName": "Nguyễn Lê Tú Vi",
     "gender": "female",
     "generation": 13,
@@ -6550,11 +6373,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2022",
-    "fatherId": "335",
-    "motherId": "336"
+    "fatherId": "297",
+    "motherId": "298"
   },
   {
-    "id": "443",
+    "id": "430",
     "fullName": "Nguyễn Thị Thanh Ánh",
     "gender": "female",
     "generation": 13,
@@ -6564,11 +6387,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2000",
-    "fatherId": "339",
-    "motherId": "340"
+    "fatherId": "301",
+    "motherId": "302"
   },
   {
-    "id": "444",
+    "id": "431",
     "fullName": "Nguyễn Thanh Hoài Nhi",
     "gender": "female",
     "generation": 13,
@@ -6578,11 +6401,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2016",
-    "fatherId": "339",
-    "motherId": "340"
+    "fatherId": "301",
+    "motherId": "302"
   },
   {
-    "id": "445",
+    "id": "432",
     "fullName": "Nguyễn Thanh Bảo Hân",
     "gender": "female",
     "generation": 13,
@@ -6592,11 +6415,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2020",
-    "fatherId": "339",
-    "motherId": "340"
+    "fatherId": "301",
+    "motherId": "302"
   },
   {
-    "id": "446",
+    "id": "433",
     "fullName": "Nguyễn Thanh Bảo Ngọc",
     "gender": "female",
     "generation": 13,
@@ -6606,11 +6429,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2020",
-    "fatherId": "339",
-    "motherId": "340"
+    "fatherId": "301",
+    "motherId": "302"
   },
   {
-    "id": "447",
+    "id": "434",
     "fullName": "Nguyễn Tấn Quốc Huy",
     "gender": "male",
     "generation": 13,
@@ -6620,8 +6443,185 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2017",
-    "fatherId": "347",
-    "motherId": "348"
+    "fatherId": "309",
+    "motherId": "310"
+  },
+  {
+    "id": "435",
+    "fullName": "Nguyễn Thị Tuệ Nhi",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "314",
+    "motherId": "315"
+  },
+  {
+    "id": "436",
+    "fullName": "Nguyễn Thị Đoan",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2021",
+    "fatherId": "317",
+    "motherId": "318"
+  },
+  {
+    "id": "437",
+    "fullName": "Nguyễn Hà Thủy Tiên",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2014",
+    "fatherId": "321",
+    "motherId": "322"
+  },
+  {
+    "id": "438",
+    "fullName": "Nguyễn Hà Ngọc Trâm",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2022",
+    "fatherId": "321",
+    "motherId": "322"
+  },
+  {
+    "id": "439",
+    "fullName": "Nguyễn Tấn Gia Huy",
+    "gender": "male",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2002",
+    "fatherId": "328",
+    "motherId": "329"
+  },
+  {
+    "id": "440",
+    "fullName": "Nguyễn Tấn Gia Hưng",
+    "gender": "male",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2016",
+    "fatherId": "328",
+    "motherId": "329"
+  },
+  {
+    "id": "441",
+    "fullName": "Nguyễn Ngọc Bảo Châu",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "332",
+    "motherId": "333"
+  },
+  {
+    "id": "442",
+    "fullName": "Nguyễn Ngọc Tường Vy",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "fatherId": "332",
+    "motherId": "333"
+  },
+  {
+    "id": "443",
+    "fullName": "Nguyễn Tấn Hoàng Bảo",
+    "gender": "male",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2015",
+    "fatherId": "336"
+  },
+  {
+    "id": "444",
+    "fullName": "Nguyễn Ngọc Bảo Nhi",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2019",
+    "fatherId": "336"
+  },
+  {
+    "id": "445",
+    "fullName": "Nguyễn Tấn Minh Trí",
+    "gender": "male",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2014",
+    "fatherId": "338",
+    "motherId": "339"
+  },
+  {
+    "id": "446",
+    "fullName": "Nguyễn Tấn Trọng Nhân",
+    "gender": "male",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2013",
+    "fatherId": "340",
+    "motherId": "341"
+  },
+  {
+    "id": "447",
+    "fullName": "Nguyễn Mai An",
+    "gender": "female",
+    "generation": 13,
+    "isAlive": true,
+    "isBloodline": true,
+    "spouseIds": [],
+    "sect": "Đệ Nhị Phái",
+    "branch": "Chi Nhất",
+    "birthDate": "2021",
+    "fatherId": "340",
+    "motherId": "341"
   },
   {
     "id": "448",
@@ -6634,8 +6634,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2012",
-    "fatherId": "371",
-    "motherId": "372"
+    "fatherId": "352",
+    "motherId": "353"
   },
   {
     "id": "449",
@@ -6648,8 +6648,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2020",
-    "fatherId": "371",
-    "motherId": "372"
+    "fatherId": "352",
+    "motherId": "353"
   },
   {
     "id": "450",
@@ -6662,8 +6662,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2013",
-    "fatherId": "373",
-    "motherId": "374"
+    "fatherId": "354",
+    "motherId": "355"
   },
   {
     "id": "451",
@@ -6676,8 +6676,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2018",
-    "fatherId": "373",
-    "motherId": "374"
+    "fatherId": "354",
+    "motherId": "355"
   },
   {
     "id": "452",
@@ -6690,8 +6690,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2015",
-    "fatherId": "376",
-    "motherId": "377"
+    "fatherId": "357",
+    "motherId": "358"
   },
   {
     "id": "453",
@@ -6704,8 +6704,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2020",
-    "fatherId": "376",
-    "motherId": "377"
+    "fatherId": "357",
+    "motherId": "358"
   },
   {
     "id": "454",
@@ -6718,8 +6718,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2004",
-    "fatherId": "380",
-    "motherId": "381",
+    "fatherId": "361",
+    "motherId": "362",
     "hometown": "Đà Nẵng",
     "biography": "Giá tộc Huỳnh, Đà Nẵng"
   },
@@ -6734,8 +6734,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2010",
-    "fatherId": "380",
-    "motherId": "381"
+    "fatherId": "361",
+    "motherId": "362"
   },
   {
     "id": "456",
@@ -6747,8 +6747,8 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "380",
-    "motherId": "381",
+    "fatherId": "361",
+    "motherId": "362",
     "biography": "Chết"
   },
   {
@@ -6761,8 +6761,8 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "382",
-    "motherId": "383"
+    "fatherId": "363",
+    "motherId": "364"
   },
   {
     "id": "458",
@@ -6774,8 +6774,8 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "382",
-    "motherId": "383"
+    "fatherId": "363",
+    "motherId": "364"
   },
   {
     "id": "459",
@@ -6787,8 +6787,8 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "382",
-    "motherId": "383"
+    "fatherId": "363",
+    "motherId": "364"
   },
   {
     "id": "460",
@@ -6801,8 +6801,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2016",
-    "fatherId": "387",
-    "motherId": "388"
+    "fatherId": "368",
+    "motherId": "369"
   },
   {
     "id": "461",
