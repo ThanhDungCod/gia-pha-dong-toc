@@ -1152,7 +1152,8 @@
     "fatherId": "65",
     "motherId": "66",
     "hometown": "Thôn 6",
-    "biography": "Mất 18/10 âm lịch năm Ngọ. Sinh hạ: 07 con"
+    "biography": "Mất 18/10 âm lịch năm Ngọ. Sinh hạ: 07 con",
+    "birthOrder": 10
   },
   {
     "id": "83",
