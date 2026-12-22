@@ -1186,7 +1186,8 @@
     "deathDate": "1981",
     "fatherId": "65",
     "motherId": "66",
-    "biography": "Sinh hạ: 01 con (Phan Thị Lợi), 05 con (Ngô Thị Cưu)"
+    "biography": "Sinh hạ: 01 con (Phan Thị Lợi), 05 con (Ngô Thị Cưu)",
+    "birthOrder": 7
   },
   {
     "id": "85",
