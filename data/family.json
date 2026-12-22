@@ -1323,7 +1323,7 @@
   },
   {
     "id": "94",
-    "fullName": "Nguyễn Thị Chiểu",
+    "fullName": "Nguyễn Thị Chiếu",
     "gender": "female",
     "generation": 9,
     "isAlive": false,
@@ -1334,7 +1334,8 @@
     "fatherId": "65",
     "motherId": "66",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Phan, thôn 3"
+    "biography": "Giá tộc Phan, thôn 3",
+    "birthOrder": 5
   },
   {
     "id": "95",
