@@ -1009,7 +1009,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathLunar": "16/09",
-    "fatherId": "62"
+    "fatherId": "62",
+    "motherId": "64",
+    "birthOrder": 5,
+    "biography": "Con vợ thứ"
   },
   {
     "id": "74",
