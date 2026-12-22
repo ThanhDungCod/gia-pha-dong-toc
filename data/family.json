@@ -1050,7 +1050,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "fatherId": "62",
-    "biography": "Vô tự"
+    "biography": "Vô tự",
+    "motherId": "63",
+    "birthOrder": 4
   },
   {
     "id": "77",
