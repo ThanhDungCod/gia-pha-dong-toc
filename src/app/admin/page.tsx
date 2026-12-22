@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   CheckCircle2,
   Cloud,
@@ -71,8 +71,16 @@ export default function AdminPage() {
   );
   const [isCreating, setIsCreating] = useState(false);
   const [savingPerson, setSavingPerson] = useState(false);
+  const [lastSavedId, setLastSavedId] = useState<string | null>(null);
+  const highlightTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (highlightTimerRef.current) clearTimeout(highlightTimerRef.current);
+    };
+  }, []);
 
   // Import state
   const [importMode, setImportMode] = useState<"merge" | "replace">("merge");
@@ -154,29 +162,53 @@ export default function AdminPage() {
   async function handleSavePerson(e: React.FormEvent) {
     e.preventDefault();
     if (!editingPerson?.fullName?.trim()) return;
+    const savedId = editingPerson.id || null;
+    const savedScrollY = window.scrollY;
+    const wasCreating = isCreating;
     setSavingPerson(true);
     setStatusMessage(null);
     setErrorMessage(null);
 
     try {
       const res = await fetch("/api/admin/person", {
-        method: isCreating ? "POST" : "PUT",
+        method: wasCreating ? "POST" : "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(editingPerson),
       });
-      const data = (await res.json()) as { error?: string };
+      const data = (await res.json()) as { error?: string; person?: Person };
       if (!res.ok) {
         setErrorMessage(data.error || "Không thể lưu thành viên.");
         return;
       }
+      const finalId = data.person?.id || savedId;
       setEditingPerson(null);
       setIsCreating(false);
       setStatusMessage(
-        isCreating
+        wasCreating
           ? "Đã thêm thành viên mới vào gia phả."
           : "Đã cập nhật hồ sơ thành viên."
       );
       await refreshData();
+      if (finalId) {
+        setLastSavedId(finalId);
+        if (highlightTimerRef.current) clearTimeout(highlightTimerRef.current);
+        highlightTimerRef.current = setTimeout(() => {
+          setLastSavedId(null);
+        }, 2500);
+      }
+      requestAnimationFrame(() => {
+        window.scrollTo({ top: savedScrollY, behavior: "instant" });
+        if (finalId) {
+          const rowEl = document.getElementById(`member-row-${finalId}`);
+          if (rowEl) {
+            const rect = rowEl.getBoundingClientRect();
+            const outOfView = rect.top < 60 || rect.bottom > window.innerHeight - 20;
+            if (outOfView) {
+              rowEl.scrollIntoView({ block: "center", behavior: "smooth" });
+            }
+          }
+        }
+      });
     } catch {
       setErrorMessage("Lỗi kết nối khi lưu thành viên.");
     } finally {
@@ -192,6 +224,7 @@ export default function AdminPage() {
     ) {
       return;
     }
+    const savedScrollY = window.scrollY;
     setStatusMessage(null);
     setErrorMessage(null);
     const res = await fetch(
@@ -205,6 +238,9 @@ export default function AdminPage() {
     }
     setStatusMessage(`Đã xóa thành viên ${person.fullName}.`);
     await refreshData();
+    requestAnimationFrame(() => {
+      window.scrollTo({ top: savedScrollY, behavior: "instant" });
+    });
   }
 
   function downloadFile(content: string, filename: string, mime: string) {
@@ -505,7 +541,15 @@ export default function AdminPage() {
                     ? peopleById.get(p.motherId)?.fullName
                     : undefined;
                   return (
-                  <tr key={p.id} className="hover:bg-[#faf6ee]/70">
+                  <tr
+                    key={p.id}
+                    id={`member-row-${p.id}`}
+                    className={`transition-colors duration-500 ${
+                      lastSavedId === p.id
+                        ? "bg-emerald-50/90"
+                        : "hover:bg-[#faf6ee]/70"
+                    }`}
+                  >
                     <td className="px-3 py-2.5 font-bold text-[#8b1e1e]">
                       Đời {p.generation}
                     </td>

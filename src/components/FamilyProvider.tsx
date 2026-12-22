@@ -5,6 +5,7 @@ import React, {
   useCallback,
   useContext,
   useEffect,
+  useRef,
   useState,
 } from "react";
 import {
@@ -39,10 +40,13 @@ export function FamilyProvider({ children }: { children: React.ReactNode }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [unlockModalOpen, setUnlockModalOpen] = useState(false);
+  const hasLoadedRef = useRef(false);
 
   const refreshData = useCallback(async () => {
     try {
-      setLoading(true);
+      if (!hasLoadedRef.current) {
+        setLoading(true);
+      }
       const res = await fetch("/api/family", { cache: "no-store" });
       if (!res.ok) throw new Error("Không thể tải dữ liệu gia phả");
       const data = (await res.json()) as FamilyDataResponse;
@@ -56,6 +60,7 @@ export function FamilyProvider({ children }: { children: React.ReactNode }) {
         err instanceof Error ? err.message : "Đã xảy ra lỗi tải dữ liệu"
       );
     } finally {
+      hasLoadedRef.current = true;
       setLoading(false);
     }
   }, []);
