@@ -5,6 +5,7 @@ import { Person } from "@/types/family";
 export interface PersonNodeData extends Record<string, unknown> {
   person: Person;
   spouse?: Person;
+  spouses?: Person[];
   hasChildren: boolean;
   isCollapsed: boolean;
   isHighlighted: boolean;
@@ -137,9 +138,13 @@ export function buildFamilyTreeGraph(
 
   const nodeHeights = new Map<string, number>();
   for (const p of visiblePersons) {
-    const primarySpouse =
-      p.spouseIds.length > 0 ? byId.get(p.spouseIds[0]) : undefined;
-    const height = primarySpouse ? NODE_HEIGHT_COUPLE : NODE_HEIGHT_SINGLE;
+    const validSpouses = (p.spouseIds || [])
+      .map((sid) => byId.get(sid))
+      .filter((s): s is Person => Boolean(s));
+    const height =
+      validSpouses.length === 0
+        ? NODE_HEIGHT_SINGLE
+        : NODE_HEIGHT_COUPLE + (validSpouses.length - 1) * 24;
     nodeHeights.set(p.id, height);
   }
 
@@ -343,8 +348,10 @@ export function buildFamilyTreeGraph(
   }
 
   const nodes: Node<PersonNodeData>[] = visiblePersons.map((p) => {
-    const primarySpouse =
-      p.spouseIds.length > 0 ? byId.get(p.spouseIds[0]) : undefined;
+    const validSpouses = (p.spouseIds || [])
+      .map((sid) => byId.get(sid))
+      .filter((s): s is Person => Boolean(s));
+    const primarySpouse = validSpouses[0];
     const children = childrenMap.get(p.id) || [];
 
     return {
@@ -357,6 +364,7 @@ export function buildFamilyTreeGraph(
       data: {
         person: p,
         spouse: primarySpouse,
+        spouses: validSpouses,
         hasChildren: children.length > 0,
         isCollapsed: options.collapsedIds.has(p.id),
         isHighlighted: options.highlightedId === p.id,

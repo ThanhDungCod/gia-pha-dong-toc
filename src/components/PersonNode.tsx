@@ -12,9 +12,17 @@ interface ExtendedNodeCallbacks {
 export default function PersonNode({
   data,
 }: NodeProps & { data: PersonNodeData & ExtendedNodeCallbacks }) {
-  const { person, spouse, hasChildren, isCollapsed, isHighlighted, isFocusedRoot } =
-    data;
+  const {
+    person,
+    spouse,
+    spouses,
+    hasChildren,
+    isCollapsed,
+    isHighlighted,
+    isFocusedRoot,
+  } = data;
 
+  const spouseList = spouses && spouses.length > 0 ? spouses : spouse ? [spouse] : [];
   const isMale = person.gender === "male";
 
   return (
@@ -78,16 +86,20 @@ export default function PersonNode({
           </div>
         </div>
 
-        {/* Hiển thị phối ngẫu (Vợ/Chồng) ngay trong thẻ */}
-        {spouse && (
-          <div className="mt-2 flex items-center gap-1.5 border-t border-dashed border-[#e2d5be] pt-1.5 text-[11px] text-[#5c4f44]">
-            <Heart className="h-3 w-3 shrink-0 fill-[#8b1e1e]/20 text-[#8b1e1e]" />
-            <span className="truncate font-medium">{spouse.fullName}</span>
-            {spouse.birthDate && (
-              <span className="shrink-0 text-[10px] opacity-75">
-                ({spouse.birthDate.slice(-4)})
-              </span>
-            )}
+        {/* Hiển thị phối ngẫu (Vợ/Chồng — hỗ trợ 2+ người) ngay trong thẻ */}
+        {spouseList.length > 0 && (
+          <div className="mt-2 space-y-1 border-t border-dashed border-[#e2d5be] pt-1.5 text-[11px] text-[#5c4f44]">
+            {spouseList.map((sp) => (
+              <div key={sp.id} className="flex items-center gap-1.5">
+                <Heart className="h-3 w-3 shrink-0 fill-[#8b1e1e]/20 text-[#8b1e1e]" />
+                <span className="truncate font-medium">{sp.fullName}</span>
+                {sp.birthDate && (
+                  <span className="shrink-0 text-[10px] opacity-75">
+                    ({sp.birthDate.slice(-4)})
+                  </span>
+                )}
+              </div>
+            ))}
           </div>
         )}
       </div>

@@ -1051,20 +1051,65 @@ export default function AdminPage() {
                 </div>
 
                 <div>
-                  <label className="mb-1 block font-bold">Vợ / Chồng</label>
+                  <label className="mb-1 block font-bold">
+                    Vợ / Chồng (hỗ trợ nhiều người)
+                  </label>
+                  {(editingPerson.spouseIds || []).length > 0 && (
+                    <div className="mb-2 flex flex-wrap gap-1.5">
+                      {(editingPerson.spouseIds || []).map((sid) => {
+                        const sp = peopleById.get(sid);
+                        return (
+                          <span
+                            key={sid}
+                            className="inline-flex items-center gap-1 rounded-full border border-[#c8a96e] bg-[#faf6ee] px-2.5 py-1 text-xs font-medium text-[#2b2118]"
+                          >
+                            <span>
+                              {sp
+                                ? `[Đ${sp.generation}] ${sp.fullName}`
+                                : `Mã: ${sid}`}
+                            </span>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setEditingPerson({
+                                  ...editingPerson,
+                                  spouseIds: (
+                                    editingPerson.spouseIds || []
+                                  ).filter((id) => id !== sid),
+                                })
+                              }
+                              className="rounded-full p-0.5 text-[#8b1e1e] hover:bg-[#8b1e1e]/10"
+                              title="Gỡ bỏ vợ/chồng này"
+                            >
+                              <X className="h-3 w-3" />
+                            </button>
+                          </span>
+                        );
+                      })}
+                    </div>
+                  )}
                   <select
-                    value={editingPerson.spouseIds?.[0] || ""}
-                    onChange={(e) =>
-                      setEditingPerson({
-                        ...editingPerson,
-                        spouseIds: e.target.value ? [e.target.value] : [],
-                      })
-                    }
+                    value=""
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      if (!val) return;
+                      const current = editingPerson.spouseIds || [];
+                      if (!current.includes(val)) {
+                        setEditingPerson({
+                          ...editingPerson,
+                          spouseIds: [...current, val],
+                        });
+                      }
+                    }}
                     className="w-full rounded-lg border border-[#d8c4a0] bg-white px-3 py-2 text-sm"
                   >
-                    <option value="">-- Chưa chọn --</option>
+                    <option value="">+ Thêm Vợ / Chồng...</option>
                     {people
-                      .filter((p) => p.id !== editingPerson.id)
+                      .filter(
+                        (p) =>
+                          p.id !== editingPerson.id &&
+                          !(editingPerson.spouseIds || []).includes(p.id)
+                      )
                       .map((p) => (
                         <option key={p.id} value={p.id}>
                           [Đ{p.generation}] {p.fullName}
