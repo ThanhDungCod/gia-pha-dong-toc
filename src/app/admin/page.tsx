@@ -84,6 +84,11 @@ export default function AdminPage() {
 
   const activeConfig = configDraft || config;
 
+  const peopleById = useMemo(
+    () => new Map(people.map((p) => [p.id, p])),
+    [people]
+  );
+
   const filteredPeople = useMemo(() => {
     return people
       .filter((p) => {
@@ -483,6 +488,8 @@ export default function AdminPage() {
                 <tr className="border-b border-[#e2d5be] bg-[#faf6ee] text-xs uppercase text-[#6b5b4b]">
                   <th className="px-3 py-2.5">Đời</th>
                   <th className="px-3 py-2.5">Họ và Tên</th>
+                  <th className="px-3 py-2.5">Cha</th>
+                  <th className="px-3 py-2.5">Mẹ</th>
                   <th className="px-3 py-2.5">Phái / Chi</th>
                   <th className="px-3 py-2.5">Sinh – Mất</th>
                   <th className="px-3 py-2.5">Ngày giỗ ÂL</th>
@@ -490,7 +497,14 @@ export default function AdminPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#f3ead8]">
-                {filteredPeople.map((p) => (
+                {filteredPeople.map((p) => {
+                  const fatherName = p.fatherId
+                    ? peopleById.get(p.fatherId)?.fullName
+                    : undefined;
+                  const motherName = p.motherId
+                    ? peopleById.get(p.motherId)?.fullName
+                    : undefined;
+                  return (
                   <tr key={p.id} className="hover:bg-[#faf6ee]/70">
                     <td className="px-3 py-2.5 font-bold text-[#8b1e1e]">
                       Đời {p.generation}
@@ -504,6 +518,12 @@ export default function AdminPage() {
                           {p.roleTitle}
                         </div>
                       )}
+                    </td>
+                    <td className="px-3 py-2.5 text-xs text-[#2b2118]">
+                      {fatherName || "—"}
+                    </td>
+                    <td className="px-3 py-2.5 text-xs text-[#2b2118]">
+                      {motherName || "—"}
                     </td>
                     <td className="px-3 py-2.5 text-xs text-[#6b5b4b]">
                       {[p.sect, p.branch].filter(Boolean).join(" • ") || "—"}
@@ -537,7 +557,8 @@ export default function AdminPage() {
                       </div>
                     </td>
                   </tr>
-                ))}
+                  );
+                })}
               </tbody>
             </table>
           </div>
