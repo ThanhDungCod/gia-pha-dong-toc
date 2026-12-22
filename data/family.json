@@ -1233,7 +1233,8 @@
     "fatherId": "65",
     "motherId": "66",
     "hometown": "Thôn 1",
-    "biography": "Chết 1993; Sinh hạ: 06 con"
+    "biography": "Chết 1993; Sinh hạ: 06 con",
+    "birthOrder": 9
   },
   {
     "id": "88",
