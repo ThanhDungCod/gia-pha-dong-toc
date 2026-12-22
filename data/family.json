@@ -1354,7 +1354,8 @@
     "deathDate": "1984",
     "fatherId": "65",
     "motherId": "66",
-    "biography": "Sinh hạ: 02 con"
+    "biography": "Sinh hạ: 02 con",
+    "birthOrder": 8
   },
   {
     "id": "96",
