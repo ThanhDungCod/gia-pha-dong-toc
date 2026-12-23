@@ -5291,7 +5291,7 @@
   },
   {
     "id": "344",
-    "fullName": "Nguyễn Tấn Hiển",
+    "fullName": "Nguyễn Tấn Hiến",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
@@ -5300,8 +5300,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2004",
-    "fatherId": "213",
-    "motherId": "214"
+    "fatherId": "226",
+    "motherId": "227",
+    "birthOrder": 2
   },
   {
     "id": "345",
