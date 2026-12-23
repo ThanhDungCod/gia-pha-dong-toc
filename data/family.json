@@ -3070,8 +3070,10 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "118",
-    "biography": "Vô tự"
+    "fatherId": "106",
+    "biography": "Vô tự",
+    "motherId": "107",
+    "birthOrder": 6
   },
   {
     "id": "204",
