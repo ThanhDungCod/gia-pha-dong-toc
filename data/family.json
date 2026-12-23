@@ -5909,8 +5909,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2020",
-    "fatherId": "248",
-    "motherId": "249"
+    "fatherId": "252",
+    "motherId": "253",
+    "birthOrder": 4
   },
   {
     "id": "383",
