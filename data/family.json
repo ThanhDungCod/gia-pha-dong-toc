@@ -4339,7 +4339,9 @@
     "birthDate": "1972",
     "fatherId": "163",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Trần, Thôn 3; không ghi rõ con bà Học hay bà Hồng"
+    "biography": "Giá tộc Trần, Thôn 3",
+    "birthOrder": 11,
+    "motherId": "165"
   },
   {
     "id": "284",
