@@ -5353,8 +5353,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2015",
-    "motherId": "219",
-    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
+    "motherId": "192",
+    "biography": "",
+    "birthOrder": 2,
+    "fatherId": "191"
   },
   {
     "id": "349",
