@@ -2348,7 +2348,8 @@
     "birthDate": "1954",
     "fatherId": "94",
     "motherId": "95",
-    "hometown": "Thôn 1"
+    "hometown": "Thôn 1",
+    "birthOrder": 8
   },
   {
     "id": "159",
