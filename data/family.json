@@ -1538,7 +1538,8 @@
     "birthDate": "1927",
     "deathDate": "1969",
     "fatherId": "73",
-    "motherId": "74"
+    "motherId": "74",
+    "birthOrder": 7
   },
   {
     "id": "107",
