@@ -4162,7 +4162,8 @@
     "branch": "Chi Ba",
     "birthDate": "1950",
     "fatherId": "163",
-    "motherId": "164"
+    "motherId": "164",
+    "birthOrder": 2
   },
   {
     "id": "273",
