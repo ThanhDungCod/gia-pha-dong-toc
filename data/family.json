@@ -4809,7 +4809,7 @@
   },
   {
     "id": "313",
-    "fullName": "Nguyễn Tấn Hàng",
+    "fullName": "Nguyễn Tấn Đa",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
@@ -4817,9 +4817,9 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "birthDate": "1988",
-    "fatherId": "206",
-    "motherId": "207",
+    "birthDate": "1995",
+    "fatherId": "223",
+    "motherId": "224",
     "birthOrder": 3
   },
   {
