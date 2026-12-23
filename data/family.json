@@ -4719,10 +4719,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1984",
-    "fatherId": "188",
-    "motherId": "189",
+    "fatherId": "204",
+    "motherId": "205",
     "hometown": "Tam Kỳ",
-    "biography": "Giá tộc Trịnh, Tam Kỳ"
+    "biography": "Giá tộc Trịnh, Tam Kỳ",
+    "birthOrder": 2
   },
   {
     "id": "308",
