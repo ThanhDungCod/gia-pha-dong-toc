@@ -3216,10 +3216,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1973",
-    "fatherId": "128",
-    "motherId": "129",
+    "fatherId": "122",
+    "motherId": "124",
     "hometown": "Hà Nội",
-    "biography": "Giá tộc Nguyễn, Hà Nội"
+    "biography": "Giá tộc Nguyễn, Hà Nội",
+    "birthOrder": 6
   },
   {
     "id": "213",
