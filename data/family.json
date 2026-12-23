@@ -5106,8 +5106,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1985",
-    "fatherId": "204",
-    "motherId": "205"
+    "fatherId": "194",
+    "motherId": "195",
+    "birthOrder": 4
   },
   {
     "id": "333",
