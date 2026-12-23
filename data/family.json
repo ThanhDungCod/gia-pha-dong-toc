@@ -3460,7 +3460,7 @@
   },
   {
     "id": "228",
-    "fullName": "Nguyễn Tấn Lẫm",
+    "fullName": "Nguyễn Tấn Lam",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
@@ -3469,12 +3469,13 @@
       "229"
     ],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
+    "branch": "Chi Nhất",
     "birthDate": "1982",
     "deathDate": "2020",
-    "fatherId": "136",
-    "motherId": "137",
-    "hometown": "Đà Nẵng"
+    "fatherId": "128",
+    "motherId": "129",
+    "hometown": "Đà Nẵng",
+    "birthOrder": 5
   },
   {
     "id": "229",
