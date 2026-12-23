@@ -4727,7 +4727,7 @@
   },
   {
     "id": "308",
-    "fullName": "Nguyễn Thị Thanh Tiền",
+    "fullName": "Nguyễn Thị Thanh Tiên",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
@@ -4736,10 +4736,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1988",
-    "fatherId": "188",
-    "motherId": "189",
+    "fatherId": "204",
+    "motherId": "205",
     "hometown": "Tam Kỳ",
-    "biography": "Giá tộc Trần, Tam Kỳ"
+    "biography": "Giá tộc Trần, Tam Kỳ",
+    "birthOrder": 3
   },
   {
     "id": "309",
