@@ -3631,7 +3631,7 @@
   },
   {
     "id": "239",
-    "fullName": "Nguyễn Tấn Mẫn",
+    "fullName": "Nguyễn Tấn Mân",
     "gender": "male",
     "generation": 11,
     "isAlive": true,
@@ -3643,7 +3643,8 @@
     "branch": "Chi Nhì",
     "birthDate": "1964",
     "fatherId": "147",
-    "motherId": "148"
+    "motherId": "148",
+    "birthOrder": 2
   },
   {
     "id": "240",
