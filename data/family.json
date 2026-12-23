@@ -5742,8 +5742,9 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
-    "fatherId": "236",
-    "motherId": "237"
+    "fatherId": "245",
+    "motherId": "246",
+    "birthOrder": 3
   },
   {
     "id": "372",
