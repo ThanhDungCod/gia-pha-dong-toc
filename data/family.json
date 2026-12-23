@@ -5655,10 +5655,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1984",
-    "fatherId": "223",
-    "motherId": "224",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Thôn 5",
-    "biography": "Giá tộc Võ, Thôn 5"
+    "biography": "Giá tộc Võ, Thôn 5",
+    "birthOrder": 6
   },
   {
     "id": "367",
