@@ -4973,10 +4973,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1991",
-    "fatherId": "198",
-    "motherId": "199",
+    "fatherId": "200",
+    "motherId": "201",
     "hometown": "Đắc Lắc",
-    "biography": "Giá tộc Trần"
+    "biography": "Giá tộc Trần",
+    "birthOrder": 3
   },
   {
     "id": "324",
