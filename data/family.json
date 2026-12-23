@@ -3257,7 +3257,7 @@
   },
   {
     "id": "215",
-    "fullName": "Nguyễn Thị Hương",
+    "fullName": "Nguyễn Thị Thúy Hương",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
@@ -3269,7 +3269,8 @@
     "fatherId": "128",
     "motherId": "129",
     "hometown": "Tam Kỳ",
-    "biography": "Giá tộc Nguyễn, Tam Kỳ"
+    "biography": "Giá tộc Trương, Tam Kỳ",
+    "birthOrder": 5
   },
   {
     "id": "216",
