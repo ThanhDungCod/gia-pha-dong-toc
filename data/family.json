@@ -5856,7 +5856,7 @@
   },
   {
     "id": "379",
-    "fullName": "Nguyễn Thị Tú Phượng",
+    "fullName": "Nguyễn Thị Tú Phương",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
@@ -5865,8 +5865,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2008",
-    "fatherId": "245",
-    "motherId": "246"
+    "fatherId": "248",
+    "motherId": "249",
+    "birthOrder": 3
   },
   {
     "id": "380",
