@@ -1788,8 +1788,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1998",
-    "fatherId": "77",
-    "motherId": "78"
+    "fatherId": "73",
+    "motherId": "74",
+    "birthOrder": 12
   },
   {
     "id": "123",
