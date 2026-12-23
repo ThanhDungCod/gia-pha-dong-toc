@@ -5573,9 +5573,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1977",
-    "fatherId": "223",
-    "motherId": "224",
-    "hometown": "Thôn 1"
+    "fatherId": "221",
+    "motherId": "222",
+    "hometown": "Thôn 1",
+    "birthOrder": 3
   },
   {
     "id": "362",
