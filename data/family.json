@@ -5513,9 +5513,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1994",
-    "fatherId": "221",
-    "motherId": "222",
-    "hometown": "Thái Nguyên"
+    "fatherId": "241",
+    "motherId": "242",
+    "hometown": "Thái Nguyên",
+    "birthOrder": 4
   },
   {
     "id": "358",
