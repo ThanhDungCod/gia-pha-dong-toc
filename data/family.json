@@ -2173,7 +2173,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "fatherId": "92",
-    "motherId": "93"
+    "motherId": "93",
+    "birthOrder": 2
   },
   {
     "id": "148",
