@@ -4918,7 +4918,7 @@
   },
   {
     "id": "320",
-    "fullName": "Nguyễn Tấn Thanh Hưng",
+    "fullName": "Nguyễn Tấn Thanh Hùng",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
@@ -4927,8 +4927,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1996",
-    "fatherId": "196",
-    "motherId": "197"
+    "fatherId": "198",
+    "motherId": "199",
+    "birthOrder": 5
   },
   {
     "id": "321",
