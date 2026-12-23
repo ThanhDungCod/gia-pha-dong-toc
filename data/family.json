@@ -3184,9 +3184,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1973",
-    "fatherId": "128",
-    "motherId": "129",
-    "hometown": "Hà Nội"
+    "fatherId": "122",
+    "motherId": "124",
+    "hometown": "Hà Nội",
+    "birthOrder": 5,
+    "address": "Tp. Hà Nội"
   },
   {
     "id": "211",
