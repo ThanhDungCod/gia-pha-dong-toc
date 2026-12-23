@@ -3135,7 +3135,9 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "122"
+    "fatherId": "113",
+    "motherId": "114",
+    "birthOrder": 3
   },
   {
     "id": "209",
