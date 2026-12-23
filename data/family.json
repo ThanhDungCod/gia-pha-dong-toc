@@ -3530,9 +3530,10 @@
     "isBloodline": true,
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
-    "branch": "Chi Nhì",
-    "fatherId": "136",
-    "motherId": "137"
+    "branch": "Chi Nhất",
+    "fatherId": "128",
+    "motherId": "129",
+    "birthOrder": 6
   },
   {
     "id": "233",
