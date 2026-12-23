@@ -3336,7 +3336,7 @@
   },
   {
     "id": "220",
-    "fullName": "Nguyễn Tấn Cược",
+    "fullName": "Nguyễn Tấn Cước",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
@@ -3347,7 +3347,8 @@
     "birthDate": "1952",
     "fatherId": "136",
     "motherId": "137",
-    "biography": "Vô tự"
+    "biography": "Vô tự",
+    "birthOrder": 2
   },
   {
     "id": "221",
