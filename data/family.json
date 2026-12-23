@@ -2267,7 +2267,8 @@
     "birthDate": "1934",
     "deathDate": "2023",
     "fatherId": "94",
-    "motherId": "95"
+    "motherId": "95",
+    "birthOrder": 2
   },
   {
     "id": "154",
