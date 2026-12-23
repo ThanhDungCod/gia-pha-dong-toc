@@ -4789,7 +4789,7 @@
   },
   {
     "id": "312",
-    "fullName": "Nguyễn Thị Thúy",
+    "fullName": "Nguyễn Thị Thúy Ngân",
     "gender": "female",
     "generation": 12,
     "isAlive": true,
@@ -4797,11 +4797,12 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "birthDate": "1992",
-    "fatherId": "191",
-    "motherId": "192",
+    "birthDate": "1985",
+    "fatherId": "206",
+    "motherId": "207",
     "hometown": "Bình Giang",
-    "biography": "Giá tộc Nguyễn, Bình Giang"
+    "biography": "",
+    "birthOrder": 2
   },
   {
     "id": "313",
