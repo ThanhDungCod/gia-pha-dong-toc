@@ -4307,7 +4307,9 @@
     "branch": "Chi Ba",
     "birthDate": "1969",
     "fatherId": "163",
-    "biography": "Không ghi rõ con bà Học hay bà Hồng"
+    "biography": "",
+    "birthOrder": 10,
+    "motherId": "165"
   },
   {
     "id": "282",
