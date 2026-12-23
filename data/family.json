@@ -5672,10 +5672,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1993",
-    "fatherId": "223",
-    "motherId": "224",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Ninh Thuận",
-    "biography": "Giá tộc Trường, Ninh Thuận"
+    "biography": "Giá tộc Trường, Ninh Thuận",
+    "birthOrder": 7
   },
   {
     "id": "368",
