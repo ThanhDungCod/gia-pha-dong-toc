@@ -5607,9 +5607,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1978",
-    "fatherId": "223",
-    "motherId": "224",
-    "hometown": "Huế"
+    "fatherId": "221",
+    "motherId": "222",
+    "hometown": "Huế",
+    "birthOrder": 4
   },
   {
     "id": "364",
