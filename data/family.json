@@ -5638,10 +5638,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1982",
-    "fatherId": "223",
-    "motherId": "224",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Quảng Ngãi",
-    "biography": "Giá tộc Phạm, Quảng Ngãi"
+    "biography": "Giá tộc Phạm, Quảng Ngãi",
+    "birthOrder": 5
   },
   {
     "id": "366",
