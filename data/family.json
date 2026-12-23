@@ -3147,9 +3147,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "122",
+    "fatherId": "113",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Bùi, thôn 3"
+    "biography": "Giá tộc Bùi, thôn 3",
+    "motherId": "114",
+    "birthOrder": 2
   },
   {
     "id": "210",
