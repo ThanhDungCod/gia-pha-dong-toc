@@ -2041,7 +2041,7 @@
   },
   {
     "id": "139",
-    "fullName": "Nguyễn Thị Thẩm",
+    "fullName": "Nguyễn Thị Thảm",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
@@ -2050,7 +2050,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "fatherId": "87",
-    "motherId": "89"
+    "motherId": "89",
+    "birthOrder": 5
   },
   {
     "id": "140",
