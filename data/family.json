@@ -2814,10 +2814,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1955",
-    "fatherId": "113",
-    "motherId": "114",
+    "fatherId": "111",
+    "motherId": "112",
     "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Dương Đà Nẵng; không có đường nối dọc lên Đời 10"
+    "biography": "Giá tộc Dương Đà Nẵng",
+    "birthOrder": 9
   },
   {
     "id": "188",
