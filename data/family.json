@@ -4656,9 +4656,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1985",
-    "fatherId": "184",
+    "fatherId": "188",
     "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Hà, Đà Nẵng"
+    "biography": "Giá tộc Hà, Đà Nẵng",
+    "birthOrder": 4,
+    "motherId": "189"
   },
   {
     "id": "304",
