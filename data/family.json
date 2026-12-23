@@ -5430,9 +5430,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1988",
-    "fatherId": "221",
-    "motherId": "222",
-    "hometown": "Phú Lương, Thái Nguyên"
+    "fatherId": "241",
+    "motherId": "242",
+    "hometown": "Phú Lương, Thái Nguyên",
+    "birthOrder": 2
   },
   {
     "id": "353",
