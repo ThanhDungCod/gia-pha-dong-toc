@@ -5541,10 +5541,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1996",
-    "fatherId": "221",
-    "motherId": "222",
+    "fatherId": "239",
+    "motherId": "240",
     "hometown": "Bình Minh",
-    "biography": "Giá tộc Võ, Bình Minh"
+    "biography": "Giá tộc Võ, Bình Minh",
+    "birthOrder": 5
   },
   {
     "id": "360",
