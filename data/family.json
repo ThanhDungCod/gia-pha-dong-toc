@@ -4037,7 +4037,7 @@
   },
   {
     "id": "264",
-    "fullName": "Nguyễn Thị Lại",
+    "fullName": "Nguyễn Thị Lai",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
@@ -4049,7 +4049,8 @@
     "fatherId": "155",
     "motherId": "156",
     "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Huỳnh, Đà Nẵng"
+    "biography": "Giá tộc Huỳnh, Đà Nẵng",
+    "birthOrder": 7
   },
   {
     "id": "265",
