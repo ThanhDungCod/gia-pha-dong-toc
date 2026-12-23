@@ -3421,10 +3421,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1970",
-    "fatherId": "136",
-    "motherId": "137",
+    "fatherId": "128",
+    "motherId": "129",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Dương, thôn 3"
+    "biography": "Giá tộc Dương, thôn 3",
+    "birthOrder": 3
   },
   {
     "id": "226",
