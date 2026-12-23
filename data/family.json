@@ -2476,7 +2476,8 @@
     "birthDate": "1930",
     "deathDate": "2019",
     "fatherId": "97",
-    "motherId": "98"
+    "motherId": "98",
+    "birthOrder": 4
   },
   {
     "id": "167",
