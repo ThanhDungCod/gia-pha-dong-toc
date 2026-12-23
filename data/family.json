@@ -2426,7 +2426,8 @@
     "birthDate": "1926",
     "deathDate": "1998",
     "fatherId": "97",
-    "motherId": "98"
+    "motherId": "98",
+    "birthOrder": 3
   },
   {
     "id": "164",
