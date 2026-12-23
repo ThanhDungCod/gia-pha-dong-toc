@@ -5818,8 +5818,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "2008",
-    "fatherId": "241",
-    "motherId": "242"
+    "fatherId": "236",
+    "motherId": "237",
+    "birthOrder": 7
   },
   {
     "id": "377",
