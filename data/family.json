@@ -2797,10 +2797,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1953",
-    "fatherId": "113",
-    "motherId": "114",
+    "fatherId": "111",
+    "motherId": "112",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Huỳnh Thôn 3; không có đường nối dọc lên Đời 10"
+    "biography": "Giá tộc Huỳnh Thôn 3",
+    "birthOrder": 8
   },
   {
     "id": "187",
