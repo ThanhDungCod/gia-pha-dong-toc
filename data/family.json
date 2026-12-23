@@ -3860,7 +3860,8 @@
     "birthDate": "1989",
     "fatherId": "153",
     "motherId": "154",
-    "hometown": "Xã Bình Sa"
+    "hometown": "Xã Bình Sa",
+    "birthOrder": 10
   },
   {
     "id": "253",
