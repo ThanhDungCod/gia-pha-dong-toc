@@ -3969,7 +3969,8 @@
     "birthDate": "1978",
     "fatherId": "155",
     "motherId": "156",
-    "hometown": "Hòa Xuân, Đà Nẵng"
+    "hometown": "Hòa Xuân, Đà Nẵng",
+    "birthOrder": 4
   },
   {
     "id": "260",
