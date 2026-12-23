@@ -2655,9 +2655,10 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "fatherId": "106",
-    "motherId": "107",
-    "biography": "Chết nhỏ; Vô tự"
+    "fatherId": "108",
+    "motherId": "109",
+    "biography": "Chết nhỏ; Vô tự",
+    "birthOrder": 6
   },
   {
     "id": "178",
