@@ -1927,7 +1927,7 @@
   },
   {
     "id": "132",
-    "fullName": "Nguyễn Thị Bổn",
+    "fullName": "Nguyễn Thị Bồn",
     "gender": "female",
     "generation": 10,
     "isAlive": false,
@@ -1939,7 +1939,8 @@
     "fatherId": "77",
     "motherId": "78",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Phan, thôn 3"
+    "biography": "Giá tộc Phan, thôn 3",
+    "birthOrder": 2
   },
   {
     "id": "133",
