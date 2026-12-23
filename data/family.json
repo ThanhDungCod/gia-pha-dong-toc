@@ -5554,10 +5554,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1974",
-    "fatherId": "223",
-    "motherId": "224",
+    "fatherId": "221",
+    "motherId": "222",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Nguyễn, Thôn 3"
+    "biography": "Giá tộc Nguyễn, Thôn 3",
+    "birthOrder": 2
   },
   {
     "id": "361",
