@@ -2574,10 +2574,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Ba",
-    "deathLunar": "8",
+    "deathLunar": "01/8",
     "fatherId": "97",
     "motherId": "98",
-    "biography": "Chết 08 ÂL (không ghi tháng). Vô tự"
+    "biography": "Chết 08 ÂL. Vô tự",
+    "birthOrder": 8
   },
   {
     "id": "173",
