@@ -5754,10 +5754,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1992",
-    "fatherId": "239",
-    "motherId": "240",
+    "fatherId": "236",
+    "motherId": "237",
     "hometown": "Điện Quang, Điện Bàn",
-    "biography": "Giá tộc Nguyễn, Điện Quang, Điện Bàn"
+    "biography": "Giá tộc Nguyễn, Điện Quang, Điện Bàn",
+    "birthOrder": 2
   },
   {
     "id": "373",
