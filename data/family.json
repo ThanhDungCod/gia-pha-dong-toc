@@ -2833,9 +2833,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1959",
-    "fatherId": "113",
-    "motherId": "114",
-    "biography": "Không có đường nối dọc lên Đời 10"
+    "fatherId": "111",
+    "motherId": "112",
+    "biography": "",
+    "birthOrder": 10
   },
   {
     "id": "189",
