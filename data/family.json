@@ -2098,7 +2098,7 @@
   },
   {
     "id": "143",
-    "fullName": "Nguyễn Tấn Trưởng",
+    "fullName": "Nguyễn Tấn Trương",
     "gender": "male",
     "generation": 10,
     "isAlive": false,
@@ -2108,7 +2108,8 @@
     "branch": "Chi Nhì",
     "fatherId": "90",
     "motherId": "91",
-    "biography": "Vô tự"
+    "biography": "Vô tự",
+    "birthOrder": 3
   },
   {
     "id": "144",
