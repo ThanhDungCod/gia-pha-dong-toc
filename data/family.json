@@ -5330,8 +5330,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2006",
-    "motherId": "215",
-    "biography": "Con bà Nguyễn Thị Hương (Đời 11)"
+    "motherId": "229",
+    "biography": "",
+    "birthOrder": 2,
+    "fatherId": "228"
   },
   {
     "id": "347",
