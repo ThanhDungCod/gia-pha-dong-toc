@@ -5787,9 +5787,10 @@
     "branch": "Chi Nhì",
     "birthDate": "1998",
     "deathDate": "1999",
-    "fatherId": "241",
-    "motherId": "242",
-    "biography": "Chết nhỏ"
+    "fatherId": "236",
+    "motherId": "237",
+    "biography": "Chết nhỏ",
+    "birthOrder": 5
   },
   {
     "id": "375",
