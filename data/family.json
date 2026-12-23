@@ -3745,7 +3745,8 @@
     "birthDate": "1970",
     "fatherId": "153",
     "motherId": "154",
-    "hometown": "Miền Bắc"
+    "hometown": "Miền Bắc",
+    "birthOrder": 3
   },
   {
     "id": "246",
