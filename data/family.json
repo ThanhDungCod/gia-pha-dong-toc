@@ -2701,7 +2701,8 @@
     "fatherId": "111",
     "motherId": "112",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Bùi Văn Thôn 3; không có đường nối dọc lên Đời 10"
+    "biography": "Giá tộc Bùi Văn Thôn 3",
+    "birthOrder": 5
   },
   {
     "id": "181",
