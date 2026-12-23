@@ -3109,8 +3109,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1960",
-    "fatherId": "122",
-    "hometown": "Thôn 3"
+    "fatherId": "113",
+    "hometown": "Thôn 3",
+    "motherId": "114",
+    "birthOrder": 5
   },
   {
     "id": "207",
