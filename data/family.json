@@ -2737,7 +2737,7 @@
   },
   {
     "id": "183",
-    "fullName": "Nguyễn Thị Phụng",
+    "fullName": "Nguyễn Thị Phòng",
     "gender": "female",
     "generation": 11,
     "isAlive": false,
@@ -2748,7 +2748,8 @@
     "deathDate": "1931",
     "fatherId": "111",
     "motherId": "112",
-    "biography": "Tên trên sơ đồ bị lem mực ở nguyên âm (đọc là Phụng/Phửng)"
+    "biography": "",
+    "birthOrder": 2
   },
   {
     "id": "184",
