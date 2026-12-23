@@ -3900,7 +3900,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "fatherId": "153",
-    "motherId": "154"
+    "motherId": "154",
+    "birthOrder": 8,
+    "biography": "Chết"
   },
   {
     "id": "256",
