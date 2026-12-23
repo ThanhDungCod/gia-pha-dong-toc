@@ -2686,9 +2686,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1968",
-    "fatherId": "106",
-    "motherId": "107",
-    "biography": "Chết 1968"
+    "fatherId": "108",
+    "motherId": "109",
+    "biography": "Chết 1968",
+    "birthOrder": 5
   },
   {
     "id": "180",
