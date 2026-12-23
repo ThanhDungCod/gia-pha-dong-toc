@@ -1696,7 +1696,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "fatherId": "73",
-    "motherId": "74"
+    "motherId": "74",
+    "birthOrder": 8
   },
   {
     "id": "117",
