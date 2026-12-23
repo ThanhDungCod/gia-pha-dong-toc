@@ -5360,7 +5360,7 @@
   },
   {
     "id": "349",
-    "fullName": "Nguyễn Tấn Thanh Phong",
+    "fullName": "Nguyễn Tấn Phong",
     "gender": "male",
     "generation": 12,
     "isAlive": true,
@@ -5369,8 +5369,9 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "2017",
-    "motherId": "219",
-    "biography": "Con bà Nguyễn Thị Thọ (Đời 11)"
+    "motherId": "192",
+    "biography": "",
+    "fatherId": "241"
   },
   {
     "id": "350",
