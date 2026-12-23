@@ -3285,7 +3285,7 @@
   },
   {
     "id": "217",
-    "fullName": "Nguyễn Tấn Văn",
+    "fullName": "Nguyễn Tấn Vân",
     "gender": "male",
     "generation": 11,
     "isAlive": false,
@@ -3294,9 +3294,10 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "deathDate": "1962",
-    "fatherId": "128",
+    "fatherId": "118",
     "motherId": "129",
-    "biography": "Vô tự"
+    "biography": "Vô tự",
+    "birthOrder": 1
   },
   {
     "id": "218",
