@@ -2997,7 +2997,9 @@
     "branch": "Chi Nhất",
     "birthDate": "1962",
     "deathDate": "2005",
-    "fatherId": "118"
+    "fatherId": "106",
+    "motherId": "107",
+    "birthOrder": 5
   },
   {
     "id": "199",
