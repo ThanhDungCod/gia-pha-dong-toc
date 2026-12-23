@@ -2404,7 +2404,8 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "fatherId": "94",
-    "motherId": "95"
+    "motherId": "95",
+    "birthOrder": 5
   },
   {
     "id": "163",
