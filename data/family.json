@@ -2608,10 +2608,11 @@
     "spouseIds": [],
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
-    "birthDate": "1985",
-    "fatherId": "106",
-    "motherId": "107",
-    "biography": "[lưu ý] Năm sinh 1985 sau năm mất của cha (1969) trên sơ đồ"
+    "birthDate": "",
+    "fatherId": "108",
+    "motherId": "109",
+    "biography": "",
+    "birthOrder": 3
   },
   {
     "id": "175",
