@@ -5492,10 +5492,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhì",
     "birthDate": "1993",
-    "fatherId": "221",
-    "motherId": "222",
+    "fatherId": "239",
+    "motherId": "240",
     "hometown": "Đà Nẵng",
-    "biography": "Giá tộc Nguyễn, Đà Nẵng"
+    "biography": "Giá tộc Nguyễn, Đà Nẵng",
+    "birthOrder": 4
   },
   {
     "id": "357",
