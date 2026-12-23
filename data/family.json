@@ -4673,9 +4673,11 @@
     "sect": "Đệ Nhị Phái",
     "branch": "Chi Nhất",
     "birthDate": "1987",
-    "fatherId": "184",
+    "fatherId": "188",
     "hometown": "Huế",
-    "biography": "Giá tộc Tống (Huế)"
+    "biography": "Giá tộc Tống (Huế)",
+    "birthOrder": 5,
+    "motherId": "189"
   },
   {
     "id": "305",
