@@ -3569,7 +3569,7 @@
   },
   {
     "id": "235",
-    "fullName": "Nguyễn Thị Xể",
+    "fullName": "Nguyễn Thị Xê",
     "gender": "female",
     "generation": 11,
     "isAlive": true,
@@ -3581,7 +3581,8 @@
     "fatherId": "145",
     "motherId": "146",
     "hometown": "Thôn 3",
-    "biography": "Giá tộc Phan, thôn 3"
+    "biography": "Giá tộc Phan, thôn 3",
+    "birthOrder": 3
   },
   {
     "id": "236",
