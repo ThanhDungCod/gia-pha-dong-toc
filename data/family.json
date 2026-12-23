@@ -2142,7 +2142,8 @@
     "birthDate": "1935",
     "deathDate": "1969",
     "fatherId": "92",
-    "motherId": "93"
+    "motherId": "93",
+    "birthOrder": 4
   },
   {
     "id": "146",
